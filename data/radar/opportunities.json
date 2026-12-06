@@ -1,88 +1,67 @@
 {
-  "generated_at": "2026-12-06T09:42:38+00:00",
+  "generated_at": "2026-12-06T18:27:12+00:00",
   "source": "agent_pipeline_v1+openai",
   "note_ar": "فرص مبنية على إشارات حقيقية. التكرار عبر الوقت يرفع الثقة.",
-  "corpus_count": 840,
+  "corpus_count": 841,
   "opportunities": [
     {
-      "id": "medical-verification-ai",
-      "title_ar": "تحسين التحقق الطبي باستخدام الذكاء الاصطناعي",
-      "thesis_ar": "تزايد الحاجة إلى أدوات تحقق طبية موثوقة في ظل الاعتماد المتزايد على نماذج الذكاء الاصطناعي. يمكن تطوير حلول جديدة لتحسين دقة وشفافية خطط الرعاية الصحية.",
-      "buyer_ar": "مستشفيات، عيادات، شركات تأمين صحي",
-      "sellable_product_ar": "أداة تحقق طبية تعتمد على الذكاء الاصطناعي",
-      "first_paid_test_ar": "تقديم نموذج أولي لتحليل بيانات طبية حقيقية",
-      "tools_ar": "نموذج ذكاء اصطناعي، بيانات طبية، واجهة مستخدم",
+      "id": "multimodal-ai-agents",
+      "title_ar": "تطوير وكلاء ذكاء اصطناعي متعدد الوسائط",
+      "thesis_ar": "تزايد الطلب على وكلاء ذكاء اصطناعي يمكنهم التعامل مع النص والصورة. هذه التكنولوجيا يمكن أن تحسن تجربة المستخدم في التطبيقات المتعددة.",
+      "buyer_ar": "شركات تطوير البرمجيات والتطبيقات",
+      "sellable_product_ar": "وكيل ذكاء اصطناعي متعدد الوسائط",
+      "first_paid_test_ar": "إنشاء نموذج أولي لوكيل ذكاء اصطناعي لمهمة محددة",
+      "tools_ar": "Hugging Face, PyTorch, OpenAI API",
       "capital_ar": "متوسط",
       "evidence_ids": [
-        "arxiv_papers:2612.06157v1",
-        "arxiv_papers:2612.05459v1"
+        "master-is-six/Omni-Agent-Qwen3.5-9B-Uncensored-GGUF",
+        "zisbraindead/Qwen4-35B-A3B-JARVIS-FP8",
+        "master-is-six/Prompt-Omni-Qwen3.5-9B-Uncensored"
       ],
       "confidence": 0.8,
       "source": "openai",
-      "signal_count": 2,
-      "avg_score": 0.5,
-      "evidence_items": [
-        {
-          "source_id": "arxiv_papers",
-          "title": "MedLean: A Modest Step Toward Reviving Formal Medical Verification as a Safety World Model in the Era of MLLMs",
-          "url": "http://arxiv.org/abs/2612.06157v1",
-          "score": 0.522,
-          "trust_tier": "research"
-        },
-        {
-          "source_id": "arxiv_papers",
-          "title": "Evaluating Enterprise Agents From the Traces They Leave",
-          "url": "http://arxiv.org/abs/2612.05459v1",
-          "score": 0.479,
-          "trust_tier": "research"
-        }
-      ],
-      "tier": "free",
-      "status": "published",
-      "is_featured": true,
-      "is_new": true,
-      "version": 1,
-      "publishedAt": "2026-12-06T09:42:38+00:00",
-      "updatedAt": "2026-12-06T09:42:38+00:00",
-      "sortOrder": 0
-    },
-    {
-      "id": "multimodal-ai-solutions",
-      "title_ar": "تطوير حلول متعددة الوسائط باستخدام الذكاء الاصطناعي",
-      "thesis_ar": "تزايد الطلب على نماذج الذكاء الاصطناعي التي تتعامل مع النصوص والصور. يمكن استغلال هذه الحاجة لتقديم حلول مبتكرة في مجالات مثل التعليم والتسويق.",
-      "buyer_ar": "شركات تكنولوجيا المعلومات، وكالات تسويق، مؤسسات تعليمية",
-      "sellable_product_ar": "نموذج ذكاء اصطناعي متعدد الوسائط",
-      "first_paid_test_ar": "تطوير مشروع تجريبي لتطبيقات تعليمية أو تسويقية",
-      "tools_ar": "نموذج ذكاء اصطناعي، بيانات تدريب، واجهة مستخدم",
-      "capital_ar": "متوسط",
-      "evidence_ids": [
-        "huggingface_models:zgcagi/ZGCM-1.5-27B",
-        "huggingface_models:saimcodes/Inkling-2-Mini-LA-Quant-GGUF",
-        "huggingface_models:Comet11/hani-character"
-      ],
-      "confidence": 0.75,
-      "source": "openai",
-      "signal_count": 3,
+      "signal_count": 6,
       "avg_score": 0.49,
       "evidence_items": [
         {
           "source_id": "huggingface_models",
-          "title": "zgcagi/ZGCM-1.5-27B — image-text-to-text",
-          "url": "https://huggingface.co/zgcagi/ZGCM-1.5-27B",
+          "title": "NoMusic/LSLM-1 — text-generation",
+          "url": "https://huggingface.co/NoMusic/LSLM-1",
           "score": 0.488,
           "trust_tier": "official"
         },
         {
           "source_id": "huggingface_models",
-          "title": "saimcodes/Inkling-2-Mini-LA-Quant-GGUF — image-text-to-text",
-          "url": "https://huggingface.co/saimcodes/Inkling-2-Mini-LA-Quant-GGUF",
+          "title": "master-is-six/Omni-Agent-Qwen3.5-9B-Uncensored-GGUF — image-text-to-text",
+          "url": "https://huggingface.co/master-is-six/Omni-Agent-Qwen3.5-9B-Uncensored-GGUF",
           "score": 0.488,
           "trust_tier": "official"
         },
         {
           "source_id": "huggingface_models",
-          "title": "Comet11/hani-character — text-to-image",
-          "url": "https://huggingface.co/Comet11/hani-character",
+          "title": "zisbraindead/Qwen4-35B-A3B-JARVIS-FP8 — image-text-to-text",
+          "url": "https://huggingface.co/zisbraindead/Qwen4-35B-A3B-JARVIS-FP8",
+          "score": 0.488,
+          "trust_tier": "official"
+        },
+        {
+          "source_id": "huggingface_models",
+          "title": "rodders81/l-ura — text-to-image",
+          "url": "https://huggingface.co/rodders81/l-ura",
+          "score": 0.488,
+          "trust_tier": "official"
+        },
+        {
+          "source_id": "huggingface_models",
+          "title": "Nbunberry/xzn-person — text-to-image",
+          "url": "https://huggingface.co/Nbunberry/xzn-person",
+          "score": 0.488,
+          "trust_tier": "official"
+        },
+        {
+          "source_id": "huggingface_models",
+          "title": "rodders81/chloek — text-to-image",
+          "url": "https://huggingface.co/rodders81/chloek",
           "score": 0.488,
           "trust_tier": "official"
         }
@@ -92,40 +71,69 @@
       "is_featured": true,
       "is_new": true,
       "version": 1,
-      "publishedAt": "2026-12-06T09:42:38+00:00",
-      "updatedAt": "2026-12-06T09:42:38+00:00",
-      "sortOrder": 1
+      "publishedAt": "2026-12-06T18:27:12+00:00",
+      "updatedAt": "2026-12-06T18:27:12+00:00",
+      "sortOrder": 0
     },
     {
-      "id": "bilingual-ai-solutions",
-      "title_ar": "تطوير حلول ذكاء اصطناعي ثنائية اللغة",
-      "thesis_ar": "تزايد الحاجة إلى نماذج ذكاء اصطناعي تدعم لغات متعددة، خاصة في الأسواق الناشئة. يمكن تقديم حلول تلبي احتياجات المستخدمين الناطقين بالعربية.",
-      "buyer_ar": "شركات تكنولوجيا المعلومات، مؤسسات تعليمية، وكالات ترجمة",
-      "sellable_product_ar": "نموذج ذكاء اصطناعي ثنائي اللغة",
-      "first_paid_test_ar": "تقديم نموذج أولي لترجمة نصوص",
-      "tools_ar": "نموذج ذكاء اصطناعي، بيانات لغوية، واجهة مستخدم",
+      "id": "text-to-image-models",
+      "title_ar": "تطوير نماذج تحويل النص إلى صورة",
+      "thesis_ar": "تزايد الاهتمام بتطبيقات تحويل النص إلى صورة، مما يفتح المجال لتطوير نماذج مبتكرة. هذه التكنولوجيا يمكن أن تلبي احتياجات السوق في مجالات الإعلانات والتصميم.",
+      "buyer_ar": "شركات الإعلانات والتصميم الرقمي",
+      "sellable_product_ar": "نموذج تحويل النص إلى صورة مخصص",
+      "first_paid_test_ar": "تقديم نموذج تجريبي لتحويل النص إلى صورة لعميل محتمل",
+      "tools_ar": "Hugging Face, Python, TensorFlow",
       "capital_ar": "منخفض",
       "evidence_ids": [
-        "huggingface_models:noorfatima4428/qwen2.5-0.5b-urdu-en-sft-lora",
-        "huggingface_models:KawiLM/kawi-20m-ckpt-a0"
+        "rodders81/l-ura",
+        "Nbunberry/xzn-person",
+        "rodders81/chloek"
       ],
       "confidence": 0.7,
       "source": "openai",
-      "signal_count": 2,
-      "avg_score": 0.47,
+      "signal_count": 6,
+      "avg_score": 0.49,
       "evidence_items": [
         {
           "source_id": "huggingface_models",
-          "title": "KawiLM/kawi-20m-ckpt-a0 — text-generation",
-          "url": "https://huggingface.co/KawiLM/kawi-20m-ckpt-a0",
-          "score": 0.466,
+          "title": "NoMusic/LSLM-1 — text-generation",
+          "url": "https://huggingface.co/NoMusic/LSLM-1",
+          "score": 0.488,
           "trust_tier": "official"
         },
         {
           "source_id": "huggingface_models",
-          "title": "noorfatima4428/qwen2.5-0.5b-urdu-en-sft-lora — text-generation",
-          "url": "https://huggingface.co/noorfatima4428/qwen2.5-0.5b-urdu-en-sft-lora",
-          "score": 0.466,
+          "title": "master-is-six/Omni-Agent-Qwen3.5-9B-Uncensored-GGUF — image-text-to-text",
+          "url": "https://huggingface.co/master-is-six/Omni-Agent-Qwen3.5-9B-Uncensored-GGUF",
+          "score": 0.488,
+          "trust_tier": "official"
+        },
+        {
+          "source_id": "huggingface_models",
+          "title": "zisbraindead/Qwen4-35B-A3B-JARVIS-FP8 — image-text-to-text",
+          "url": "https://huggingface.co/zisbraindead/Qwen4-35B-A3B-JARVIS-FP8",
+          "score": 0.488,
+          "trust_tier": "official"
+        },
+        {
+          "source_id": "huggingface_models",
+          "title": "rodders81/l-ura — text-to-image",
+          "url": "https://huggingface.co/rodders81/l-ura",
+          "score": 0.488,
+          "trust_tier": "official"
+        },
+        {
+          "source_id": "huggingface_models",
+          "title": "Nbunberry/xzn-person — text-to-image",
+          "url": "https://huggingface.co/Nbunberry/xzn-person",
+          "score": 0.488,
+          "trust_tier": "official"
+        },
+        {
+          "source_id": "huggingface_models",
+          "title": "rodders81/chloek — text-to-image",
+          "url": "https://huggingface.co/rodders81/chloek",
+          "score": 0.488,
           "trust_tier": "official"
         }
       ],
@@ -134,11 +142,82 @@
       "is_featured": true,
       "is_new": true,
       "version": 1,
-      "publishedAt": "2026-12-06T09:42:38+00:00",
-      "updatedAt": "2026-12-06T09:42:38+00:00",
+      "publishedAt": "2026-12-06T18:27:12+00:00",
+      "updatedAt": "2026-12-06T18:27:12+00:00",
+      "sortOrder": 1
+    },
+    {
+      "id": "custom-ai-solutions",
+      "title_ar": "تطوير حلول ذكاء اصطناعي مخصصة",
+      "thesis_ar": "تزايد الطلب على حلول الذكاء الاصطناعي المخصصة التي تلبي احتياجات محددة. يمكن أن توفر هذه الحلول قيمة كبيرة للشركات.",
+      "buyer_ar": "الشركات الصغيرة والمتوسطة",
+      "sellable_product_ar": "حلول ذكاء اصطناعي مخصصة",
+      "first_paid_test_ar": "تقديم استشارة مدفوعة لتحديد احتياجات الذكاء الاصطناعي",
+      "tools_ar": "Hugging Face, Python, Google Cloud",
+      "capital_ar": "منخفض",
+      "evidence_ids": [
+        "Vxtzq/Crowd-v1.5",
+        "Shrijanagain/SPEED2-V0-0B7-CPT-SFT-fp8cpt",
+        "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
+      ],
+      "confidence": 0.65,
+      "source": "openai",
+      "signal_count": 6,
+      "avg_score": 0.49,
+      "evidence_items": [
+        {
+          "source_id": "huggingface_models",
+          "title": "NoMusic/LSLM-1 — text-generation",
+          "url": "https://huggingface.co/NoMusic/LSLM-1",
+          "score": 0.488,
+          "trust_tier": "official"
+        },
+        {
+          "source_id": "huggingface_models",
+          "title": "master-is-six/Omni-Agent-Qwen3.5-9B-Uncensored-GGUF — image-text-to-text",
+          "url": "https://huggingface.co/master-is-six/Omni-Agent-Qwen3.5-9B-Uncensored-GGUF",
+          "score": 0.488,
+          "trust_tier": "official"
+        },
+        {
+          "source_id": "huggingface_models",
+          "title": "zisbraindead/Qwen4-35B-A3B-JARVIS-FP8 — image-text-to-text",
+          "url": "https://huggingface.co/zisbraindead/Qwen4-35B-A3B-JARVIS-FP8",
+          "score": 0.488,
+          "trust_tier": "official"
+        },
+        {
+          "source_id": "huggingface_models",
+          "title": "rodders81/l-ura — text-to-image",
+          "url": "https://huggingface.co/rodders81/l-ura",
+          "score": 0.488,
+          "trust_tier": "official"
+        },
+        {
+          "source_id": "huggingface_models",
+          "title": "Nbunberry/xzn-person — text-to-image",
+          "url": "https://huggingface.co/Nbunberry/xzn-person",
+          "score": 0.488,
+          "trust_tier": "official"
+        },
+        {
+          "source_id": "huggingface_models",
+          "title": "rodders81/chloek — text-to-image",
+          "url": "https://huggingface.co/rodders81/chloek",
+          "score": 0.488,
+          "trust_tier": "official"
+        }
+      ],
+      "tier": "free",
+      "status": "published",
+      "is_featured": false,
+      "is_new": true,
+      "version": 1,
+      "publishedAt": "2026-12-06T18:27:12+00:00",
+      "updatedAt": "2026-12-06T18:27:12+00:00",
       "sortOrder": 2
     }
   ],
-  "tiered_at": "2026-12-06T09:42:38+00:00",
+  "tiered_at": "2026-12-06T18:27:12+00:00",
   "free_preview_count": 3
 }
