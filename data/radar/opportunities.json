@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-05T18:36:15+00:00",
+  "generated_at": "2026-12-06T01:25:00+00:00",
   "source": "agent_pipeline_v1+openai",
   "note_ar": "فرص مبنية على إشارات حقيقية. التكرار عبر الوقت يرفع الثقة.",
-  "corpus_count": 835,
+  "corpus_count": 845,
   "opportunities": [
     {
-      "id": "medical-verification-ai",
-      "title_ar": "تطوير أدوات تحقق طبية قائمة على الذكاء الاصطناعي",
-      "thesis_ar": "تزايد الحاجة إلى أدوات تحقق طبية موثوقة في ظل الاعتماد المتزايد على الذكاء الاصطناعي في الرعاية الصحية. يمكن أن تساهم هذه الأدوات في تحسين سلامة المرضى وتقليل الأخطاء الطبية.",
-      "buyer_ar": "المستشفيات والعيادات الطبية",
-      "sellable_product_ar": "أداة تحقق طبية تعتمد على الذكاء الاصطناعي",
-      "first_paid_test_ar": "تقديم اختبار تجريبي للأداة في مستشفى محلي",
-      "tools_ar": "خوارزميات الذكاء الاصطناعي، بيانات طبية، واجهة مستخدم",
+      "id": "medical-verification-tools",
+      "title_ar": "أدوات التحقق الطبي الذكي",
+      "thesis_ar": "تزايد الحاجة إلى أدوات تحقق طبية موثوقة في ظل الاعتماد المتزايد على الذكاء الاصطناعي في الرعاية الصحية. يمكن أن تسهم هذه الأدوات في تحسين سلامة المرضى وتقليل الأخطاء الطبية.",
+      "buyer_ar": "مستشفيات، عيادات، شركات التأمين الصحي",
+      "sellable_product_ar": "أداة تحقق طبية تعتمد على الذكاء الاصطناعي لتحليل البيانات السريرية",
+      "first_paid_test_ar": "تقديم اختبار تجريبي لأداة تحقق طبية في مستشفى محلي",
+      "tools_ar": "نموذج ذكاء اصطناعي، واجهة مستخدم، قاعدة بيانات طبية",
       "capital_ar": "متوسط",
       "evidence_ids": [
         "arxiv_papers:2612.06157v1",
@@ -50,29 +50,86 @@
       "is_featured": true,
       "is_new": true,
       "version": 1,
-      "publishedAt": "2026-12-05T18:36:15+00:00",
-      "updatedAt": "2026-12-05T18:36:15+00:00",
+      "publishedAt": "2026-12-06T01:25:00+00:00",
+      "updatedAt": "2026-12-06T01:25:00+00:00",
       "sortOrder": 0
     },
     {
-      "id": "enterprise-ai-agents",
-      "title_ar": "تطوير وكلاء ذكاء اصطناعي لتسهيل العمليات التجارية",
-      "thesis_ar": "تزايد اعتماد الشركات على وكلاء الذكاء الاصطناعي لتحسين الكفاءة وتقليل التكاليف. يمكن أن تساهم هذه الوكلاء في تحسين اتخاذ القرار وتقليل الأخطاء.",
-      "buyer_ar": "الشركات الكبرى ومتوسطة الحجم",
-      "sellable_product_ar": "خدمة تطوير وكلاء ذكاء اصطناعي مخصصة",
-      "first_paid_test_ar": "تقديم اختبار تجريبي لوكيل في بيئة عمل حقيقية",
-      "tools_ar": "خوارزميات التعلم الآلي، بيانات تجريبية، واجهة مستخدم",
-      "capital_ar": "متوسط",
+      "id": "text-to-image-solutions",
+      "title_ar": "حلول تحويل النص إلى صورة",
+      "thesis_ar": "تزايد الطلب على أدوات تحويل النص إلى صورة في مجالات التسويق والإعلانات. يمكن لهذه الحلول أن تعزز من تجربة المستخدم وتوفر محتوى بصري مبتكر.",
+      "buyer_ar": "وكالات تسويق، شركات إعلانات، مصممي محتوى",
+      "sellable_product_ar": "أداة تحويل نص إلى صورة تعتمد على نماذج ذكاء اصطناعي متقدمة",
+      "first_paid_test_ar": "تقديم تجربة مجانية لتحويل نصوص إعلانات إلى صور",
+      "tools_ar": "نموذج تحويل نص إلى صورة، واجهة مستخدم، منصة تسويق",
+      "capital_ar": "منخفض",
       "evidence_ids": [
-        "arxiv_papers:2612.05459v1",
-        "arxiv_papers:2612.05227v1",
-        "huggingface_models:smart-force/xandra-training-state"
+        "huggingface_models:sleiy/loratest3-lora",
+        "huggingface_models:RamielBifrons/pumy-pumydrg-krea2-lora-v4",
+        "huggingface_models:rodders81/ailish"
       ],
       "confidence": 0.75,
       "source": "openai",
       "signal_count": 3,
-      "avg_score": 0.47,
+      "avg_score": 0.49,
       "evidence_items": [
+        {
+          "source_id": "huggingface_models",
+          "title": "sleiy/loratest3-lora — text-to-image",
+          "url": "https://huggingface.co/sleiy/loratest3-lora",
+          "score": 0.509,
+          "trust_tier": "official"
+        },
+        {
+          "source_id": "huggingface_models",
+          "title": "RamielBifrons/pumy-pumydrg-krea2-lora-v4 — text-to-image",
+          "url": "https://huggingface.co/RamielBifrons/pumy-pumydrg-krea2-lora-v4",
+          "score": 0.488,
+          "trust_tier": "official"
+        },
+        {
+          "source_id": "huggingface_models",
+          "title": "rodders81/ailish — text-to-image",
+          "url": "https://huggingface.co/rodders81/ailish",
+          "score": 0.488,
+          "trust_tier": "official"
+        }
+      ],
+      "tier": "free",
+      "status": "published",
+      "is_featured": true,
+      "is_new": true,
+      "version": 1,
+      "publishedAt": "2026-12-06T01:25:00+00:00",
+      "updatedAt": "2026-12-06T01:25:00+00:00",
+      "sortOrder": 1
+    },
+    {
+      "id": "enterprise-ai-agent-evaluation",
+      "title_ar": "تقييم وكالات الذكاء الاصطناعي في المؤسسات",
+      "thesis_ar": "تزايد استخدام وكالات الذكاء الاصطناعي في المؤسسات يتطلب أدوات تقييم موثوقة لضمان الأداء الفعال. يمكن أن تساهم هذه الأدوات في تحسين الاعتماد على الذكاء الاصطناعي.",
+      "buyer_ar": "شركات كبيرة، مؤسسات حكومية، شركات استشارية",
+      "sellable_product_ar": "أداة تقييم لأداء وكالات الذكاء الاصطناعي",
+      "first_paid_test_ar": "تقديم تقييم مجاني لوكالة ذكاء اصطناعي في مؤسسة محلية",
+      "tools_ar": "نموذج تقييم، واجهة مستخدم، قاعدة بيانات أداء",
+      "capital_ar": "متوسط",
+      "evidence_ids": [
+        "arxiv_papers:2612.05459v1",
+        "arxiv_papers:2612.05227v1",
+        "arxiv_papers:2612.06157v1"
+      ],
+      "confidence": 0.7,
+      "source": "openai",
+      "signal_count": 3,
+      "avg_score": 0.49,
+      "evidence_items": [
+        {
+          "source_id": "arxiv_papers",
+          "title": "MedLean: A Modest Step Toward Reviving Formal Medical Verification as a Safety World Model in the Era of MLLMs",
+          "url": "http://arxiv.org/abs/2612.06157v1",
+          "score": 0.522,
+          "trust_tier": "research"
+        },
         {
           "source_id": "arxiv_papers",
           "title": "Evaluating Enterprise Agents From the Traces They Leave",
@@ -86,13 +143,6 @@
           "url": "http://arxiv.org/abs/2612.05227v1",
           "score": 0.468,
           "trust_tier": "research"
-        },
-        {
-          "source_id": "huggingface_models",
-          "title": "smart-force/xandra-training-state — text-generation",
-          "url": "https://huggingface.co/smart-force/xandra-training-state",
-          "score": 0.466,
-          "trust_tier": "official"
         }
       ],
       "tier": "free",
@@ -100,61 +150,11 @@
       "is_featured": true,
       "is_new": true,
       "version": 1,
-      "publishedAt": "2026-12-05T18:36:15+00:00",
-      "updatedAt": "2026-12-05T18:36:15+00:00",
-      "sortOrder": 1
-    },
-    {
-      "id": "text-to-image-solutions",
-      "title_ar": "تقديم حلول توليد الصور من النصوص",
-      "thesis_ar": "تزايد الطلب على محتوى مرئي مخصص يعزز تجربة المستخدم. يمكن استخدام نماذج توليد الصور من النصوص لتلبية هذا الطلب في مجالات متعددة.",
-      "buyer_ar": "شركات التسويق والإعلانات",
-      "sellable_product_ar": "خدمة توليد صور مخصصة من نصوص",
-      "first_paid_test_ar": "تقديم نموذج أولي لتوليد صورة بناءً على وصف نصي من عميل محتمل",
-      "tools_ar": "نموذج توليد الصور، واجهة برمجة التطبيقات، منصة استضافة",
-      "capital_ar": "منخفض",
-      "evidence_ids": [
-        "huggingface_models:haoyuhsu/Unified-LDM-release",
-        "huggingface_models:rodders81/emwall",
-        "huggingface_models:venusleeyous/xielinyue-lora"
-      ],
-      "confidence": 0.7,
-      "source": "openai",
-      "signal_count": 3,
-      "avg_score": 0.49,
-      "evidence_items": [
-        {
-          "source_id": "huggingface_models",
-          "title": "haoyuhsu/Unified-LDM-release — text-to-image",
-          "url": "https://huggingface.co/haoyuhsu/Unified-LDM-release",
-          "score": 0.499,
-          "trust_tier": "official"
-        },
-        {
-          "source_id": "huggingface_models",
-          "title": "rodders81/emwall — text-to-image",
-          "url": "https://huggingface.co/rodders81/emwall",
-          "score": 0.488,
-          "trust_tier": "official"
-        },
-        {
-          "source_id": "huggingface_models",
-          "title": "venusleeyous/xielinyue-lora — text-to-image",
-          "url": "https://huggingface.co/venusleeyous/xielinyue-lora",
-          "score": 0.488,
-          "trust_tier": "official"
-        }
-      ],
-      "tier": "free",
-      "status": "published",
-      "is_featured": true,
-      "is_new": true,
-      "version": 1,
-      "publishedAt": "2026-12-05T18:36:15+00:00",
-      "updatedAt": "2026-12-05T18:36:15+00:00",
+      "publishedAt": "2026-12-06T01:25:00+00:00",
+      "updatedAt": "2026-12-06T01:25:00+00:00",
       "sortOrder": 2
     }
   ],
-  "tiered_at": "2026-12-05T18:36:15+00:00",
+  "tiered_at": "2026-12-06T01:25:00+00:00",
   "free_preview_count": 3
 }
