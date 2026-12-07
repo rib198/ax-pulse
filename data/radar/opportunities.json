@@ -1,67 +1,46 @@
 {
-  "generated_at": "2026-12-06T18:27:12+00:00",
+  "generated_at": "2026-12-07T01:39:24+00:00",
   "source": "agent_pipeline_v1+openai",
   "note_ar": "فرص مبنية على إشارات حقيقية. التكرار عبر الوقت يرفع الثقة.",
-  "corpus_count": 841,
+  "corpus_count": 835,
   "opportunities": [
     {
-      "id": "multimodal-ai-agents",
-      "title_ar": "تطوير وكلاء ذكاء اصطناعي متعدد الوسائط",
-      "thesis_ar": "تزايد الطلب على وكلاء ذكاء اصطناعي يمكنهم التعامل مع النص والصورة. هذه التكنولوجيا يمكن أن تحسن تجربة المستخدم في التطبيقات المتعددة.",
-      "buyer_ar": "شركات تطوير البرمجيات والتطبيقات",
-      "sellable_product_ar": "وكيل ذكاء اصطناعي متعدد الوسائط",
-      "first_paid_test_ar": "إنشاء نموذج أولي لوكيل ذكاء اصطناعي لمهمة محددة",
-      "tools_ar": "Hugging Face, PyTorch, OpenAI API",
-      "capital_ar": "متوسط",
+      "id": "text-to-image-generation",
+      "title_ar": "توليد الصور من النصوص",
+      "thesis_ar": "تزايد الطلب على أدوات توليد الصور من النصوص في مجالات مثل التسويق والفن. النماذج الجديدة تقدم جودة عالية وسرعة في الإنتاج.",
+      "buyer_ar": "وكالات التسويق، الفنانين، الشركات الناشئة في مجال التكنولوجيا",
+      "sellable_product_ar": "خدمة توليد صور مخصصة بناءً على أوصاف نصية",
+      "first_paid_test_ar": "تقديم نموذج أولي لتوليد صورة واحدة بناءً على وصف نصي محدد",
+      "tools_ar": "نموذج توليد الصور، واجهة برمجة التطبيقات، منصة تسويق",
+      "capital_ar": "منخفض",
       "evidence_ids": [
-        "master-is-six/Omni-Agent-Qwen3.5-9B-Uncensored-GGUF",
-        "zisbraindead/Qwen4-35B-A3B-JARVIS-FP8",
-        "master-is-six/Prompt-Omni-Qwen3.5-9B-Uncensored"
+        "huggingface_models:Artples/LAI-ImageGeneration-vSDXL-1",
+        "huggingface_models:Artples/LAI-ImageGeneration-vSDXL-2",
+        "huggingface_models:guillekenzo/aros-3450a5b7-Gray"
       ],
       "confidence": 0.8,
       "source": "openai",
-      "signal_count": 6,
+      "signal_count": 3,
       "avg_score": 0.49,
       "evidence_items": [
         {
           "source_id": "huggingface_models",
-          "title": "NoMusic/LSLM-1 — text-generation",
-          "url": "https://huggingface.co/NoMusic/LSLM-1",
+          "title": "Artples/LAI-ImageGeneration-vSDXL-1 — text-to-image",
+          "url": "https://huggingface.co/Artples/LAI-ImageGeneration-vSDXL-1",
           "score": 0.488,
           "trust_tier": "official"
         },
         {
           "source_id": "huggingface_models",
-          "title": "master-is-six/Omni-Agent-Qwen3.5-9B-Uncensored-GGUF — image-text-to-text",
-          "url": "https://huggingface.co/master-is-six/Omni-Agent-Qwen3.5-9B-Uncensored-GGUF",
+          "title": "Artples/LAI-ImageGeneration-vSDXL-2 — text-to-image",
+          "url": "https://huggingface.co/Artples/LAI-ImageGeneration-vSDXL-2",
           "score": 0.488,
           "trust_tier": "official"
         },
         {
           "source_id": "huggingface_models",
-          "title": "zisbraindead/Qwen4-35B-A3B-JARVIS-FP8 — image-text-to-text",
-          "url": "https://huggingface.co/zisbraindead/Qwen4-35B-A3B-JARVIS-FP8",
-          "score": 0.488,
-          "trust_tier": "official"
-        },
-        {
-          "source_id": "huggingface_models",
-          "title": "rodders81/l-ura — text-to-image",
-          "url": "https://huggingface.co/rodders81/l-ura",
-          "score": 0.488,
-          "trust_tier": "official"
-        },
-        {
-          "source_id": "huggingface_models",
-          "title": "Nbunberry/xzn-person — text-to-image",
-          "url": "https://huggingface.co/Nbunberry/xzn-person",
-          "score": 0.488,
-          "trust_tier": "official"
-        },
-        {
-          "source_id": "huggingface_models",
-          "title": "rodders81/chloek — text-to-image",
-          "url": "https://huggingface.co/rodders81/chloek",
+          "title": "guillekenzo/aros-3450a5b7-Gray — text-to-image",
+          "url": "https://huggingface.co/guillekenzo/aros-3450a5b7-Gray",
           "score": 0.488,
           "trust_tier": "official"
         }
@@ -71,69 +50,48 @@
       "is_featured": true,
       "is_new": true,
       "version": 1,
-      "publishedAt": "2026-12-06T18:27:12+00:00",
-      "updatedAt": "2026-12-06T18:27:12+00:00",
+      "publishedAt": "2026-12-07T01:39:24+00:00",
+      "updatedAt": "2026-12-07T01:39:24+00:00",
       "sortOrder": 0
     },
     {
-      "id": "text-to-image-models",
-      "title_ar": "تطوير نماذج تحويل النص إلى صورة",
-      "thesis_ar": "تزايد الاهتمام بتطبيقات تحويل النص إلى صورة، مما يفتح المجال لتطوير نماذج مبتكرة. هذه التكنولوجيا يمكن أن تلبي احتياجات السوق في مجالات الإعلانات والتصميم.",
-      "buyer_ar": "شركات الإعلانات والتصميم الرقمي",
-      "sellable_product_ar": "نموذج تحويل النص إلى صورة مخصص",
-      "first_paid_test_ar": "تقديم نموذج تجريبي لتحويل النص إلى صورة لعميل محتمل",
-      "tools_ar": "Hugging Face, Python, TensorFlow",
+      "id": "text-generation-for-business",
+      "title_ar": "توليد النصوص للأعمال",
+      "thesis_ar": "تزايد الاعتماد على الذكاء الاصطناعي في كتابة المحتوى وتوليد النصوص للأغراض التجارية. النماذج الجديدة تقدم إمكانيات متقدمة.",
+      "buyer_ar": "شركات المحتوى، المدونين، وكالات الإعلان",
+      "sellable_product_ar": "خدمة كتابة محتوى آلي مخصصة",
+      "first_paid_test_ar": "تقديم نص مكتوب تلقائيًا لمقالة قصيرة كاختبار",
+      "tools_ar": "نموذج توليد النصوص، واجهة برمجة التطبيقات، منصة تسويق",
       "capital_ar": "منخفض",
       "evidence_ids": [
-        "rodders81/l-ura",
-        "Nbunberry/xzn-person",
-        "rodders81/chloek"
+        "huggingface_models:OpenAsym/HighAgency-26B-A3B",
+        "huggingface_models:Arko007/Zenyx-100M-Base",
+        "huggingface_models:Way56/qwen3-8b-reflex-merged"
       ],
-      "confidence": 0.7,
+      "confidence": 0.75,
       "source": "openai",
-      "signal_count": 6,
+      "signal_count": 3,
       "avg_score": 0.49,
       "evidence_items": [
         {
           "source_id": "huggingface_models",
-          "title": "NoMusic/LSLM-1 — text-generation",
-          "url": "https://huggingface.co/NoMusic/LSLM-1",
+          "title": "OpenAsym/HighAgency-26B-A3B — text-generation",
+          "url": "https://huggingface.co/OpenAsym/HighAgency-26B-A3B",
+          "score": 0.516,
+          "trust_tier": "official"
+        },
+        {
+          "source_id": "huggingface_models",
+          "title": "Arko007/Zenyx-100M-Base — text-generation",
+          "url": "https://huggingface.co/Arko007/Zenyx-100M-Base",
           "score": 0.488,
           "trust_tier": "official"
         },
         {
           "source_id": "huggingface_models",
-          "title": "master-is-six/Omni-Agent-Qwen3.5-9B-Uncensored-GGUF — image-text-to-text",
-          "url": "https://huggingface.co/master-is-six/Omni-Agent-Qwen3.5-9B-Uncensored-GGUF",
-          "score": 0.488,
-          "trust_tier": "official"
-        },
-        {
-          "source_id": "huggingface_models",
-          "title": "zisbraindead/Qwen4-35B-A3B-JARVIS-FP8 — image-text-to-text",
-          "url": "https://huggingface.co/zisbraindead/Qwen4-35B-A3B-JARVIS-FP8",
-          "score": 0.488,
-          "trust_tier": "official"
-        },
-        {
-          "source_id": "huggingface_models",
-          "title": "rodders81/l-ura — text-to-image",
-          "url": "https://huggingface.co/rodders81/l-ura",
-          "score": 0.488,
-          "trust_tier": "official"
-        },
-        {
-          "source_id": "huggingface_models",
-          "title": "Nbunberry/xzn-person — text-to-image",
-          "url": "https://huggingface.co/Nbunberry/xzn-person",
-          "score": 0.488,
-          "trust_tier": "official"
-        },
-        {
-          "source_id": "huggingface_models",
-          "title": "rodders81/chloek — text-to-image",
-          "url": "https://huggingface.co/rodders81/chloek",
-          "score": 0.488,
+          "title": "Way56/qwen3-8b-reflex-merged — text-generation",
+          "url": "https://huggingface.co/Way56/qwen3-8b-reflex-merged",
+          "score": 0.466,
           "trust_tier": "official"
         }
       ],
@@ -142,82 +100,61 @@
       "is_featured": true,
       "is_new": true,
       "version": 1,
-      "publishedAt": "2026-12-06T18:27:12+00:00",
-      "updatedAt": "2026-12-06T18:27:12+00:00",
+      "publishedAt": "2026-12-07T01:39:24+00:00",
+      "updatedAt": "2026-12-07T01:39:24+00:00",
       "sortOrder": 1
     },
     {
-      "id": "custom-ai-solutions",
-      "title_ar": "تطوير حلول ذكاء اصطناعي مخصصة",
-      "thesis_ar": "تزايد الطلب على حلول الذكاء الاصطناعي المخصصة التي تلبي احتياجات محددة. يمكن أن توفر هذه الحلول قيمة كبيرة للشركات.",
-      "buyer_ar": "الشركات الصغيرة والمتوسطة",
-      "sellable_product_ar": "حلول ذكاء اصطناعي مخصصة",
-      "first_paid_test_ar": "تقديم استشارة مدفوعة لتحديد احتياجات الذكاء الاصطناعي",
-      "tools_ar": "Hugging Face, Python, Google Cloud",
-      "capital_ar": "منخفض",
+      "id": "ai-safety-research",
+      "title_ar": "أبحاث سلامة الذكاء الاصطناعي",
+      "thesis_ar": "تزايد الاهتمام بأبحاث سلامة الذكاء الاصطناعي في ظل المخاطر المحتملة. هناك حاجة ملحة لتطوير نماذج أكثر أمانًا.",
+      "buyer_ar": "شركات التكنولوجيا، المؤسسات البحثية، الحكومات",
+      "sellable_product_ar": "استشارات في سلامة الذكاء الاصطناعي وتطوير نماذج آمنة",
+      "first_paid_test_ar": "تقديم دراسة حالة حول نموذج معين وتقييم سلامته",
+      "tools_ar": "أدوات تحليل البيانات، نماذج الذكاء الاصطناعي، منصات بحثية",
+      "capital_ar": "متوسط",
       "evidence_ids": [
-        "Vxtzq/Crowd-v1.5",
-        "Shrijanagain/SPEED2-V0-0B7-CPT-SFT-fp8cpt",
-        "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
+        "huggingface_models:emergent-misalignment-project/Emergent_Misalignment_Project",
+        "arxiv_papers:2612.06157v1",
+        "huggingface_models:Natebots/qwen4-35b-a3b-hermes-rl-112e-mlx"
       ],
-      "confidence": 0.65,
+      "confidence": 0.7,
       "source": "openai",
-      "signal_count": 6,
-      "avg_score": 0.49,
+      "signal_count": 3,
+      "avg_score": 0.47,
       "evidence_items": [
         {
+          "source_id": "arxiv_papers",
+          "title": "MedLean: A Modest Step Toward Reviving Formal Medical Verification as a Safety World Model in the Era of MLLMs",
+          "url": "http://arxiv.org/abs/2612.06157v1",
+          "score": 0.477,
+          "trust_tier": "research"
+        },
+        {
           "source_id": "huggingface_models",
-          "title": "NoMusic/LSLM-1 — text-generation",
-          "url": "https://huggingface.co/NoMusic/LSLM-1",
-          "score": 0.488,
+          "title": "emergent-misalignment-project/Emergent_Misalignment_Project — text-generation",
+          "url": "https://huggingface.co/emergent-misalignment-project/Emergent_Misalignment_Project",
+          "score": 0.466,
           "trust_tier": "official"
         },
         {
           "source_id": "huggingface_models",
-          "title": "master-is-six/Omni-Agent-Qwen3.5-9B-Uncensored-GGUF — image-text-to-text",
-          "url": "https://huggingface.co/master-is-six/Omni-Agent-Qwen3.5-9B-Uncensored-GGUF",
-          "score": 0.488,
-          "trust_tier": "official"
-        },
-        {
-          "source_id": "huggingface_models",
-          "title": "zisbraindead/Qwen4-35B-A3B-JARVIS-FP8 — image-text-to-text",
-          "url": "https://huggingface.co/zisbraindead/Qwen4-35B-A3B-JARVIS-FP8",
-          "score": 0.488,
-          "trust_tier": "official"
-        },
-        {
-          "source_id": "huggingface_models",
-          "title": "rodders81/l-ura — text-to-image",
-          "url": "https://huggingface.co/rodders81/l-ura",
-          "score": 0.488,
-          "trust_tier": "official"
-        },
-        {
-          "source_id": "huggingface_models",
-          "title": "Nbunberry/xzn-person — text-to-image",
-          "url": "https://huggingface.co/Nbunberry/xzn-person",
-          "score": 0.488,
-          "trust_tier": "official"
-        },
-        {
-          "source_id": "huggingface_models",
-          "title": "rodders81/chloek — text-to-image",
-          "url": "https://huggingface.co/rodders81/chloek",
-          "score": 0.488,
+          "title": "Natebots/qwen4-35b-a3b-hermes-rl-112e-mlx — text-generation",
+          "url": "https://huggingface.co/Natebots/qwen4-35b-a3b-hermes-rl-112e-mlx",
+          "score": 0.466,
           "trust_tier": "official"
         }
       ],
       "tier": "free",
       "status": "published",
-      "is_featured": false,
+      "is_featured": true,
       "is_new": true,
       "version": 1,
-      "publishedAt": "2026-12-06T18:27:12+00:00",
-      "updatedAt": "2026-12-06T18:27:12+00:00",
+      "publishedAt": "2026-12-07T01:39:24+00:00",
+      "updatedAt": "2026-12-07T01:39:24+00:00",
       "sortOrder": 2
     }
   ],
-  "tiered_at": "2026-12-06T18:27:12+00:00",
+  "tiered_at": "2026-12-07T01:39:24+00:00",
   "free_preview_count": 3
 }
