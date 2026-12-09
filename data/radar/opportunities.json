@@ -1,48 +1,69 @@
 {
-  "generated_at": "2026-12-09T00:30:57+00:00",
+  "generated_at": "2026-12-09T13:58:18+00:00",
   "source": "agent_pipeline_v1+openai",
   "note_ar": "فرص مبنية على إشارات حقيقية. التكرار عبر الوقت يرفع الثقة.",
-  "corpus_count": 828,
+  "corpus_count": 823,
   "opportunities": [
     {
-      "id": "text-to-image-models",
-      "title_ar": "تطوير نماذج تحويل النص إلى صورة",
-      "thesis_ar": "تزايد الطلب على نماذج تحويل النص إلى صورة في السوق العربي، مما يوفر فرصة لتطوير حلول مخصصة. يمكن استخدام هذه النماذج في مجالات مثل التسويق والإعلانات.",
-      "buyer_ar": "شركات التسويق والإعلانات، منصات التواصل الاجتماعي",
-      "sellable_product_ar": "نموذج مخصص لتحويل النص إلى صورة",
-      "first_paid_test_ar": "تقديم نموذج تجريبي لتحويل نصوص بسيطة إلى صور",
-      "tools_ar": "Hugging Face، أدوات تطوير نماذج الذكاء الاصطناعي، بنية تحتية سحابية",
+      "id": "automated-vulnerability-detection",
+      "title_ar": "تطوير نظام للكشف التلقائي عن الثغرات",
+      "thesis_ar": "تزايد الاعتماد على البرمجيات يجعل من الضروري تحسين أمان التطبيقات. تقنيات الكشف عن الثغرات باستخدام نماذج اللغة الكبيرة يمكن أن توفر حلولاً فعالة وسريعة.",
+      "buyer_ar": "شركات البرمجيات ومزودي الخدمات السحابية",
+      "sellable_product_ar": "نظام كشف تلقائي عن الثغرات الأمنية",
+      "first_paid_test_ar": "تقديم خدمة فحص أمني مجاني لعدد محدود من التطبيقات",
+      "tools_ar": "نماذج اللغة الكبيرة، أدوات تحليل الشيفرة، واجهات برمجة التطبيقات",
       "capital_ar": "منخفض",
       "evidence_ids": [
-        "huggingface_models:rodders81/marye",
-        "huggingface_models:rodders81/katheriner",
-        "huggingface_models:Shero448/tomoe"
+        "2612.13651v1",
+        "2612.13578v1",
+        "2612.13505v1"
       ],
       "confidence": 0.8,
       "source": "openai",
-      "signal_count": 3,
-      "avg_score": 0.49,
+      "signal_count": 6,
+      "avg_score": 0.5,
       "evidence_items": [
         {
-          "source_id": "huggingface_models",
-          "title": "rodders81/marye — text-to-image",
-          "url": "https://huggingface.co/rodders81/marye",
-          "score": 0.488,
-          "trust_tier": "official"
+          "source_id": "huggingface_daily_papers",
+          "title": "AutoResearch Arena: An Evidence-Linked Benchmark for Auto-research Agents",
+          "url": "https://huggingface.co/papers/2612.10395",
+          "score": 0.506,
+          "trust_tier": "research"
         },
         {
-          "source_id": "huggingface_models",
-          "title": "rodders81/katheriner — text-to-image",
-          "url": "https://huggingface.co/rodders81/katheriner",
-          "score": 0.488,
-          "trust_tier": "official"
+          "source_id": "arxiv_papers",
+          "title": "ARGOT: Detecting Zero-Day Vulnerabilities via Natural-Language Intermediate Representation",
+          "url": "http://arxiv.org/abs/2612.13651v1",
+          "score": 0.504,
+          "trust_tier": "research"
         },
         {
-          "source_id": "huggingface_models",
-          "title": "Shero448/tomoe — text-to-image",
-          "url": "https://huggingface.co/Shero448/tomoe",
-          "score": 0.488,
-          "trust_tier": "official"
+          "source_id": "arxiv_papers",
+          "title": "Micro-Perturb: An Automated Perturbation-Based Framework for Evaluating LLMs on Table-Text Weakness Detection",
+          "url": "http://arxiv.org/abs/2612.13188v1",
+          "score": 0.501,
+          "trust_tier": "research"
+        },
+        {
+          "source_id": "huggingface_daily_papers",
+          "title": "FireAnt: Frugal Inference and Resource-Efficient Agent for On-device Phone Control",
+          "url": "https://huggingface.co/papers/2612.06285",
+          "score": 0.499,
+          "trust_tier": "research"
+        },
+        {
+          "source_id": "huggingface_daily_papers",
+          "title": "ECOS: Exploration-Calibrated On-Policy Self-Distillation",
+          "url": "https://huggingface.co/papers/2612.09310",
+          "score": 0.494,
+          "trust_tier": "research"
+        },
+        {
+          "source_id": "arxiv_papers",
+          "title": "Rethinking LLM-based Web Vulnerability Scanning with Bounded Agency",
+          "url": "http://arxiv.org/abs/2612.13578v1",
+          "score": 0.489,
+          "trust_tier": "research"
         }
       ],
       "tier": "free",
@@ -50,49 +71,70 @@
       "is_featured": true,
       "is_new": true,
       "version": 1,
-      "publishedAt": "2026-12-09T00:30:57+00:00",
-      "updatedAt": "2026-12-09T00:30:57+00:00",
+      "publishedAt": "2026-12-09T13:58:18+00:00",
+      "updatedAt": "2026-12-09T13:58:18+00:00",
       "sortOrder": 0
     },
     {
-      "id": "text-generation-models",
-      "title_ar": "إنشاء نماذج توليد النصوص",
-      "thesis_ar": "تزايد الحاجة إلى نماذج توليد النصوص في المحتوى الرقمي ووسائل التواصل الاجتماعي. هذه النماذج يمكن أن تساعد في تحسين تجربة المستخدم وزيادة التفاعل.",
-      "buyer_ar": "شركات المحتوى الرقمي، منصات التواصل الاجتماعي",
-      "sellable_product_ar": "نموذج توليد نصوص مخصص",
-      "first_paid_test_ar": "تقديم نموذج تجريبي لتوليد نصوص قصيرة",
-      "tools_ar": "Hugging Face، أدوات تطوير نماذج الذكاء الاصطناعي، بنية تحتية سحابية",
-      "capital_ar": "منخفض",
+      "id": "on-device-image-generation",
+      "title_ar": "تطوير تطبيق لتوليد الصور على الأجهزة المحمولة",
+      "thesis_ar": "الطلب المتزايد على التطبيقات التي توفر توليد الصور مباشرة على الأجهزة المحمولة يفتح فرصًا جديدة. الحلول الفعالة من حيث الموارد يمكن أن تستقطب شريحة واسعة من المستخدمين.",
+      "buyer_ar": "مطورون ومستخدمون نهائيون",
+      "sellable_product_ar": "تطبيق لتوليد وتحرير الصور على الأجهزة المحمولة",
+      "first_paid_test_ar": "تقديم نسخة تجريبية مجانية مع ميزات مدفوعة",
+      "tools_ar": "نماذج توليد الصور، أدوات تطوير التطبيقات، واجهات المستخدم",
+      "capital_ar": "متوسط",
       "evidence_ids": [
-        "huggingface_models:cipherxsnier/ocean-code",
-        "huggingface_models:dendriteholdings/Ingot-XLVII-27B-Q2",
-        "huggingface_models:dendriteholdings/Ingot-XLVII-27B-MLX-2bit"
+        "2612.06285",
+        "2612.12225",
+        "2612.13684v1"
       ],
       "confidence": 0.75,
       "source": "openai",
-      "signal_count": 3,
-      "avg_score": 0.47,
+      "signal_count": 6,
+      "avg_score": 0.5,
       "evidence_items": [
         {
-          "source_id": "huggingface_models",
-          "title": "cipherxsnier/ocean-code — text-generation",
-          "url": "https://huggingface.co/cipherxsnier/ocean-code",
-          "score": 0.466,
-          "trust_tier": "official"
+          "source_id": "huggingface_daily_papers",
+          "title": "AutoResearch Arena: An Evidence-Linked Benchmark for Auto-research Agents",
+          "url": "https://huggingface.co/papers/2612.10395",
+          "score": 0.506,
+          "trust_tier": "research"
         },
         {
-          "source_id": "huggingface_models",
-          "title": "dendriteholdings/Ingot-XLVII-27B-Q2 — text-generation",
-          "url": "https://huggingface.co/dendriteholdings/Ingot-XLVII-27B-Q2",
-          "score": 0.466,
-          "trust_tier": "official"
+          "source_id": "arxiv_papers",
+          "title": "ARGOT: Detecting Zero-Day Vulnerabilities via Natural-Language Intermediate Representation",
+          "url": "http://arxiv.org/abs/2612.13651v1",
+          "score": 0.504,
+          "trust_tier": "research"
         },
         {
-          "source_id": "huggingface_models",
-          "title": "dendriteholdings/Ingot-XLVII-27B-MLX-2bit — text-generation",
-          "url": "https://huggingface.co/dendriteholdings/Ingot-XLVII-27B-MLX-2bit",
-          "score": 0.466,
-          "trust_tier": "official"
+          "source_id": "arxiv_papers",
+          "title": "Micro-Perturb: An Automated Perturbation-Based Framework for Evaluating LLMs on Table-Text Weakness Detection",
+          "url": "http://arxiv.org/abs/2612.13188v1",
+          "score": 0.501,
+          "trust_tier": "research"
+        },
+        {
+          "source_id": "huggingface_daily_papers",
+          "title": "FireAnt: Frugal Inference and Resource-Efficient Agent for On-device Phone Control",
+          "url": "https://huggingface.co/papers/2612.06285",
+          "score": 0.499,
+          "trust_tier": "research"
+        },
+        {
+          "source_id": "huggingface_daily_papers",
+          "title": "ECOS: Exploration-Calibrated On-Policy Self-Distillation",
+          "url": "https://huggingface.co/papers/2612.09310",
+          "score": 0.494,
+          "trust_tier": "research"
+        },
+        {
+          "source_id": "arxiv_papers",
+          "title": "Rethinking LLM-based Web Vulnerability Scanning with Bounded Agency",
+          "url": "http://arxiv.org/abs/2612.13578v1",
+          "score": 0.489,
+          "trust_tier": "research"
         }
       ],
       "tier": "free",
@@ -100,42 +142,70 @@
       "is_featured": true,
       "is_new": true,
       "version": 1,
-      "publishedAt": "2026-12-09T00:30:57+00:00",
-      "updatedAt": "2026-12-09T00:30:57+00:00",
+      "publishedAt": "2026-12-09T13:58:18+00:00",
+      "updatedAt": "2026-12-09T13:58:18+00:00",
       "sortOrder": 1
     },
     {
-      "id": "image-text-to-text-models",
-      "title_ar": "تطوير نماذج تحويل الصورة إلى نص",
-      "thesis_ar": "تزايد استخدام الصور في المحتوى الرقمي يوفر فرصة لتطوير نماذج تحول الصورة إلى نص. هذه النماذج يمكن أن تعزز من إمكانية الوصول وتحسين تجربة المستخدم.",
-      "buyer_ar": "شركات التكنولوجيا، منصات التواصل الاجتماعي",
-      "sellable_product_ar": "نموذج تحويل الصورة إلى نص",
-      "first_paid_test_ar": "تقديم نموذج تجريبي لتحويل صورة بسيطة إلى نص",
-      "tools_ar": "Hugging Face، أدوات تطوير نماذج الذكاء الاصطناعي، بنية تحتية سحابية",
+      "id": "voice-interaction-agent",
+      "title_ar": "إنشاء وكيل تفاعلي صوتي",
+      "thesis_ar": "تزايد استخدام المساعدات الصوتية يعزز الحاجة لوكلاء تفاعليين متقدمين. الحلول المفتوحة المصدر يمكن أن تتيح الوصول إلى تقنيات متطورة بتكاليف منخفضة.",
+      "buyer_ar": "شركات التقنية ومطورو التطبيقات",
+      "sellable_product_ar": "وكيل تفاعلي صوتي مفتوح المصدر",
+      "first_paid_test_ar": "تقديم نسخة تجريبية مجانية مع ميزات إضافية مدفوعة",
+      "tools_ar": "نماذج التعرف على الصوت، أدوات تطوير البرمجيات، واجهات برمجة التطبيقات",
       "capital_ar": "منخفض",
       "evidence_ids": [
-        "huggingface_models:SWE-at-Scale/SWE-at-Scale-SFT",
-        "huggingface_models:master-is-six/Jumping-Omni-Qwen4-35B-A3B-Uncensored",
-        "huggingface_models:weunfold/zelo"
+        "2612.13684v1",
+        "2612.13505v1",
+        "2612.13188v1"
       ],
       "confidence": 0.7,
       "source": "openai",
-      "signal_count": 2,
-      "avg_score": 0.47,
+      "signal_count": 6,
+      "avg_score": 0.5,
       "evidence_items": [
         {
-          "source_id": "huggingface_models",
-          "title": "SWE-at-Scale/SWE-at-Scale-SFT — image-text-to-text",
-          "url": "https://huggingface.co/SWE-at-Scale/SWE-at-Scale-SFT",
-          "score": 0.466,
-          "trust_tier": "official"
+          "source_id": "huggingface_daily_papers",
+          "title": "AutoResearch Arena: An Evidence-Linked Benchmark for Auto-research Agents",
+          "url": "https://huggingface.co/papers/2612.10395",
+          "score": 0.506,
+          "trust_tier": "research"
         },
         {
-          "source_id": "huggingface_models",
-          "title": "weunfold/zelo — image-text-to-text",
-          "url": "https://huggingface.co/weunfold/zelo",
-          "score": 0.466,
-          "trust_tier": "official"
+          "source_id": "arxiv_papers",
+          "title": "ARGOT: Detecting Zero-Day Vulnerabilities via Natural-Language Intermediate Representation",
+          "url": "http://arxiv.org/abs/2612.13651v1",
+          "score": 0.504,
+          "trust_tier": "research"
+        },
+        {
+          "source_id": "arxiv_papers",
+          "title": "Micro-Perturb: An Automated Perturbation-Based Framework for Evaluating LLMs on Table-Text Weakness Detection",
+          "url": "http://arxiv.org/abs/2612.13188v1",
+          "score": 0.501,
+          "trust_tier": "research"
+        },
+        {
+          "source_id": "huggingface_daily_papers",
+          "title": "FireAnt: Frugal Inference and Resource-Efficient Agent for On-device Phone Control",
+          "url": "https://huggingface.co/papers/2612.06285",
+          "score": 0.499,
+          "trust_tier": "research"
+        },
+        {
+          "source_id": "huggingface_daily_papers",
+          "title": "ECOS: Exploration-Calibrated On-Policy Self-Distillation",
+          "url": "https://huggingface.co/papers/2612.09310",
+          "score": 0.494,
+          "trust_tier": "research"
+        },
+        {
+          "source_id": "arxiv_papers",
+          "title": "Rethinking LLM-based Web Vulnerability Scanning with Bounded Agency",
+          "url": "http://arxiv.org/abs/2612.13578v1",
+          "score": 0.489,
+          "trust_tier": "research"
         }
       ],
       "tier": "free",
@@ -143,11 +213,11 @@
       "is_featured": true,
       "is_new": true,
       "version": 1,
-      "publishedAt": "2026-12-09T00:30:57+00:00",
-      "updatedAt": "2026-12-09T00:30:57+00:00",
+      "publishedAt": "2026-12-09T13:58:18+00:00",
+      "updatedAt": "2026-12-09T13:58:18+00:00",
       "sortOrder": 2
     }
   ],
-  "tiered_at": "2026-12-09T00:30:57+00:00",
+  "tiered_at": "2026-12-09T13:58:18+00:00",
   "free_preview_count": 3
 }
