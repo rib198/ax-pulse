@@ -1,66 +1,68 @@
 {
-  "generated_at": "2026-12-10T04:52:43+00:00",
+  "generated_at": "2026-12-10T21:39:18+00:00",
   "source": "agent_pipeline_v1+openai",
   "note_ar": "فرص مبنية على إشارات حقيقية. التكرار عبر الوقت يرفع الثقة.",
-  "corpus_count": 843,
+  "corpus_count": 845,
   "opportunities": [
     {
-      "id": "automated-arabic-employment-contract-review",
-      "title_ar": "مراجعة عقود العمل العربية تلقائيًا",
-      "thesis_ar": "توجد حاجة ملحة لأدوات تساعد الشركات في مراجعة عقود العمل لضمان الامتثال للقوانين المحلية. يمكن أن توفر هذه الأدوات الوقت وتقلل من الأخطاء البشرية.",
-      "buyer_ar": "الشركات الصغيرة والمتوسطة في السعودية",
-      "sellable_product_ar": "أداة مراجعة عقود العمل باستخدام الذكاء الاصطناعي",
-      "first_paid_test_ar": "تقديم مراجعة لعقد عمل واحد مقابل رسوم رمزية",
-      "tools_ar": "نموذج لغة عربي، واجهة مستخدم، قاعدة بيانات للعقود",
-      "capital_ar": "منخفض",
+      "id": "medical-image-segmentation",
+      "title_ar": "تحسين تقنيات تقسيم الصور الطبية",
+      "thesis_ar": "تظهر الأبحاث الحالية قدرة نماذج الذكاء الاصطناعي على تحسين تقسيم الصور الطبية. مع تزايد الاعتماد على الذكاء الاصطناعي في الرعاية الصحية، هناك حاجة ملحة لتطوير أدوات أكثر دقة وفاعلية.",
+      "buyer_ar": "مستشفيات ومراكز طبية",
+      "sellable_product_ar": "أداة تقسيم صور طبية تعتمد على الذكاء الاصطناعي",
+      "first_paid_test_ar": "تقديم نموذج أولي لتحليل صورة طبية واحدة",
+      "tools_ar": "نموذج ذكاء اصطناعي، بيانات طبية، واجهة مستخدم",
+      "capital_ar": "متوسط",
       "evidence_ids": [
-        "arxiv_papers:2612.14920"
+        "2612.14050",
+        "2612.14821v1",
+        "2612.15271v1"
       ],
       "confidence": 0.8,
       "source": "openai",
       "signal_count": 6,
-      "avg_score": 0.5,
+      "avg_score": 0.47,
       "evidence_items": [
         {
-          "source_id": "huggingface_daily_papers",
-          "title": "MedSWE-Bench: A Benchmark for Biomedical Software Engineering Agents",
-          "url": "https://huggingface.co/papers/2612.01540",
-          "score": 0.527,
-          "trust_tier": "research"
+          "source_id": "huggingface_models",
+          "title": "webbrain-one/WebBrain-LingLoop-2-8B-A1.3B — image-text-to-text",
+          "url": "https://huggingface.co/webbrain-one/WebBrain-LingLoop-2-8B-A1.3B",
+          "score": 0.472,
+          "trust_tier": "official"
+        },
+        {
+          "source_id": "huggingface_models",
+          "title": "marciano1111/karla — text-to-image",
+          "url": "https://huggingface.co/marciano1111/karla",
+          "score": 0.472,
+          "trust_tier": "official"
+        },
+        {
+          "source_id": "huggingface_models",
+          "title": "rodders81/christinachong — text-to-image",
+          "url": "https://huggingface.co/rodders81/christinachong",
+          "score": 0.472,
+          "trust_tier": "official"
         },
         {
           "source_id": "huggingface_daily_papers",
-          "title": "OpticsLab: Can LLM Agents Run Laboratory Experiments?",
-          "url": "https://huggingface.co/papers/2612.13082",
-          "score": 0.518,
+          "title": "GroupMedSAM: Lightweight Text-Guided Medical Image Segmentation via Group Fusion",
+          "url": "https://huggingface.co/papers/2612.14050",
+          "score": 0.47,
           "trust_tier": "research"
         },
         {
           "source_id": "arxiv_papers",
           "title": "LoRA Scope: Semantic Change Probing for LoRA Search and Evaluation",
           "url": "http://arxiv.org/abs/2612.14821v1",
-          "score": 0.504,
-          "trust_tier": "research"
-        },
-        {
-          "source_id": "huggingface_daily_papers",
-          "title": "Learning to Reason over Long-Horizon Personal Visual Data",
-          "url": "https://huggingface.co/papers/2612.15482",
-          "score": 0.489,
+          "score": 0.465,
           "trust_tier": "research"
         },
         {
           "source_id": "arxiv_papers",
-          "title": "Cooperation Bench: Tools Are Easy, People Are Hard",
-          "url": "http://arxiv.org/abs/2612.15271v1",
-          "score": 0.489,
-          "trust_tier": "research"
-        },
-        {
-          "source_id": "arxiv_papers",
-          "title": "CCVABench: Evaluating Virtual Agents in Telecom Contact Centers under Standard Operating Procedures",
-          "url": "http://arxiv.org/abs/2612.15236v1",
-          "score": 0.489,
+          "title": "KVBytePack: Diagnosing Byte-Level Prompt-Cache Breaks and Modeling Byte-Exact KV-Cache Compression",
+          "url": "http://arxiv.org/abs/2612.14019v1",
+          "score": 0.462,
           "trust_tier": "research"
         }
       ],
@@ -69,40 +71,69 @@
       "is_featured": true,
       "is_new": true,
       "version": 1,
-      "publishedAt": "2026-12-10T04:52:43+00:00",
-      "updatedAt": "2026-12-10T04:52:43+00:00",
+      "publishedAt": "2026-12-10T21:39:18+00:00",
+      "updatedAt": "2026-12-10T21:39:18+00:00",
       "sortOrder": 0
     },
     {
-      "id": "personal-ai-agents-for-user-context",
-      "title_ar": "وكلاء ذكاء اصطناعي شخصي لفهم سياق المستخدم",
-      "thesis_ar": "تزايد استخدام وكلاء الذكاء الاصطناعي الشخصي يعكس الحاجة لفهم أفضل لسياق المستخدم. يمكن لهذه الوكلاء تحسين تجربة المستخدم بشكل كبير.",
-      "buyer_ar": "شركات التكنولوجيا التي تقدم خدمات شخصية",
-      "sellable_product_ar": "منصة لوكلاء ذكاء اصطناعي شخصي",
-      "first_paid_test_ar": "تقديم تجربة مجانية لمدة شهر لوكيل واحد",
-      "tools_ar": "نموذج لغة، واجهة مستخدم، قاعدة بيانات للمستخدمين",
+      "id": "virtual-agents-in-contact-centers",
+      "title_ar": "تطوير وكلاء افتراضيين لمراكز الاتصال",
+      "thesis_ar": "تزايد الاعتماد على وكلاء الذكاء الاصطناعي في مراكز الاتصال يمكن أن يحسن من كفاءة الخدمة ويقلل من التكاليف. مع تقدم التكنولوجيا، يمكن تحسين التفاعل مع العملاء بشكل كبير.",
+      "buyer_ar": "شركات الاتصالات ومراكز الخدمة",
+      "sellable_product_ar": "نظام وكيل افتراضي مدعوم بالذكاء الاصطناعي",
+      "first_paid_test_ar": "تطبيق تجريبي لوكيل افتراضي على مجموعة صغيرة من العملاء",
+      "tools_ar": "نموذج لغة، بيانات تفاعل العملاء، واجهة برمجة التطبيقات",
       "capital_ar": "متوسط",
       "evidence_ids": [
-        "huggingface_daily_papers:2612.15482",
-        "huggingface_daily_papers:2612.13820"
+        "2612.15236",
+        "2612.15271v1",
+        "2612.14019v1"
       ],
-      "confidence": 0.7,
+      "confidence": 0.75,
       "source": "openai",
-      "signal_count": 2,
-      "avg_score": 0.49,
+      "signal_count": 6,
+      "avg_score": 0.47,
       "evidence_items": [
         {
-          "source_id": "huggingface_daily_papers",
-          "title": "Learning to Reason over Long-Horizon Personal Visual Data",
-          "url": "https://huggingface.co/papers/2612.15482",
-          "score": 0.489,
-          "trust_tier": "research"
+          "source_id": "huggingface_models",
+          "title": "webbrain-one/WebBrain-LingLoop-2-8B-A1.3B — image-text-to-text",
+          "url": "https://huggingface.co/webbrain-one/WebBrain-LingLoop-2-8B-A1.3B",
+          "score": 0.472,
+          "trust_tier": "official"
+        },
+        {
+          "source_id": "huggingface_models",
+          "title": "marciano1111/karla — text-to-image",
+          "url": "https://huggingface.co/marciano1111/karla",
+          "score": 0.472,
+          "trust_tier": "official"
+        },
+        {
+          "source_id": "huggingface_models",
+          "title": "rodders81/christinachong — text-to-image",
+          "url": "https://huggingface.co/rodders81/christinachong",
+          "score": 0.472,
+          "trust_tier": "official"
         },
         {
           "source_id": "huggingface_daily_papers",
-          "title": "PsyPhys-Bench: Can Vision-Language Models Perceive Psychological and Physiological States from Faces?",
-          "url": "https://huggingface.co/papers/2612.13820",
-          "score": 0.482,
+          "title": "GroupMedSAM: Lightweight Text-Guided Medical Image Segmentation via Group Fusion",
+          "url": "https://huggingface.co/papers/2612.14050",
+          "score": 0.47,
+          "trust_tier": "research"
+        },
+        {
+          "source_id": "arxiv_papers",
+          "title": "LoRA Scope: Semantic Change Probing for LoRA Search and Evaluation",
+          "url": "http://arxiv.org/abs/2612.14821v1",
+          "score": 0.465,
+          "trust_tier": "research"
+        },
+        {
+          "source_id": "arxiv_papers",
+          "title": "KVBytePack: Diagnosing Byte-Level Prompt-Cache Breaks and Modeling Byte-Exact KV-Cache Compression",
+          "url": "http://arxiv.org/abs/2612.14019v1",
+          "score": 0.462,
           "trust_tier": "research"
         }
       ],
@@ -111,11 +142,82 @@
       "is_featured": true,
       "is_new": true,
       "version": 1,
-      "publishedAt": "2026-12-10T04:52:43+00:00",
-      "updatedAt": "2026-12-10T04:52:43+00:00",
+      "publishedAt": "2026-12-10T21:39:18+00:00",
+      "updatedAt": "2026-12-10T21:39:18+00:00",
       "sortOrder": 1
+    },
+    {
+      "id": "text-to-image-models",
+      "title_ar": "تطوير نماذج تحويل النص إلى صورة",
+      "thesis_ar": "تزايد الاهتمام بنماذج تحويل النص إلى صورة يوفر فرصة كبيرة في مجالات الإبداع والتسويق. يمكن أن تساعد هذه النماذج الشركات في إنشاء محتوى بصري جذاب بسرعة.",
+      "buyer_ar": "وكالات التسويق والإعلانات",
+      "sellable_product_ar": "نموذج تحويل نص إلى صورة مخصص",
+      "first_paid_test_ar": "تقديم نموذج أولي لإنشاء صورة بناءً على نص محدد",
+      "tools_ar": "نموذج تحويل نص إلى صورة، بيانات تدريب، واجهة مستخدم",
+      "capital_ar": "منخفض",
+      "evidence_ids": [
+        "marciano1111/karla",
+        "rodders81/christinachong",
+        "Vxtzq/Crowd-v1.6"
+      ],
+      "confidence": 0.7,
+      "source": "openai",
+      "signal_count": 6,
+      "avg_score": 0.47,
+      "evidence_items": [
+        {
+          "source_id": "huggingface_models",
+          "title": "webbrain-one/WebBrain-LingLoop-2-8B-A1.3B — image-text-to-text",
+          "url": "https://huggingface.co/webbrain-one/WebBrain-LingLoop-2-8B-A1.3B",
+          "score": 0.472,
+          "trust_tier": "official"
+        },
+        {
+          "source_id": "huggingface_models",
+          "title": "marciano1111/karla — text-to-image",
+          "url": "https://huggingface.co/marciano1111/karla",
+          "score": 0.472,
+          "trust_tier": "official"
+        },
+        {
+          "source_id": "huggingface_models",
+          "title": "rodders81/christinachong — text-to-image",
+          "url": "https://huggingface.co/rodders81/christinachong",
+          "score": 0.472,
+          "trust_tier": "official"
+        },
+        {
+          "source_id": "huggingface_daily_papers",
+          "title": "GroupMedSAM: Lightweight Text-Guided Medical Image Segmentation via Group Fusion",
+          "url": "https://huggingface.co/papers/2612.14050",
+          "score": 0.47,
+          "trust_tier": "research"
+        },
+        {
+          "source_id": "arxiv_papers",
+          "title": "LoRA Scope: Semantic Change Probing for LoRA Search and Evaluation",
+          "url": "http://arxiv.org/abs/2612.14821v1",
+          "score": 0.465,
+          "trust_tier": "research"
+        },
+        {
+          "source_id": "arxiv_papers",
+          "title": "KVBytePack: Diagnosing Byte-Level Prompt-Cache Breaks and Modeling Byte-Exact KV-Cache Compression",
+          "url": "http://arxiv.org/abs/2612.14019v1",
+          "score": 0.462,
+          "trust_tier": "research"
+        }
+      ],
+      "tier": "free",
+      "status": "published",
+      "is_featured": true,
+      "is_new": true,
+      "version": 1,
+      "publishedAt": "2026-12-10T21:39:18+00:00",
+      "updatedAt": "2026-12-10T21:39:18+00:00",
+      "sortOrder": 2
     }
   ],
-  "tiered_at": "2026-12-10T04:52:43+00:00",
+  "tiered_at": "2026-12-10T21:39:18+00:00",
   "free_preview_count": 3
 }
