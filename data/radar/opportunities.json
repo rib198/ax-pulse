@@ -1,68 +1,47 @@
 {
-  "generated_at": "2026-12-10T21:39:18+00:00",
+  "generated_at": "2026-12-11T11:19:57+00:00",
   "source": "agent_pipeline_v1+openai",
   "note_ar": "فرص مبنية على إشارات حقيقية. التكرار عبر الوقت يرفع الثقة.",
-  "corpus_count": 845,
+  "corpus_count": 848,
   "opportunities": [
     {
-      "id": "medical-image-segmentation",
-      "title_ar": "تحسين تقنيات تقسيم الصور الطبية",
-      "thesis_ar": "تظهر الأبحاث الحالية قدرة نماذج الذكاء الاصطناعي على تحسين تقسيم الصور الطبية. مع تزايد الاعتماد على الذكاء الاصطناعي في الرعاية الصحية، هناك حاجة ملحة لتطوير أدوات أكثر دقة وفاعلية.",
-      "buyer_ar": "مستشفيات ومراكز طبية",
-      "sellable_product_ar": "أداة تقسيم صور طبية تعتمد على الذكاء الاصطناعي",
-      "first_paid_test_ar": "تقديم نموذج أولي لتحليل صورة طبية واحدة",
-      "tools_ar": "نموذج ذكاء اصطناعي، بيانات طبية، واجهة مستخدم",
-      "capital_ar": "متوسط",
+      "id": "3d-urban-scene-generation",
+      "title_ar": "توليد مشاهد حضرية ثلاثية الأبعاد",
+      "thesis_ar": "توليد مشاهد حضرية ثلاثية الأبعاد من تخطيطات ثنائية الأبعاد يعد مجالاً واعداً، حيث يمكن استخدامه في تطوير المدن الذكية. الطلب على نماذج ثلاثية الأبعاد في التخطيط الحضري يتزايد بشكل ملحوظ.",
+      "buyer_ar": "شركات التخطيط الحضري والمطورين العقاريين",
+      "sellable_product_ar": "أداة لتوليد مشاهد حضرية ثلاثية الأبعاد",
+      "first_paid_test_ar": "تقديم نموذج أولي لمشهد حضري ثلاثي الأبعاد لعميل محتمل",
+      "tools_ar": "نموذج ذكاء اصطناعي، واجهة مستخدم، خادم سحابي",
+      "capital_ar": "منخفض",
       "evidence_ids": [
-        "2612.14050",
-        "2612.14821v1",
-        "2612.15271v1"
+        "huggingface_daily_papers:2612.16851",
+        "huggingface_daily_papers:2612.17181",
+        "huggingface_daily_papers:2612.15230"
       ],
       "confidence": 0.8,
       "source": "openai",
-      "signal_count": 6,
-      "avg_score": 0.47,
+      "signal_count": 3,
+      "avg_score": 0.52,
       "evidence_items": [
         {
-          "source_id": "huggingface_models",
-          "title": "webbrain-one/WebBrain-LingLoop-2-8B-A1.3B — image-text-to-text",
-          "url": "https://huggingface.co/webbrain-one/WebBrain-LingLoop-2-8B-A1.3B",
-          "score": 0.472,
-          "trust_tier": "official"
-        },
-        {
-          "source_id": "huggingface_models",
-          "title": "marciano1111/karla — text-to-image",
-          "url": "https://huggingface.co/marciano1111/karla",
-          "score": 0.472,
-          "trust_tier": "official"
-        },
-        {
-          "source_id": "huggingface_models",
-          "title": "rodders81/christinachong — text-to-image",
-          "url": "https://huggingface.co/rodders81/christinachong",
-          "score": 0.472,
-          "trust_tier": "official"
+          "source_id": "huggingface_daily_papers",
+          "title": "Planopolis: From a Single Layout to a Realistic 3D Urban World",
+          "url": "https://huggingface.co/papers/2612.16851",
+          "score": 0.546,
+          "trust_tier": "research"
         },
         {
           "source_id": "huggingface_daily_papers",
-          "title": "GroupMedSAM: Lightweight Text-Guided Medical Image Segmentation via Group Fusion",
-          "url": "https://huggingface.co/papers/2612.14050",
-          "score": 0.47,
+          "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
+          "url": "https://huggingface.co/papers/2612.15230",
+          "score": 0.511,
           "trust_tier": "research"
         },
         {
-          "source_id": "arxiv_papers",
-          "title": "LoRA Scope: Semantic Change Probing for LoRA Search and Evaluation",
-          "url": "http://arxiv.org/abs/2612.14821v1",
-          "score": 0.465,
-          "trust_tier": "research"
-        },
-        {
-          "source_id": "arxiv_papers",
-          "title": "KVBytePack: Diagnosing Byte-Level Prompt-Cache Breaks and Modeling Byte-Exact KV-Cache Compression",
-          "url": "http://arxiv.org/abs/2612.14019v1",
-          "score": 0.462,
+          "source_id": "huggingface_daily_papers",
+          "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+          "url": "https://huggingface.co/papers/2612.17181",
+          "score": 0.504,
           "trust_tier": "research"
         }
       ],
@@ -71,69 +50,41 @@
       "is_featured": true,
       "is_new": true,
       "version": 1,
-      "publishedAt": "2026-12-10T21:39:18+00:00",
-      "updatedAt": "2026-12-10T21:39:18+00:00",
+      "publishedAt": "2026-12-11T11:19:57+00:00",
+      "updatedAt": "2026-12-11T11:19:57+00:00",
       "sortOrder": 0
     },
     {
-      "id": "virtual-agents-in-contact-centers",
-      "title_ar": "تطوير وكلاء افتراضيين لمراكز الاتصال",
-      "thesis_ar": "تزايد الاعتماد على وكلاء الذكاء الاصطناعي في مراكز الاتصال يمكن أن يحسن من كفاءة الخدمة ويقلل من التكاليف. مع تقدم التكنولوجيا، يمكن تحسين التفاعل مع العملاء بشكل كبير.",
-      "buyer_ar": "شركات الاتصالات ومراكز الخدمة",
-      "sellable_product_ar": "نظام وكيل افتراضي مدعوم بالذكاء الاصطناعي",
-      "first_paid_test_ar": "تطبيق تجريبي لوكيل افتراضي على مجموعة صغيرة من العملاء",
-      "tools_ar": "نموذج لغة، بيانات تفاعل العملاء، واجهة برمجة التطبيقات",
+      "id": "video-motion-editing",
+      "title_ar": "تحرير الحركة في الفيديو باستخدام الذكاء الاصطناعي",
+      "thesis_ar": "تكنولوجيا تحرير الحركة في الفيديو تتيح للمستخدمين إجراء تعديلات دقيقة على الأحداث في المحتوى المرئي، مما يفتح آفاقاً جديدة في صناعة الإعلام والترفيه. الطلب على أدوات تحرير الفيديو الذكية يتزايد.",
+      "buyer_ar": "استوديوهات الإنتاج السينمائي وشركات الإعلام",
+      "sellable_product_ar": "أداة لتحرير الحركة في الفيديو",
+      "first_paid_test_ar": "تقديم تجربة مجانية لتحرير مشهد فيديو معقد",
+      "tools_ar": "نموذج ذكاء اصطناعي، واجهة مستخدم، خادم سحابي",
       "capital_ar": "متوسط",
       "evidence_ids": [
-        "2612.15236",
-        "2612.15271v1",
-        "2612.14019v1"
+        "huggingface_daily_papers:2612.17336",
+        "huggingface_daily_papers:2612.15277",
+        "huggingface_daily_papers:2612.17171"
       ],
       "confidence": 0.75,
       "source": "openai",
-      "signal_count": 6,
+      "signal_count": 2,
       "avg_score": 0.47,
       "evidence_items": [
         {
-          "source_id": "huggingface_models",
-          "title": "webbrain-one/WebBrain-LingLoop-2-8B-A1.3B — image-text-to-text",
-          "url": "https://huggingface.co/webbrain-one/WebBrain-LingLoop-2-8B-A1.3B",
-          "score": 0.472,
-          "trust_tier": "official"
-        },
-        {
-          "source_id": "huggingface_models",
-          "title": "marciano1111/karla — text-to-image",
-          "url": "https://huggingface.co/marciano1111/karla",
-          "score": 0.472,
-          "trust_tier": "official"
-        },
-        {
-          "source_id": "huggingface_models",
-          "title": "rodders81/christinachong — text-to-image",
-          "url": "https://huggingface.co/rodders81/christinachong",
-          "score": 0.472,
-          "trust_tier": "official"
+          "source_id": "huggingface_daily_papers",
+          "title": "Agentic Video Motion Editing with Point Tracks",
+          "url": "https://huggingface.co/papers/2612.17336",
+          "score": 0.468,
+          "trust_tier": "research"
         },
         {
           "source_id": "huggingface_daily_papers",
-          "title": "GroupMedSAM: Lightweight Text-Guided Medical Image Segmentation via Group Fusion",
-          "url": "https://huggingface.co/papers/2612.14050",
-          "score": 0.47,
-          "trust_tier": "research"
-        },
-        {
-          "source_id": "arxiv_papers",
-          "title": "LoRA Scope: Semantic Change Probing for LoRA Search and Evaluation",
-          "url": "http://arxiv.org/abs/2612.14821v1",
-          "score": 0.465,
-          "trust_tier": "research"
-        },
-        {
-          "source_id": "arxiv_papers",
-          "title": "KVBytePack: Diagnosing Byte-Level Prompt-Cache Breaks and Modeling Byte-Exact KV-Cache Compression",
-          "url": "http://arxiv.org/abs/2612.14019v1",
-          "score": 0.462,
+          "title": "Steer-S1: Scaling World-Action Models via Steerability Pretraining",
+          "url": "https://huggingface.co/papers/2612.15277",
+          "score": 0.466,
           "trust_tier": "research"
         }
       ],
@@ -142,82 +93,11 @@
       "is_featured": true,
       "is_new": true,
       "version": 1,
-      "publishedAt": "2026-12-10T21:39:18+00:00",
-      "updatedAt": "2026-12-10T21:39:18+00:00",
+      "publishedAt": "2026-12-11T11:19:57+00:00",
+      "updatedAt": "2026-12-11T11:19:57+00:00",
       "sortOrder": 1
-    },
-    {
-      "id": "text-to-image-models",
-      "title_ar": "تطوير نماذج تحويل النص إلى صورة",
-      "thesis_ar": "تزايد الاهتمام بنماذج تحويل النص إلى صورة يوفر فرصة كبيرة في مجالات الإبداع والتسويق. يمكن أن تساعد هذه النماذج الشركات في إنشاء محتوى بصري جذاب بسرعة.",
-      "buyer_ar": "وكالات التسويق والإعلانات",
-      "sellable_product_ar": "نموذج تحويل نص إلى صورة مخصص",
-      "first_paid_test_ar": "تقديم نموذج أولي لإنشاء صورة بناءً على نص محدد",
-      "tools_ar": "نموذج تحويل نص إلى صورة، بيانات تدريب، واجهة مستخدم",
-      "capital_ar": "منخفض",
-      "evidence_ids": [
-        "marciano1111/karla",
-        "rodders81/christinachong",
-        "Vxtzq/Crowd-v1.6"
-      ],
-      "confidence": 0.7,
-      "source": "openai",
-      "signal_count": 6,
-      "avg_score": 0.47,
-      "evidence_items": [
-        {
-          "source_id": "huggingface_models",
-          "title": "webbrain-one/WebBrain-LingLoop-2-8B-A1.3B — image-text-to-text",
-          "url": "https://huggingface.co/webbrain-one/WebBrain-LingLoop-2-8B-A1.3B",
-          "score": 0.472,
-          "trust_tier": "official"
-        },
-        {
-          "source_id": "huggingface_models",
-          "title": "marciano1111/karla — text-to-image",
-          "url": "https://huggingface.co/marciano1111/karla",
-          "score": 0.472,
-          "trust_tier": "official"
-        },
-        {
-          "source_id": "huggingface_models",
-          "title": "rodders81/christinachong — text-to-image",
-          "url": "https://huggingface.co/rodders81/christinachong",
-          "score": 0.472,
-          "trust_tier": "official"
-        },
-        {
-          "source_id": "huggingface_daily_papers",
-          "title": "GroupMedSAM: Lightweight Text-Guided Medical Image Segmentation via Group Fusion",
-          "url": "https://huggingface.co/papers/2612.14050",
-          "score": 0.47,
-          "trust_tier": "research"
-        },
-        {
-          "source_id": "arxiv_papers",
-          "title": "LoRA Scope: Semantic Change Probing for LoRA Search and Evaluation",
-          "url": "http://arxiv.org/abs/2612.14821v1",
-          "score": 0.465,
-          "trust_tier": "research"
-        },
-        {
-          "source_id": "arxiv_papers",
-          "title": "KVBytePack: Diagnosing Byte-Level Prompt-Cache Breaks and Modeling Byte-Exact KV-Cache Compression",
-          "url": "http://arxiv.org/abs/2612.14019v1",
-          "score": 0.462,
-          "trust_tier": "research"
-        }
-      ],
-      "tier": "free",
-      "status": "published",
-      "is_featured": true,
-      "is_new": true,
-      "version": 1,
-      "publishedAt": "2026-12-10T21:39:18+00:00",
-      "updatedAt": "2026-12-10T21:39:18+00:00",
-      "sortOrder": 2
     }
   ],
-  "tiered_at": "2026-12-10T21:39:18+00:00",
+  "tiered_at": "2026-12-11T11:19:57+00:00",
   "free_preview_count": 3
 }
