@@ -1,47 +1,147 @@
 {
-  "generated_at": "2026-12-11T11:19:57+00:00",
+  "generated_at": "2026-12-12T04:48:13+00:00",
   "source": "agent_pipeline_v1+openai",
   "note_ar": "فرص مبنية على إشارات حقيقية. التكرار عبر الوقت يرفع الثقة.",
-  "corpus_count": 848,
+  "corpus_count": 849,
   "opportunities": [
     {
-      "id": "3d-urban-scene-generation",
-      "title_ar": "توليد مشاهد حضرية ثلاثية الأبعاد",
-      "thesis_ar": "توليد مشاهد حضرية ثلاثية الأبعاد من تخطيطات ثنائية الأبعاد يعد مجالاً واعداً، حيث يمكن استخدامه في تطوير المدن الذكية. الطلب على نماذج ثلاثية الأبعاد في التخطيط الحضري يتزايد بشكل ملحوظ.",
-      "buyer_ar": "شركات التخطيط الحضري والمطورين العقاريين",
-      "sellable_product_ar": "أداة لتوليد مشاهد حضرية ثلاثية الأبعاد",
-      "first_paid_test_ar": "تقديم نموذج أولي لمشهد حضري ثلاثي الأبعاد لعميل محتمل",
-      "tools_ar": "نموذج ذكاء اصطناعي، واجهة مستخدم، خادم سحابي",
+      "id": "adaptive-image-text-models",
+      "title_ar": "نماذج نصوص وصور تكيفية",
+      "thesis_ar": "تحديثات النماذج التي تجمع بين النصوص والصور تفتح آفاقًا جديدة لتطبيقات الذكاء الاصطناعي. مع تزايد الحاجة لتوليد محتوى تفاعلي، يمكن استغلال هذه النماذج في مجالات متعددة.",
+      "buyer_ar": "شركات الإعلام والتسويق الرقمي",
+      "sellable_product_ar": "نموذج تكيفي لتوليد النصوص والصور",
+      "first_paid_test_ar": "تقديم نموذج تجريبي لتوليد محتوى تفاعلي لعميل",
+      "tools_ar": "نموذج ذكاء اصطناعي، واجهة برمجة تطبيقات، منصة سحابية",
       "capital_ar": "منخفض",
       "evidence_ids": [
-        "huggingface_daily_papers:2612.16851",
-        "huggingface_daily_papers:2612.17181",
-        "huggingface_daily_papers:2612.15230"
+        "huggingface_models:prithivMLmods/IteraCoder-9B-Adaptive-GGUF",
+        "huggingface_models:ji-farthing/Qwen4-35B-A3B-ik-llama-GGUF",
+        "huggingface_models:huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF"
       ],
       "confidence": 0.8,
       "source": "openai",
       "signal_count": 3,
-      "avg_score": 0.52,
+      "avg_score": 0.45,
+      "evidence_items": [
+        {
+          "source_id": "huggingface_models",
+          "title": "prithivMLmods/IteraCoder-9B-Adaptive-GGUF — image-text-to-text",
+          "url": "https://huggingface.co/prithivMLmods/IteraCoder-9B-Adaptive-GGUF",
+          "score": 0.472,
+          "trust_tier": "official"
+        },
+        {
+          "source_id": "huggingface_models",
+          "title": "ji-farthing/Qwen4-35B-A3B-ik-llama-GGUF — text-generation",
+          "url": "https://huggingface.co/ji-farthing/Qwen4-35B-A3B-ik-llama-GGUF",
+          "score": 0.447,
+          "trust_tier": "official"
+        },
+        {
+          "source_id": "huggingface_models",
+          "title": "huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF — image-text-to-text",
+          "url": "https://huggingface.co/huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF",
+          "score": 0.447,
+          "trust_tier": "official"
+        }
+      ],
+      "tier": "free",
+      "status": "published",
+      "is_featured": true,
+      "is_new": true,
+      "version": 1,
+      "publishedAt": "2026-12-12T04:48:13+00:00",
+      "updatedAt": "2026-12-12T04:48:13+00:00",
+      "sortOrder": 0
+    },
+    {
+      "id": "video-understanding-models",
+      "title_ar": "نماذج لفهم الفيديو",
+      "thesis_ar": "تطوير نماذج قادرة على فهم الفيديو يمثل فرصة كبيرة في مجالات مثل الأمن والمراقبة. مع تزايد استخدام الفيديو في الحياة اليومية، هناك حاجة ملحة لهذه الحلول.",
+      "buyer_ar": "شركات الأمن والمراقبة",
+      "sellable_product_ar": "نموذج لفهم الفيديو وتحليل المحتوى",
+      "first_paid_test_ar": "تقديم نموذج لفهم محتوى فيديو محدد لعميل محتمل",
+      "tools_ar": "نموذج ذكاء اصطناعي، بيانات تدريب، منصة سحابية",
+      "capital_ar": "متوسط",
+      "evidence_ids": [
+        "huggingface_daily_papers:2612.17284",
+        "huggingface_models:radbrad86/Qwen4-35B-A3B-FITQ-4.20bpw-AlphaCentauri",
+        "huggingface_models:blueandhack/Qwen4-35B-A3B-Cyber-Halogen"
+      ],
+      "confidence": 0.75,
+      "source": "openai",
+      "signal_count": 3,
+      "avg_score": 0.45,
+      "evidence_items": [
+        {
+          "source_id": "huggingface_daily_papers",
+          "title": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",
+          "url": "https://huggingface.co/papers/2612.17284",
+          "score": 0.447,
+          "trust_tier": "research"
+        },
+        {
+          "source_id": "huggingface_models",
+          "title": "radbrad86/Qwen4-35B-A3B-FITQ-4.20bpw-AlphaCentauri — image-text-to-text",
+          "url": "https://huggingface.co/radbrad86/Qwen4-35B-A3B-FITQ-4.20bpw-AlphaCentauri",
+          "score": 0.447,
+          "trust_tier": "official"
+        },
+        {
+          "source_id": "huggingface_models",
+          "title": "blueandhack/Qwen4-35B-A3B-Cyber-Halogen — image-text-to-text",
+          "url": "https://huggingface.co/blueandhack/Qwen4-35B-A3B-Cyber-Halogen",
+          "score": 0.447,
+          "trust_tier": "official"
+        }
+      ],
+      "tier": "free",
+      "status": "published",
+      "is_featured": true,
+      "is_new": true,
+      "version": 1,
+      "publishedAt": "2026-12-12T04:48:13+00:00",
+      "updatedAt": "2026-12-12T04:48:13+00:00",
+      "sortOrder": 1
+    },
+    {
+      "id": "3d-urban-scene-generation",
+      "title_ar": "توليد مشاهد حضرية ثلاثية الأبعاد",
+      "thesis_ar": "توليد مشاهد حضرية ثلاثية الأبعاد من تخطيطات علوية يمثل تحديًا كبيرًا، مما يتيح فرصة لتطوير حلول مبتكرة في هذا المجال. مع تزايد الاهتمام في المدن الذكية، هناك حاجة ملحة لتقنيات قادرة على تحسين تصميم المدن.",
+      "buyer_ar": "شركات تطوير العقارات والمشاريع العمرانية",
+      "sellable_product_ar": "أداة لتوليد مشاهد حضرية ثلاثية الأبعاد",
+      "first_paid_test_ar": "تقديم نموذج أولي لمشهد حضري ثلاثي الأبعاد لعميل محتمل",
+      "tools_ar": "نموذج توليد ثلاثي الأبعاد، واجهة مستخدم، خادم سحابي",
+      "capital_ar": "متوسط",
+      "evidence_ids": [
+        "huggingface_daily_papers:2612.16851",
+        "huggingface_daily_papers:2612.15230",
+        "huggingface_daily_papers:2612.17284"
+      ],
+      "confidence": 0.7,
+      "source": "openai",
+      "signal_count": 3,
+      "avg_score": 0.47,
       "evidence_items": [
         {
           "source_id": "huggingface_daily_papers",
           "title": "Planopolis: From a Single Layout to a Realistic 3D Urban World",
           "url": "https://huggingface.co/papers/2612.16851",
-          "score": 0.546,
+          "score": 0.496,
           "trust_tier": "research"
         },
         {
           "source_id": "huggingface_daily_papers",
           "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
           "url": "https://huggingface.co/papers/2612.15230",
-          "score": 0.511,
+          "score": 0.471,
           "trust_tier": "research"
         },
         {
           "source_id": "huggingface_daily_papers",
-          "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
-          "url": "https://huggingface.co/papers/2612.17181",
-          "score": 0.504,
+          "title": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",
+          "url": "https://huggingface.co/papers/2612.17284",
+          "score": 0.447,
           "trust_tier": "research"
         }
       ],
@@ -50,54 +150,11 @@
       "is_featured": true,
       "is_new": true,
       "version": 1,
-      "publishedAt": "2026-12-11T11:19:57+00:00",
-      "updatedAt": "2026-12-11T11:19:57+00:00",
-      "sortOrder": 0
-    },
-    {
-      "id": "video-motion-editing",
-      "title_ar": "تحرير الحركة في الفيديو باستخدام الذكاء الاصطناعي",
-      "thesis_ar": "تكنولوجيا تحرير الحركة في الفيديو تتيح للمستخدمين إجراء تعديلات دقيقة على الأحداث في المحتوى المرئي، مما يفتح آفاقاً جديدة في صناعة الإعلام والترفيه. الطلب على أدوات تحرير الفيديو الذكية يتزايد.",
-      "buyer_ar": "استوديوهات الإنتاج السينمائي وشركات الإعلام",
-      "sellable_product_ar": "أداة لتحرير الحركة في الفيديو",
-      "first_paid_test_ar": "تقديم تجربة مجانية لتحرير مشهد فيديو معقد",
-      "tools_ar": "نموذج ذكاء اصطناعي، واجهة مستخدم، خادم سحابي",
-      "capital_ar": "متوسط",
-      "evidence_ids": [
-        "huggingface_daily_papers:2612.17336",
-        "huggingface_daily_papers:2612.15277",
-        "huggingface_daily_papers:2612.17171"
-      ],
-      "confidence": 0.75,
-      "source": "openai",
-      "signal_count": 2,
-      "avg_score": 0.47,
-      "evidence_items": [
-        {
-          "source_id": "huggingface_daily_papers",
-          "title": "Agentic Video Motion Editing with Point Tracks",
-          "url": "https://huggingface.co/papers/2612.17336",
-          "score": 0.468,
-          "trust_tier": "research"
-        },
-        {
-          "source_id": "huggingface_daily_papers",
-          "title": "Steer-S1: Scaling World-Action Models via Steerability Pretraining",
-          "url": "https://huggingface.co/papers/2612.15277",
-          "score": 0.466,
-          "trust_tier": "research"
-        }
-      ],
-      "tier": "free",
-      "status": "published",
-      "is_featured": true,
-      "is_new": true,
-      "version": 1,
-      "publishedAt": "2026-12-11T11:19:57+00:00",
-      "updatedAt": "2026-12-11T11:19:57+00:00",
-      "sortOrder": 1
+      "publishedAt": "2026-12-12T04:48:13+00:00",
+      "updatedAt": "2026-12-12T04:48:13+00:00",
+      "sortOrder": 2
     }
   ],
-  "tiered_at": "2026-12-11T11:19:57+00:00",
+  "tiered_at": "2026-12-12T04:48:13+00:00",
   "free_preview_count": 3
 }
