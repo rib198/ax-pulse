@@ -1,39 +1,97 @@
 {
-  "generated_at": "2026-12-12T21:17:25+00:00",
+  "generated_at": "2026-12-13T09:25:56+00:00",
   "source": "agent_pipeline_v1+openai",
   "note_ar": "فرص مبنية على إشارات حقيقية. التكرار عبر الوقت يرفع الثقة.",
-  "corpus_count": 843,
+  "corpus_count": 842,
   "opportunities": [
     {
-      "id": "text-to-image-generation",
-      "title_ar": "تحويل النص إلى صورة",
-      "thesis_ar": "تزايد الاهتمام بتقنيات تحويل النص إلى صورة، مما يوفر فرصًا جديدة في مجالات التسويق والإبداع. يمكن استخدام هذه التكنولوجيا في الحملات الإعلانية.",
-      "buyer_ar": "وكالات التسويق والإعلانات",
-      "sellable_product_ar": "خدمة تحويل النصوص إلى صور مخصصة",
-      "first_paid_test_ar": "إنشاء صورة واحدة بناءً على نص محدد",
-      "tools_ar": "نموذج ذكاء اصطناعي، واجهة API، أدوات تصميم",
-      "capital_ar": "منخفض",
+      "id": "3d-urban-world-generation",
+      "title_ar": "توليد مشاهد حضرية ثلاثية الأبعاد",
+      "thesis_ar": "توليد مشاهد حضرية واقعية لا يزال يمثل تحديًا كبيرًا، مما يفتح المجال لتطوير حلول جديدة. مع تزايد الطلب على نماذج المدن الذكية، يمكن الاستفادة من هذه التقنية في مشاريع التخطيط العمراني.",
+      "buyer_ar": "شركات التخطيط العمراني والمطورين العقاريين",
+      "sellable_product_ar": "أداة لتوليد مشاهد حضرية ثلاثية الأبعاد",
+      "first_paid_test_ar": "تطوير نموذج أولي لمدينة صغيرة باستخدام تخطيط بسيط",
+      "tools_ar": "نموذج الذكاء الاصطناعي، أدوات التصميم ثلاثي الأبعاد، منصة اختبار",
+      "capital_ar": "متوسط",
       "evidence_ids": [
-        "huggingface_models:marketingdelplata94/caconi-loras",
-        "huggingface_models:yuvich/gemma-4-26B-A4B-swe-halo"
+        "huggingface_daily_papers:2612.16851",
+        "huggingface_daily_papers:2612.15230",
+        "huggingface_daily_papers:2612.17284"
+      ],
+      "confidence": 0.8,
+      "source": "openai",
+      "signal_count": 3,
+      "avg_score": 0.47,
+      "evidence_items": [
+        {
+          "source_id": "huggingface_daily_papers",
+          "title": "Planopolis: From a Single Layout to a Realistic 3D Urban World",
+          "url": "https://huggingface.co/papers/2612.16851",
+          "score": 0.496,
+          "trust_tier": "research"
+        },
+        {
+          "source_id": "huggingface_daily_papers",
+          "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
+          "url": "https://huggingface.co/papers/2612.15230",
+          "score": 0.471,
+          "trust_tier": "research"
+        },
+        {
+          "source_id": "huggingface_daily_papers",
+          "title": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",
+          "url": "https://huggingface.co/papers/2612.17284",
+          "score": 0.448,
+          "trust_tier": "research"
+        }
+      ],
+      "tier": "free",
+      "status": "published",
+      "is_featured": true,
+      "is_new": true,
+      "version": 1,
+      "publishedAt": "2026-12-13T09:25:56+00:00",
+      "updatedAt": "2026-12-13T09:25:56+00:00",
+      "sortOrder": 0
+    },
+    {
+      "id": "image-text-interaction-tools",
+      "title_ar": "أدوات تفاعل النصوص مع الصور",
+      "thesis_ar": "تزايد استخدام المحتوى المرئي يتطلب أدوات فعالة لتحليل وتوليد النصوص المرتبطة بالصور. هذه الأدوات يمكن أن تعزز من تجربة المستخدم في التطبيقات التعليمية والتسويقية.",
+      "buyer_ar": "شركات التعليم والتسويق",
+      "sellable_product_ar": "أداة لتحليل وتوليد النصوص من الصور",
+      "first_paid_test_ar": "تطوير نموذج أولي لتحليل صورة وإنتاج نصوص وصفية",
+      "tools_ar": "نموذج الذكاء الاصطناعي، مكتبة معالجة الصور، واجهة برمجة التطبيقات",
+      "capital_ar": "متوسط",
+      "evidence_ids": [
+        "huggingface_models:mph/ThinkingCap-Qwen4-35B-A3B-MXFP8",
+        "huggingface_models:kr4ckhe4d/inkling-2-mini-i8-u6e-dflash2-radiance",
+        "huggingface_models:mikemeng7226/Qwen4-35B-A3B"
       ],
       "confidence": 0.75,
       "source": "openai",
-      "signal_count": 2,
-      "avg_score": 0.49,
+      "signal_count": 3,
+      "avg_score": 0.45,
       "evidence_items": [
         {
           "source_id": "huggingface_models",
-          "title": "yuvich/gemma-4-26B-A4B-swe-halo — text-generation",
-          "url": "https://huggingface.co/yuvich/gemma-4-26B-A4B-swe-halo",
-          "score": 0.488,
+          "title": "kr4ckhe4d/inkling-2-mini-i8-u6e-dflash2-radiance — image-text-to-text",
+          "url": "https://huggingface.co/kr4ckhe4d/inkling-2-mini-i8-u6e-dflash2-radiance",
+          "score": 0.447,
           "trust_tier": "official"
         },
         {
           "source_id": "huggingface_models",
-          "title": "marketingdelplata94/caconi-loras — text-to-image",
-          "url": "https://huggingface.co/marketingdelplata94/caconi-loras",
-          "score": 0.488,
+          "title": "mikemeng7226/Qwen4-35B-A3B — image-text-to-text",
+          "url": "https://huggingface.co/mikemeng7226/Qwen4-35B-A3B",
+          "score": 0.447,
+          "trust_tier": "official"
+        },
+        {
+          "source_id": "huggingface_models",
+          "title": "mph/ThinkingCap-Qwen4-35B-A3B-MXFP8 — image-text-to-text",
+          "url": "https://huggingface.co/mph/ThinkingCap-Qwen4-35B-A3B-MXFP8",
+          "score": 0.447,
           "trust_tier": "official"
         }
       ],
@@ -42,40 +100,41 @@
       "is_featured": true,
       "is_new": true,
       "version": 1,
-      "publishedAt": "2026-12-12T21:17:25+00:00",
-      "updatedAt": "2026-12-12T21:17:25+00:00",
-      "sortOrder": 0
+      "publishedAt": "2026-12-13T09:25:56+00:00",
+      "updatedAt": "2026-12-13T09:25:56+00:00",
+      "sortOrder": 1
     },
     {
-      "id": "image-text-analysis",
-      "title_ar": "تحليل النصوص والصور",
-      "thesis_ar": "تزايد الحاجة إلى أدوات تحليل النصوص والصور في مجالات الأمن السيبراني والتسويق. يمكن أن تساعد هذه الأدوات في الكشف عن التهديدات وتحسين الحملات التسويقية.",
-      "buyer_ar": "شركات الأمن السيبراني ووكالات التسويق",
-      "sellable_product_ar": "أداة لتحليل النصوص والصور للكشف عن التهديدات",
-      "first_paid_test_ar": "تقديم تقرير تحليل لحالة استخدام محددة",
-      "tools_ar": "نموذج ذكاء اصطناعي، أدوات تحليل البيانات، واجهة مستخدم",
-      "capital_ar": "متوسط",
+      "id": "multilingual-personal-assistant",
+      "title_ar": "مساعد شخصي متعدد اللغات",
+      "thesis_ar": "تزايد الحاجة إلى مساعدات شخصية تتحدث عدة لغات في السوق العربي، مما يتيح الوصول إلى شريحة أكبر من المستخدمين. يمكن تطوير نموذج يقدم خدمات متنوعة مثل الترجمة والمساعدة في المهام اليومية.",
+      "buyer_ar": "الأفراد والشركات الصغيرة",
+      "sellable_product_ar": "تطبيق مساعد شخصي متعدد اللغات",
+      "first_paid_test_ar": "إصدار نسخة تجريبية من التطبيق مع ميزات محدودة",
+      "tools_ar": "نموذج الذكاء الاصطناعي، واجهة مستخدم، قاعدة بيانات لغوية",
+      "capital_ar": "منخفض",
       "evidence_ids": [
-        "huggingface_models:SourinC/omniguard-vl-8b-grpo",
-        "huggingface_models:heabsy/GLM-5.3-Flash-Uncensored-NVFP4"
+        "huggingface_models:muaaziqbal/AURION",
+        "huggingface_models:heabsy/Hy4-flash-Uncensored",
+        "huggingface_models:flintglass/PrismTool-Clean-4B-GGUF"
       ],
       "confidence": 0.7,
       "source": "openai",
       "signal_count": 2,
-      "avg_score": 0.48,
+      "avg_score": 0.47,
       "evidence_items": [
         {
           "source_id": "huggingface_models",
-          "title": "heabsy/GLM-5.3-Flash-Uncensored-NVFP4 — image-text-to-text",
-          "url": "https://huggingface.co/heabsy/GLM-5.3-Flash-Uncensored-NVFP4",
-          "score": 0.488,
+          "title": "heabsy/Hy4-flash-Uncensored — image-text-to-text",
+          "url": "https://huggingface.co/heabsy/Hy4-flash-Uncensored",
+          "score": 0.472,
           "trust_tier": "official"
         },
         {
           "source_id": "huggingface_models",
-          "title": "SourinC/omniguard-vl-8b-grpo — image-text-to-text",
-          "url": "https://huggingface.co/SourinC/omniguard-vl-8b-grpo",
-          "score": 0.466,
+          "title": "muaaziqbal/AURION — text-generation",
+          "url": "https://huggingface.co/muaaziqbal/AURION",
+          "score": 0.472,
           "trust_tier": "official"
         }
       ],
@@ -84,11 +143,11 @@
       "is_featured": true,
       "is_new": true,
       "version": 1,
-      "publishedAt": "2026-12-12T21:17:25+00:00",
-      "updatedAt": "2026-12-12T21:17:25+00:00",
-      "sortOrder": 1
+      "publishedAt": "2026-12-13T09:25:56+00:00",
+      "updatedAt": "2026-12-13T09:25:56+00:00",
+      "sortOrder": 2
     }
   ],
-  "tiered_at": "2026-12-12T21:17:25+00:00",
+  "tiered_at": "2026-12-13T09:25:56+00:00",
   "free_preview_count": 3
 }
