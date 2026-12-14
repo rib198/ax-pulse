@@ -1,48 +1,69 @@
 {
-  "generated_at": "2026-12-13T09:25:56+00:00",
+  "generated_at": "2026-12-14T01:33:19+00:00",
   "source": "agent_pipeline_v1+openai",
   "note_ar": "فرص مبنية على إشارات حقيقية. التكرار عبر الوقت يرفع الثقة.",
-  "corpus_count": 842,
+  "corpus_count": 853,
   "opportunities": [
     {
-      "id": "3d-urban-world-generation",
-      "title_ar": "توليد مشاهد حضرية ثلاثية الأبعاد",
-      "thesis_ar": "توليد مشاهد حضرية واقعية لا يزال يمثل تحديًا كبيرًا، مما يفتح المجال لتطوير حلول جديدة. مع تزايد الطلب على نماذج المدن الذكية، يمكن الاستفادة من هذه التقنية في مشاريع التخطيط العمراني.",
-      "buyer_ar": "شركات التخطيط العمراني والمطورين العقاريين",
-      "sellable_product_ar": "أداة لتوليد مشاهد حضرية ثلاثية الأبعاد",
-      "first_paid_test_ar": "تطوير نموذج أولي لمدينة صغيرة باستخدام تخطيط بسيط",
-      "tools_ar": "نموذج الذكاء الاصطناعي، أدوات التصميم ثلاثي الأبعاد، منصة اختبار",
-      "capital_ar": "متوسط",
+      "id": "text-generation-multilingual-models",
+      "title_ar": "تطوير نماذج توليد نصوص متعددة اللغات",
+      "thesis_ar": "تزايد الطلب على نماذج الذكاء الاصطناعي التي تدعم اللغات المختلفة، مما يتيح الوصول إلى أسواق جديدة. تحديثات النماذج تشير إلى تحسين الأداء في اللغات المتعددة.",
+      "buyer_ar": "شركات تطوير البرمجيات، المؤسسات التعليمية",
+      "sellable_product_ar": "نماذج توليد نصوص متعددة اللغات قابلة للتخصيص",
+      "first_paid_test_ar": "تقديم نموذج تجريبي لعميل واحد لمدة شهر",
+      "tools_ar": "Hugging Face, ONNX, Python",
+      "capital_ar": "منخفض",
       "evidence_ids": [
-        "huggingface_daily_papers:2612.16851",
-        "huggingface_daily_papers:2612.15230",
-        "huggingface_daily_papers:2612.17284"
+        "esilva/KapiCoder-Mongo-Agent-Lite-ONNX",
+        "merterbak/Kivilcim-Bilge-9B-Instruct-TR-GGUF",
+        "orqan137/Kanana-Korean-RequestJSON-3B"
       ],
       "confidence": 0.8,
       "source": "openai",
-      "signal_count": 3,
-      "avg_score": 0.47,
+      "signal_count": 6,
+      "avg_score": 0.49,
       "evidence_items": [
+        {
+          "source_id": "huggingface_models",
+          "title": "esilva/KapiCoder-Mongo-Agent-Lite-ONNX — text-generation",
+          "url": "https://huggingface.co/esilva/KapiCoder-Mongo-Agent-Lite-ONNX",
+          "score": 0.509,
+          "trust_tier": "official"
+        },
+        {
+          "source_id": "huggingface_models",
+          "title": "esilva/KapiCoder-Mongo-Agent-Nano-ONNX — text-generation",
+          "url": "https://huggingface.co/esilva/KapiCoder-Mongo-Agent-Nano-ONNX",
+          "score": 0.509,
+          "trust_tier": "official"
+        },
+        {
+          "source_id": "huggingface_models",
+          "title": "liqdmetal/Qwen4-35B-A3B-1M-Strata-Pack — text-generation",
+          "url": "https://huggingface.co/liqdmetal/Qwen4-35B-A3B-1M-Strata-Pack",
+          "score": 0.488,
+          "trust_tier": "official"
+        },
+        {
+          "source_id": "huggingface_models",
+          "title": "lopi999/Wan2.2-I2V_General-NSFW-LoRA — text-to-image",
+          "url": "https://huggingface.co/lopi999/Wan2.2-I2V_General-NSFW-LoRA",
+          "score": 0.488,
+          "trust_tier": "official"
+        },
         {
           "source_id": "huggingface_daily_papers",
           "title": "Planopolis: From a Single Layout to a Realistic 3D Urban World",
           "url": "https://huggingface.co/papers/2612.16851",
-          "score": 0.496,
+          "score": 0.47,
           "trust_tier": "research"
         },
         {
-          "source_id": "huggingface_daily_papers",
-          "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
-          "url": "https://huggingface.co/papers/2612.15230",
-          "score": 0.471,
-          "trust_tier": "research"
-        },
-        {
-          "source_id": "huggingface_daily_papers",
-          "title": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",
-          "url": "https://huggingface.co/papers/2612.17284",
-          "score": 0.448,
-          "trust_tier": "research"
+          "source_id": "huggingface_models",
+          "title": "merterbak/Kivilcim-Bilge-9B-Instruct-TR-GGUF — text-generation",
+          "url": "https://huggingface.co/merterbak/Kivilcim-Bilge-9B-Instruct-TR-GGUF",
+          "score": 0.466,
+          "trust_tier": "official"
         }
       ],
       "tier": "free",
@@ -50,48 +71,69 @@
       "is_featured": true,
       "is_new": true,
       "version": 1,
-      "publishedAt": "2026-12-13T09:25:56+00:00",
-      "updatedAt": "2026-12-13T09:25:56+00:00",
+      "publishedAt": "2026-12-14T01:33:19+00:00",
+      "updatedAt": "2026-12-14T01:33:19+00:00",
       "sortOrder": 0
     },
     {
-      "id": "image-text-interaction-tools",
-      "title_ar": "أدوات تفاعل النصوص مع الصور",
-      "thesis_ar": "تزايد استخدام المحتوى المرئي يتطلب أدوات فعالة لتحليل وتوليد النصوص المرتبطة بالصور. هذه الأدوات يمكن أن تعزز من تجربة المستخدم في التطبيقات التعليمية والتسويقية.",
-      "buyer_ar": "شركات التعليم والتسويق",
-      "sellable_product_ar": "أداة لتحليل وتوليد النصوص من الصور",
-      "first_paid_test_ar": "تطوير نموذج أولي لتحليل صورة وإنتاج نصوص وصفية",
-      "tools_ar": "نموذج الذكاء الاصطناعي، مكتبة معالجة الصور، واجهة برمجة التطبيقات",
-      "capital_ar": "متوسط",
+      "id": "image-text-to-text-models",
+      "title_ar": "تطوير نماذج تحويل الصورة إلى نص",
+      "thesis_ar": "تزايد الحاجة لتقنيات تحويل الصور إلى نصوص في مجالات متعددة مثل التسويق والإعلانات. النماذج الجديدة تقدم أداءً محسناً في هذا المجال.",
+      "buyer_ar": "شركات الإعلانات، المؤسسات التعليمية",
+      "sellable_product_ar": "نماذج تحويل الصور إلى نصوص قابلة للتخصيص",
+      "first_paid_test_ar": "تقديم نموذج تجريبي لعميل واحد لمدة شهر",
+      "tools_ar": "Hugging Face, TensorFlow, Python",
+      "capital_ar": "منخفض",
       "evidence_ids": [
-        "huggingface_models:mph/ThinkingCap-Qwen4-35B-A3B-MXFP8",
-        "huggingface_models:kr4ckhe4d/inkling-2-mini-i8-u6e-dflash2-radiance",
-        "huggingface_models:mikemeng7226/Qwen4-35B-A3B"
+        "benANONYMOUS/Qwen3.8-27B-Uncensored-MTPLX-4bit",
+        "barozp/Qwen3.8-27B-Opus-Distill-v2-MTPLX-4bit",
+        "CreeJee/Swift-Qwen4-35B-A3B-Heretic-Cyber-Multilingual-Fix-Basalt"
       ],
       "confidence": 0.75,
       "source": "openai",
-      "signal_count": 3,
-      "avg_score": 0.45,
+      "signal_count": 6,
+      "avg_score": 0.49,
       "evidence_items": [
         {
           "source_id": "huggingface_models",
-          "title": "kr4ckhe4d/inkling-2-mini-i8-u6e-dflash2-radiance — image-text-to-text",
-          "url": "https://huggingface.co/kr4ckhe4d/inkling-2-mini-i8-u6e-dflash2-radiance",
-          "score": 0.447,
+          "title": "esilva/KapiCoder-Mongo-Agent-Lite-ONNX — text-generation",
+          "url": "https://huggingface.co/esilva/KapiCoder-Mongo-Agent-Lite-ONNX",
+          "score": 0.509,
           "trust_tier": "official"
         },
         {
           "source_id": "huggingface_models",
-          "title": "mikemeng7226/Qwen4-35B-A3B — image-text-to-text",
-          "url": "https://huggingface.co/mikemeng7226/Qwen4-35B-A3B",
-          "score": 0.447,
+          "title": "esilva/KapiCoder-Mongo-Agent-Nano-ONNX — text-generation",
+          "url": "https://huggingface.co/esilva/KapiCoder-Mongo-Agent-Nano-ONNX",
+          "score": 0.509,
           "trust_tier": "official"
         },
         {
           "source_id": "huggingface_models",
-          "title": "mph/ThinkingCap-Qwen4-35B-A3B-MXFP8 — image-text-to-text",
-          "url": "https://huggingface.co/mph/ThinkingCap-Qwen4-35B-A3B-MXFP8",
-          "score": 0.447,
+          "title": "liqdmetal/Qwen4-35B-A3B-1M-Strata-Pack — text-generation",
+          "url": "https://huggingface.co/liqdmetal/Qwen4-35B-A3B-1M-Strata-Pack",
+          "score": 0.488,
+          "trust_tier": "official"
+        },
+        {
+          "source_id": "huggingface_models",
+          "title": "lopi999/Wan2.2-I2V_General-NSFW-LoRA — text-to-image",
+          "url": "https://huggingface.co/lopi999/Wan2.2-I2V_General-NSFW-LoRA",
+          "score": 0.488,
+          "trust_tier": "official"
+        },
+        {
+          "source_id": "huggingface_daily_papers",
+          "title": "Planopolis: From a Single Layout to a Realistic 3D Urban World",
+          "url": "https://huggingface.co/papers/2612.16851",
+          "score": 0.47,
+          "trust_tier": "research"
+        },
+        {
+          "source_id": "huggingface_models",
+          "title": "merterbak/Kivilcim-Bilge-9B-Instruct-TR-GGUF — text-generation",
+          "url": "https://huggingface.co/merterbak/Kivilcim-Bilge-9B-Instruct-TR-GGUF",
+          "score": 0.466,
           "trust_tier": "official"
         }
       ],
@@ -100,41 +142,69 @@
       "is_featured": true,
       "is_new": true,
       "version": 1,
-      "publishedAt": "2026-12-13T09:25:56+00:00",
-      "updatedAt": "2026-12-13T09:25:56+00:00",
+      "publishedAt": "2026-12-14T01:33:19+00:00",
+      "updatedAt": "2026-12-14T01:33:19+00:00",
       "sortOrder": 1
     },
     {
-      "id": "multilingual-personal-assistant",
-      "title_ar": "مساعد شخصي متعدد اللغات",
-      "thesis_ar": "تزايد الحاجة إلى مساعدات شخصية تتحدث عدة لغات في السوق العربي، مما يتيح الوصول إلى شريحة أكبر من المستخدمين. يمكن تطوير نموذج يقدم خدمات متنوعة مثل الترجمة والمساعدة في المهام اليومية.",
-      "buyer_ar": "الأفراد والشركات الصغيرة",
-      "sellable_product_ar": "تطبيق مساعد شخصي متعدد اللغات",
-      "first_paid_test_ar": "إصدار نسخة تجريبية من التطبيق مع ميزات محدودة",
-      "tools_ar": "نموذج الذكاء الاصطناعي، واجهة مستخدم، قاعدة بيانات لغوية",
-      "capital_ar": "منخفض",
+      "id": "cybersecurity-ai-agents",
+      "title_ar": "تطوير وكلاء ذكاء اصطناعي للأمن السيبراني",
+      "thesis_ar": "مع تزايد التهديدات السيبرانية، هناك حاجة متزايدة لوكلاء ذكاء اصطناعي لتحسين الأمان. النماذج الحالية تشير إلى تحسينات في الأداء في هذا المجال.",
+      "buyer_ar": "شركات الأمن السيبراني، المؤسسات المالية",
+      "sellable_product_ar": "وكلاء ذكاء اصطناعي مخصصين للأمن السيبراني",
+      "first_paid_test_ar": "تقديم اختبار أمني لمدة شهر لعميل واحد",
+      "tools_ar": "Hugging Face, Python, TensorFlow",
+      "capital_ar": "متوسط",
       "evidence_ids": [
-        "huggingface_models:muaaziqbal/AURION",
-        "huggingface_models:heabsy/Hy4-flash-Uncensored",
-        "huggingface_models:flintglass/PrismTool-Clean-4B-GGUF"
+        "agibeliver/GigaChat4-37B-Abliterated",
+        "orqan137/Kanana-Korean-AgentGuard-3B",
+        "gangadhar-payyavula/trace-critic-26b"
       ],
       "confidence": 0.7,
       "source": "openai",
-      "signal_count": 2,
-      "avg_score": 0.47,
+      "signal_count": 6,
+      "avg_score": 0.49,
       "evidence_items": [
         {
           "source_id": "huggingface_models",
-          "title": "heabsy/Hy4-flash-Uncensored — image-text-to-text",
-          "url": "https://huggingface.co/heabsy/Hy4-flash-Uncensored",
-          "score": 0.472,
+          "title": "esilva/KapiCoder-Mongo-Agent-Lite-ONNX — text-generation",
+          "url": "https://huggingface.co/esilva/KapiCoder-Mongo-Agent-Lite-ONNX",
+          "score": 0.509,
           "trust_tier": "official"
         },
         {
           "source_id": "huggingface_models",
-          "title": "muaaziqbal/AURION — text-generation",
-          "url": "https://huggingface.co/muaaziqbal/AURION",
-          "score": 0.472,
+          "title": "esilva/KapiCoder-Mongo-Agent-Nano-ONNX — text-generation",
+          "url": "https://huggingface.co/esilva/KapiCoder-Mongo-Agent-Nano-ONNX",
+          "score": 0.509,
+          "trust_tier": "official"
+        },
+        {
+          "source_id": "huggingface_models",
+          "title": "liqdmetal/Qwen4-35B-A3B-1M-Strata-Pack — text-generation",
+          "url": "https://huggingface.co/liqdmetal/Qwen4-35B-A3B-1M-Strata-Pack",
+          "score": 0.488,
+          "trust_tier": "official"
+        },
+        {
+          "source_id": "huggingface_models",
+          "title": "lopi999/Wan2.2-I2V_General-NSFW-LoRA — text-to-image",
+          "url": "https://huggingface.co/lopi999/Wan2.2-I2V_General-NSFW-LoRA",
+          "score": 0.488,
+          "trust_tier": "official"
+        },
+        {
+          "source_id": "huggingface_daily_papers",
+          "title": "Planopolis: From a Single Layout to a Realistic 3D Urban World",
+          "url": "https://huggingface.co/papers/2612.16851",
+          "score": 0.47,
+          "trust_tier": "research"
+        },
+        {
+          "source_id": "huggingface_models",
+          "title": "merterbak/Kivilcim-Bilge-9B-Instruct-TR-GGUF — text-generation",
+          "url": "https://huggingface.co/merterbak/Kivilcim-Bilge-9B-Instruct-TR-GGUF",
+          "score": 0.466,
           "trust_tier": "official"
         }
       ],
@@ -143,11 +213,11 @@
       "is_featured": true,
       "is_new": true,
       "version": 1,
-      "publishedAt": "2026-12-13T09:25:56+00:00",
-      "updatedAt": "2026-12-13T09:25:56+00:00",
+      "publishedAt": "2026-12-14T01:33:19+00:00",
+      "updatedAt": "2026-12-14T01:33:19+00:00",
       "sortOrder": 2
     }
   ],
-  "tiered_at": "2026-12-13T09:25:56+00:00",
+  "tiered_at": "2026-12-14T01:33:19+00:00",
   "free_preview_count": 3
 }
