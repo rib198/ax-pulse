@@ -1,69 +1,48 @@
 {
-  "generated_at": "2026-12-14T01:33:19+00:00",
+  "generated_at": "2026-12-14T16:37:16+00:00",
   "source": "agent_pipeline_v1+openai",
   "note_ar": "فرص مبنية على إشارات حقيقية. التكرار عبر الوقت يرفع الثقة.",
-  "corpus_count": 853,
+  "corpus_count": 845,
   "opportunities": [
     {
-      "id": "text-generation-multilingual-models",
-      "title_ar": "تطوير نماذج توليد نصوص متعددة اللغات",
-      "thesis_ar": "تزايد الطلب على نماذج الذكاء الاصطناعي التي تدعم اللغات المختلفة، مما يتيح الوصول إلى أسواق جديدة. تحديثات النماذج تشير إلى تحسين الأداء في اللغات المتعددة.",
-      "buyer_ar": "شركات تطوير البرمجيات، المؤسسات التعليمية",
-      "sellable_product_ar": "نماذج توليد نصوص متعددة اللغات قابلة للتخصيص",
-      "first_paid_test_ar": "تقديم نموذج تجريبي لعميل واحد لمدة شهر",
-      "tools_ar": "Hugging Face, ONNX, Python",
+      "id": "medical-intelligence-enhancement",
+      "title_ar": "تعزيز الذكاء الطبي",
+      "thesis_ar": "تزايد الحاجة لتقنيات الذكاء الاصطناعي في المجال الطبي يفتح آفاق جديدة لتحسين القرارات الطبية. النموذج الجديد LingSante-3.1-flash يقدم إمكانيات متقدمة لتحسين التفكير الطبي.",
+      "buyer_ar": "مستشفيات، عيادات، شركات التأمين الصحي",
+      "sellable_product_ar": "نظام ذكاء اصطناعي لتحليل البيانات الطبية ودعم اتخاذ القرار",
+      "first_paid_test_ar": "تقديم تجربة مجانية لنموذج تحليل بيانات طبية محددة",
+      "tools_ar": "نموذج ذكاء اصطناعي، بيانات طبية، واجهة مستخدم",
       "capital_ar": "منخفض",
       "evidence_ids": [
-        "esilva/KapiCoder-Mongo-Agent-Lite-ONNX",
-        "merterbak/Kivilcim-Bilge-9B-Instruct-TR-GGUF",
-        "orqan137/Kanana-Korean-RequestJSON-3B"
+        "huggingface_daily_papers:2612.16318",
+        "huggingface_daily_papers:2612.15773",
+        "huggingface_daily_papers:2612.18769"
       ],
       "confidence": 0.8,
       "source": "openai",
-      "signal_count": 6,
+      "signal_count": 3,
       "avg_score": 0.49,
       "evidence_items": [
         {
-          "source_id": "huggingface_models",
-          "title": "esilva/KapiCoder-Mongo-Agent-Lite-ONNX — text-generation",
-          "url": "https://huggingface.co/esilva/KapiCoder-Mongo-Agent-Lite-ONNX",
-          "score": 0.509,
-          "trust_tier": "official"
-        },
-        {
-          "source_id": "huggingface_models",
-          "title": "esilva/KapiCoder-Mongo-Agent-Nano-ONNX — text-generation",
-          "url": "https://huggingface.co/esilva/KapiCoder-Mongo-Agent-Nano-ONNX",
-          "score": 0.509,
-          "trust_tier": "official"
-        },
-        {
-          "source_id": "huggingface_models",
-          "title": "liqdmetal/Qwen4-35B-A3B-1M-Strata-Pack — text-generation",
-          "url": "https://huggingface.co/liqdmetal/Qwen4-35B-A3B-1M-Strata-Pack",
-          "score": 0.488,
-          "trust_tier": "official"
-        },
-        {
-          "source_id": "huggingface_models",
-          "title": "lopi999/Wan2.2-I2V_General-NSFW-LoRA — text-to-image",
-          "url": "https://huggingface.co/lopi999/Wan2.2-I2V_General-NSFW-LoRA",
-          "score": 0.488,
-          "trust_tier": "official"
-        },
-        {
           "source_id": "huggingface_daily_papers",
-          "title": "Planopolis: From a Single Layout to a Realistic 3D Urban World",
-          "url": "https://huggingface.co/papers/2612.16851",
-          "score": 0.47,
+          "title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
+          "url": "https://huggingface.co/papers/2612.16318",
+          "score": 0.516,
           "trust_tier": "research"
         },
         {
-          "source_id": "huggingface_models",
-          "title": "merterbak/Kivilcim-Bilge-9B-Instruct-TR-GGUF — text-generation",
-          "url": "https://huggingface.co/merterbak/Kivilcim-Bilge-9B-Instruct-TR-GGUF",
-          "score": 0.466,
-          "trust_tier": "official"
+          "source_id": "huggingface_daily_papers",
+          "title": "DecisionScore: Exploring Decision Models for Summarization Evaluation",
+          "url": "https://huggingface.co/papers/2612.15773",
+          "score": 0.484,
+          "trust_tier": "research"
+        },
+        {
+          "source_id": "huggingface_daily_papers",
+          "title": "RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement",
+          "url": "https://huggingface.co/papers/2612.18769",
+          "score": 0.477,
+          "trust_tier": "research"
         }
       ],
       "tier": "free",
@@ -71,70 +50,49 @@
       "is_featured": true,
       "is_new": true,
       "version": 1,
-      "publishedAt": "2026-12-14T01:33:19+00:00",
-      "updatedAt": "2026-12-14T01:33:19+00:00",
+      "publishedAt": "2026-12-14T16:37:16+00:00",
+      "updatedAt": "2026-12-14T16:37:16+00:00",
       "sortOrder": 0
     },
     {
-      "id": "image-text-to-text-models",
-      "title_ar": "تطوير نماذج تحويل الصورة إلى نص",
-      "thesis_ar": "تزايد الحاجة لتقنيات تحويل الصور إلى نصوص في مجالات متعددة مثل التسويق والإعلانات. النماذج الجديدة تقدم أداءً محسناً في هذا المجال.",
-      "buyer_ar": "شركات الإعلانات، المؤسسات التعليمية",
-      "sellable_product_ar": "نماذج تحويل الصور إلى نصوص قابلة للتخصيص",
-      "first_paid_test_ar": "تقديم نموذج تجريبي لعميل واحد لمدة شهر",
-      "tools_ar": "Hugging Face, TensorFlow, Python",
+      "id": "real-time-voice-agents",
+      "title_ar": "تطوير وكلاء صوتيين في الوقت الحقيقي",
+      "thesis_ar": "تزايد استخدام وكلاء الصوت في تنفيذ المهام يعكس الحاجة إلى تحسين التفاعل البشري. التقنيات الحديثة توفر فرصًا لتطوير وكلاء صوتيين أكثر فعالية.",
+      "buyer_ar": "شركات التكنولوجيا، المطورون، مقدمو الخدمات الصوتية",
+      "sellable_product_ar": "نظام وكيل صوتي متقدم لتنفيذ المهام أثناء المحادثات",
+      "first_paid_test_ar": "تطوير نموذج أولي لوكيل صوتي في مجال معين",
+      "tools_ar": "نموذج صوتي، بيانات تدريب، واجهة مستخدم",
       "capital_ar": "منخفض",
       "evidence_ids": [
-        "benANONYMOUS/Qwen3.8-27B-Uncensored-MTPLX-4bit",
-        "barozp/Qwen3.8-27B-Opus-Distill-v2-MTPLX-4bit",
-        "CreeJee/Swift-Qwen4-35B-A3B-Heretic-Cyber-Multilingual-Fix-Basalt"
+        "huggingface_daily_papers:2612.14829",
+        "huggingface_daily_papers:2612.15773",
+        "huggingface_daily_papers:2612.18769"
       ],
       "confidence": 0.75,
       "source": "openai",
-      "signal_count": 6,
-      "avg_score": 0.49,
+      "signal_count": 3,
+      "avg_score": 0.48,
       "evidence_items": [
         {
-          "source_id": "huggingface_models",
-          "title": "esilva/KapiCoder-Mongo-Agent-Lite-ONNX — text-generation",
-          "url": "https://huggingface.co/esilva/KapiCoder-Mongo-Agent-Lite-ONNX",
-          "score": 0.509,
-          "trust_tier": "official"
-        },
-        {
-          "source_id": "huggingface_models",
-          "title": "esilva/KapiCoder-Mongo-Agent-Nano-ONNX — text-generation",
-          "url": "https://huggingface.co/esilva/KapiCoder-Mongo-Agent-Nano-ONNX",
-          "score": 0.509,
-          "trust_tier": "official"
-        },
-        {
-          "source_id": "huggingface_models",
-          "title": "liqdmetal/Qwen4-35B-A3B-1M-Strata-Pack — text-generation",
-          "url": "https://huggingface.co/liqdmetal/Qwen4-35B-A3B-1M-Strata-Pack",
-          "score": 0.488,
-          "trust_tier": "official"
-        },
-        {
-          "source_id": "huggingface_models",
-          "title": "lopi999/Wan2.2-I2V_General-NSFW-LoRA — text-to-image",
-          "url": "https://huggingface.co/lopi999/Wan2.2-I2V_General-NSFW-LoRA",
-          "score": 0.488,
-          "trust_tier": "official"
-        },
-        {
           "source_id": "huggingface_daily_papers",
-          "title": "Planopolis: From a Single Layout to a Realistic 3D Urban World",
-          "url": "https://huggingface.co/papers/2612.16851",
-          "score": 0.47,
+          "title": "X-Live: Concurrent Speaking and Acting in Real-Time Voice Agents",
+          "url": "https://huggingface.co/papers/2612.14829",
+          "score": 0.487,
           "trust_tier": "research"
         },
         {
-          "source_id": "huggingface_models",
-          "title": "merterbak/Kivilcim-Bilge-9B-Instruct-TR-GGUF — text-generation",
-          "url": "https://huggingface.co/merterbak/Kivilcim-Bilge-9B-Instruct-TR-GGUF",
-          "score": 0.466,
-          "trust_tier": "official"
+          "source_id": "huggingface_daily_papers",
+          "title": "DecisionScore: Exploring Decision Models for Summarization Evaluation",
+          "url": "https://huggingface.co/papers/2612.15773",
+          "score": 0.484,
+          "trust_tier": "research"
+        },
+        {
+          "source_id": "huggingface_daily_papers",
+          "title": "RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement",
+          "url": "https://huggingface.co/papers/2612.18769",
+          "score": 0.477,
+          "trust_tier": "research"
         }
       ],
       "tier": "free",
@@ -142,68 +100,47 @@
       "is_featured": true,
       "is_new": true,
       "version": 1,
-      "publishedAt": "2026-12-14T01:33:19+00:00",
-      "updatedAt": "2026-12-14T01:33:19+00:00",
+      "publishedAt": "2026-12-14T16:37:16+00:00",
+      "updatedAt": "2026-12-14T16:37:16+00:00",
       "sortOrder": 1
     },
     {
-      "id": "cybersecurity-ai-agents",
-      "title_ar": "تطوير وكلاء ذكاء اصطناعي للأمن السيبراني",
-      "thesis_ar": "مع تزايد التهديدات السيبرانية، هناك حاجة متزايدة لوكلاء ذكاء اصطناعي لتحسين الأمان. النماذج الحالية تشير إلى تحسينات في الأداء في هذا المجال.",
-      "buyer_ar": "شركات الأمن السيبراني، المؤسسات المالية",
-      "sellable_product_ar": "وكلاء ذكاء اصطناعي مخصصين للأمن السيبراني",
-      "first_paid_test_ar": "تقديم اختبار أمني لمدة شهر لعميل واحد",
-      "tools_ar": "Hugging Face, Python, TensorFlow",
-      "capital_ar": "متوسط",
+      "id": "multimodal-ai-solutions",
+      "title_ar": "حلول الذكاء الاصطناعي متعددة الوسائط",
+      "thesis_ar": "تزايد الاعتماد على نماذج متعددة الوسائط يعكس الحاجة إلى حلول جديدة في مجالات متنوعة. النماذج الجديدة توفر إمكانيات متقدمة للتفاعل بين النص والصورة.",
+      "buyer_ar": "شركات الإعلام، وكالات الإعلان، المطورون",
+      "sellable_product_ar": "نظام ذكاء اصطناعي لتحويل النصوص إلى صور والعكس",
+      "first_paid_test_ar": "تطوير نموذج أولي لتحويل نصوص محددة إلى صور",
+      "tools_ar": "نموذج متعدد الوسائط، بيانات تدريب، واجهة مستخدم",
+      "capital_ar": "منخفض",
       "evidence_ids": [
-        "agibeliver/GigaChat4-37B-Abliterated",
-        "orqan137/Kanana-Korean-AgentGuard-3B",
-        "gangadhar-payyavula/trace-critic-26b"
+        "huggingface_models:datanito/Datanito-OSS-1-1.5B",
+        "huggingface_models:Nbunberry/2daye",
+        "huggingface_models:prithivMLmods/clef-2-GGUF"
       ],
       "confidence": 0.7,
       "source": "openai",
-      "signal_count": 6,
-      "avg_score": 0.49,
+      "signal_count": 3,
+      "avg_score": 0.48,
       "evidence_items": [
         {
           "source_id": "huggingface_models",
-          "title": "esilva/KapiCoder-Mongo-Agent-Lite-ONNX — text-generation",
-          "url": "https://huggingface.co/esilva/KapiCoder-Mongo-Agent-Lite-ONNX",
-          "score": 0.509,
-          "trust_tier": "official"
-        },
-        {
-          "source_id": "huggingface_models",
-          "title": "esilva/KapiCoder-Mongo-Agent-Nano-ONNX — text-generation",
-          "url": "https://huggingface.co/esilva/KapiCoder-Mongo-Agent-Nano-ONNX",
-          "score": 0.509,
-          "trust_tier": "official"
-        },
-        {
-          "source_id": "huggingface_models",
-          "title": "liqdmetal/Qwen4-35B-A3B-1M-Strata-Pack — text-generation",
-          "url": "https://huggingface.co/liqdmetal/Qwen4-35B-A3B-1M-Strata-Pack",
+          "title": "datanito/Datanito-OSS-1-1.5B — image-text-to-text",
+          "url": "https://huggingface.co/datanito/Datanito-OSS-1-1.5B",
           "score": 0.488,
           "trust_tier": "official"
         },
         {
           "source_id": "huggingface_models",
-          "title": "lopi999/Wan2.2-I2V_General-NSFW-LoRA — text-to-image",
-          "url": "https://huggingface.co/lopi999/Wan2.2-I2V_General-NSFW-LoRA",
+          "title": "Nbunberry/2daye — text-to-image",
+          "url": "https://huggingface.co/Nbunberry/2daye",
           "score": 0.488,
           "trust_tier": "official"
         },
         {
-          "source_id": "huggingface_daily_papers",
-          "title": "Planopolis: From a Single Layout to a Realistic 3D Urban World",
-          "url": "https://huggingface.co/papers/2612.16851",
-          "score": 0.47,
-          "trust_tier": "research"
-        },
-        {
           "source_id": "huggingface_models",
-          "title": "merterbak/Kivilcim-Bilge-9B-Instruct-TR-GGUF — text-generation",
-          "url": "https://huggingface.co/merterbak/Kivilcim-Bilge-9B-Instruct-TR-GGUF",
+          "title": "prithivMLmods/clef-2-GGUF — image-text-to-text",
+          "url": "https://huggingface.co/prithivMLmods/clef-2-GGUF",
           "score": 0.466,
           "trust_tier": "official"
         }
@@ -213,11 +150,11 @@
       "is_featured": true,
       "is_new": true,
       "version": 1,
-      "publishedAt": "2026-12-14T01:33:19+00:00",
-      "updatedAt": "2026-12-14T01:33:19+00:00",
+      "publishedAt": "2026-12-14T16:37:16+00:00",
+      "updatedAt": "2026-12-14T16:37:16+00:00",
       "sortOrder": 2
     }
   ],
-  "tiered_at": "2026-12-14T01:33:19+00:00",
+  "tiered_at": "2026-12-14T16:37:16+00:00",
   "free_preview_count": 3
 }
