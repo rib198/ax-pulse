@@ -1,103 +1,160 @@
 {
-  "generated_at": "2026-12-19T20:55:09+00:00",
+  "generated_at": "2026-12-20T00:20:10+00:00",
   "source": "agent_pipeline_v1+openai",
   "note_ar": "فرص مبنية على إشارات حقيقية. التكرار عبر الوقت يرفع الثقة.",
-  "corpus_count": 825,
+  "corpus_count": 826,
   "opportunities": [
     {
-      "id": "ai-in-scientific-discovery",
-      "title_ar": "استخدام الذكاء الاصطناعي في الاكتشافات العلمية",
-      "thesis_ar": "تتزايد استخدامات الذكاء الاصطناعي في مختبرات الأبحاث، مما يتيح للعلماء تحسين تجاربهم وتحليل البيانات بشكل أكثر فعالية. هذا الاتجاه يشير إلى فرصة كبيرة في السوق.",
-      "buyer_ar": "المختبرات العلمية والجامعات",
-      "sellable_product_ar": "نظام ذكاء اصطناعي لمساعدة الباحثين في تصميم التجارب وتحليل البيانات",
-      "first_paid_test_ar": "تقديم نظام تجريبي لمختبر بحثي لتحسين كفاءة التجارب",
-      "tools_ar": "أدوات الذكاء الاصطناعي، برامج تحليل البيانات، منصات البحث العلمي",
-      "capital_ar": "متوسط",
+      "id": "ai-agents-in-science",
+      "title_ar": "تطبيقات الذكاء الاصطناعي في البحث العلمي",
+      "thesis_ar": "تزايد استخدام الوكلاء الذكيين في المختبرات يعزز قدرة العلماء على تطوير فرضيات وتجارب جديدة. هذا الاتجاه يعكس الحاجة المتزايدة لأدوات الذكاء الاصطناعي في الأبحاث العلمية.",
+      "buyer_ar": "المؤسسات البحثية والجامعات",
+      "sellable_product_ar": "أدوات ذكاء اصطناعي لتحليل البيانات وتصميم التجارب",
+      "first_paid_test_ar": "تقديم خدمة تجريبية لتحليل بيانات مختبرية محددة",
+      "tools_ar": "أدوات تحليل البيانات، نماذج الذكاء الاصطناعي، واجهات برمجة التطبيقات",
+      "capital_ar": "منخفض",
       "evidence_ids": [
         "huggingface_daily_papers:2612.25628",
-        "huggingface_daily_papers:2612.29445",
-        "arxiv_papers:2612.29131"
+        "arxiv_papers:2612.29124v1",
+        "arxiv_papers:2612.29131v1"
       ],
-      "confidence": 0.75,
+      "confidence": 0.8,
       "source": "openai",
-      "signal_count": 2,
-      "avg_score": 0.47,
+      "signal_count": 3,
+      "avg_score": 0.48,
+      "evidence_items": [
+        {
+          "source_id": "arxiv_papers",
+          "title": "SWELSP: Symbol-Indexed Navigation for Efficient Coding Agents",
+          "url": "http://arxiv.org/abs/2612.29124v1",
+          "score": 0.494,
+          "trust_tier": "research"
+        },
+        {
+          "source_id": "arxiv_papers",
+          "title": "EvoSynth: Self-Evolving Data Synthesis for Tool-Use Agents via Capability Diagnosis",
+          "url": "http://arxiv.org/abs/2612.29131v1",
+          "score": 0.49,
+          "trust_tier": "research"
+        },
+        {
+          "source_id": "huggingface_daily_papers",
+          "title": "FEAL: The First Exam for Agentic Laboratories",
+          "url": "https://huggingface.co/papers/2612.25628",
+          "score": 0.462,
+          "trust_tier": "research"
+        }
+      ],
+      "tier": "free",
+      "status": "published",
+      "is_featured": true,
+      "is_new": true,
+      "version": 1,
+      "publishedAt": "2026-12-20T00:20:10+00:00",
+      "updatedAt": "2026-12-20T00:20:10+00:00",
+      "sortOrder": 0
+    },
+    {
+      "id": "mental-health-ai-support",
+      "title_ar": "دعم الصحة النفسية باستخدام نماذج اللغة",
+      "thesis_ar": "تزايد الاعتماد على نماذج اللغة الكبيرة في تقديم الدعم النفسي يعكس الحاجة المتزايدة لحلول مبتكرة في هذا المجال. النماذج الحالية بحاجة إلى تحسينات لتقديم دعم أكثر فعالية.",
+      "buyer_ar": "مراكز الصحة النفسية والعيادات",
+      "sellable_product_ar": "نظام دعم نفسي قائم على الذكاء الاصطناعي",
+      "first_paid_test_ar": "تقديم جلسة استشارية تجريبية باستخدام النموذج",
+      "tools_ar": "نماذج لغة، واجهات برمجة التطبيقات، أدوات تحليل البيانات",
+      "capital_ar": "متوسط",
+      "evidence_ids": [
+        "arxiv_papers:2612.28948v1",
+        "huggingface_daily_papers:2612.29445",
+        "huggingface_models:thundron/Qwen4-35B-A3B-Megazord-Nano-EXL3"
+      ],
+      "confidence": 0.7,
+      "source": "openai",
+      "signal_count": 3,
+      "avg_score": 0.45,
+      "evidence_items": [
+        {
+          "source_id": "huggingface_daily_papers",
+          "title": "OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation",
+          "url": "https://huggingface.co/papers/2612.29445",
+          "score": 0.453,
+          "trust_tier": "research"
+        },
+        {
+          "source_id": "arxiv_papers",
+          "title": "Omni-PsyBench: Benchmarking Counseling Competence of Text and Speech Language Models over Multi-Session Counseling",
+          "url": "http://arxiv.org/abs/2612.28948v1",
+          "score": 0.447,
+          "trust_tier": "research"
+        },
+        {
+          "source_id": "huggingface_models",
+          "title": "thundron/Qwen4-35B-A3B-Megazord-Nano-EXL3 — image-text-to-text",
+          "url": "https://huggingface.co/thundron/Qwen4-35B-A3B-Megazord-Nano-EXL3",
+          "score": 0.447,
+          "trust_tier": "official"
+        }
+      ],
+      "tier": "free",
+      "status": "published",
+      "is_featured": true,
+      "is_new": true,
+      "version": 1,
+      "publishedAt": "2026-12-20T00:20:10+00:00",
+      "updatedAt": "2026-12-20T00:20:10+00:00",
+      "sortOrder": 1
+    },
+    {
+      "id": "video-generation-technology",
+      "title_ar": "تكنولوجيا توليد الفيديوهات الواقعية",
+      "thesis_ar": "تطور نماذج توليد الفيديو يفتح آفاقًا جديدة للإبداع في صناعة المحتوى. الحاجة إلى تحسين الديناميكيات الفيزيائية في الفيديوهات تجعل هذه الفرصة جذابة.",
+      "buyer_ar": "شركات الإنتاج الإعلامي والتسويقي",
+      "sellable_product_ar": "أداة توليد فيديوهات واقعية باستخدام الذكاء الاصطناعي",
+      "first_paid_test_ar": "تقديم نموذج فيديو تجريبي لعميل محتمل",
+      "tools_ar": "نماذج توليد الفيديو، أدوات معالجة البيانات، واجهات برمجة التطبيقات",
+      "capital_ar": "متوسط",
+      "evidence_ids": [
+        "huggingface_daily_papers:2612.29445",
+        "arxiv_papers:2612.28948v1",
+        "huggingface_daily_papers:2612.25628"
+      ],
+      "confidence": 0.6,
+      "source": "openai",
+      "signal_count": 3,
+      "avg_score": 0.45,
       "evidence_items": [
         {
           "source_id": "huggingface_daily_papers",
           "title": "FEAL: The First Exam for Agentic Laboratories",
           "url": "https://huggingface.co/papers/2612.25628",
-          "score": 0.48,
+          "score": 0.462,
           "trust_tier": "research"
         },
         {
           "source_id": "huggingface_daily_papers",
           "title": "OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation",
           "url": "https://huggingface.co/papers/2612.29445",
-          "score": 0.469,
+          "score": 0.453,
+          "trust_tier": "research"
+        },
+        {
+          "source_id": "arxiv_papers",
+          "title": "Omni-PsyBench: Benchmarking Counseling Competence of Text and Speech Language Models over Multi-Session Counseling",
+          "url": "http://arxiv.org/abs/2612.28948v1",
+          "score": 0.447,
           "trust_tier": "research"
         }
       ],
       "tier": "free",
       "status": "published",
-      "is_featured": true,
+      "is_featured": false,
       "is_new": true,
       "version": 1,
-      "publishedAt": "2026-12-19T20:55:09+00:00",
-      "updatedAt": "2026-12-19T20:55:09+00:00",
-      "sortOrder": 0
-    },
-    {
-      "id": "multimodal-ai-tools",
-      "title_ar": "تطوير أدوات الذكاء الاصطناعي متعددة الوسائط",
-      "thesis_ar": "تتزايد الحاجة إلى أدوات الذكاء الاصطناعي التي تجمع بين النص والصورة، مما يفتح المجال لتطبيقات جديدة. هذا الاتجاه يشير إلى فرصة كبيرة في السوق.",
-      "buyer_ar": "شركات التكنولوجيا والتطبيقات الذكية",
-      "sellable_product_ar": "أداة ذكاء اصطناعي لتحويل النصوص إلى صور أو العكس",
-      "first_paid_test_ar": "تقديم نموذج أولي لتحويل نصوص بسيطة إلى صور",
-      "tools_ar": "أدوات تطوير الذكاء الاصطناعي، مكتبات معالجة الصور، بيئات البرمجة",
-      "capital_ar": "منخفض",
-      "evidence_ids": [
-        "huggingface_models:dealignai/Muse-Glimmer-1.5-30B-UNCENSORED-GGUF",
-        "huggingface_models:dealignai/Muse-Glimmer-1.5-30B-UNCENSORED-BF16",
-        "huggingface_models:loyal-misc/kobold-nsfw"
-      ],
-      "confidence": 0.7,
-      "source": "openai",
-      "signal_count": 3,
-      "avg_score": 0.49,
-      "evidence_items": [
-        {
-          "source_id": "huggingface_models",
-          "title": "dealignai/Muse-Glimmer-1.5-30B-UNCENSORED-GGUF — image-text-to-text",
-          "url": "https://huggingface.co/dealignai/Muse-Glimmer-1.5-30B-UNCENSORED-GGUF",
-          "score": 0.488,
-          "trust_tier": "official"
-        },
-        {
-          "source_id": "huggingface_models",
-          "title": "dealignai/Muse-Glimmer-1.5-30B-UNCENSORED-BF16 — image-text-to-text",
-          "url": "https://huggingface.co/dealignai/Muse-Glimmer-1.5-30B-UNCENSORED-BF16",
-          "score": 0.488,
-          "trust_tier": "official"
-        },
-        {
-          "source_id": "huggingface_models",
-          "title": "loyal-misc/kobold-nsfw — text-to-image",
-          "url": "https://huggingface.co/loyal-misc/kobold-nsfw",
-          "score": 0.488,
-          "trust_tier": "official"
-        }
-      ],
-      "tier": "free",
-      "status": "published",
-      "is_featured": true,
-      "is_new": true,
-      "version": 1,
-      "publishedAt": "2026-12-19T20:55:09+00:00",
-      "updatedAt": "2026-12-19T20:55:09+00:00",
-      "sortOrder": 1
+      "publishedAt": "2026-12-20T00:20:10+00:00",
+      "updatedAt": "2026-12-20T00:20:10+00:00",
+      "sortOrder": 2
     }
   ],
-  "tiered_at": "2026-12-19T20:55:09+00:00",
+  "tiered_at": "2026-12-20T00:20:10+00:00",
   "free_preview_count": 3
 }
