@@ -1,27 +1,77 @@
 {
-  "generated_at": "2026-12-20T23:02:12+00:00",
+  "generated_at": "2026-12-21T03:03:37+00:00",
   "source": "agent_pipeline_v1+openai",
   "note_ar": "فرص مبنية على إشارات حقيقية. التكرار عبر الوقت يرفع الثقة.",
-  "corpus_count": 820,
+  "corpus_count": 823,
   "opportunities": [
     {
-      "id": "text-to-image-models",
-      "title_ar": "تطوير نماذج تحويل النص إلى صورة",
-      "thesis_ar": "تزايد استخدام نماذج تحويل النص إلى صورة يفتح المجال لتطبيقات جديدة في التصميم والإبداع. مع تحديثات النماذج الحالية، يمكن تقديم خدمات مبتكرة في مجالات مثل التسويق والفنون.",
-      "buyer_ar": "شركات التصميم والإعلان",
-      "sellable_product_ar": "خدمات تصميم رسومات باستخدام نماذج الذكاء الاصطناعي",
-      "first_paid_test_ar": "تقديم تصميم أولي لعميل مقابل رسوم رمزية",
-      "tools_ar": "نموذج Hugging Face، أدوات تصميم جرافيكي، منصة تسويق",
+      "id": "ai-agent-harness-verification",
+      "title_ar": "تحقق من أمان وكفاءة وكلاء الذكاء الاصطناعي",
+      "thesis_ar": "تزايد الاعتماد على وكلاء الذكاء الاصطناعي يتطلب ضمان أمانهم وكفاءتهم. يمكن أن يؤدي وجود أخطاء في التحكم إلى نتائج غير موثوقة، مما يخلق حاجة ملحة لحلول تحقق موثوقة.",
+      "buyer_ar": "شركات تطوير البرمجيات والذكاء الاصطناعي",
+      "sellable_product_ar": "أداة تحقق من أمان وكفاءة وكلاء الذكاء الاصطناعي",
+      "first_paid_test_ar": "تقديم اختبار تجريبي على نموذج صغير من وكيل ذكاء اصطناعي",
+      "tools_ar": "أدوات اختبار البرمجيات، بيئة تطوير، خوارزميات تحقق",
       "capital_ar": "منخفض",
       "evidence_ids": [
-        "huggingface_models:T8RIN/imagetoolbox-diffusion-models",
-        "huggingface_models:marketingdelplata94/caconi-loras",
-        "huggingface_models:Kinimoro/Klu_Len"
+        "huggingface_daily_papers:2612.20556",
+        "huggingface_daily_papers:2612.28863",
+        "huggingface_daily_papers:2612.30215"
       ],
       "confidence": 0.8,
       "source": "openai",
       "signal_count": 3,
-      "avg_score": 0.49,
+      "avg_score": 0.48,
+      "evidence_items": [
+        {
+          "source_id": "huggingface_daily_papers",
+          "title": "vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture",
+          "url": "https://huggingface.co/papers/2612.20556",
+          "score": 0.505,
+          "trust_tier": "research"
+        },
+        {
+          "source_id": "huggingface_daily_papers",
+          "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
+          "url": "https://huggingface.co/papers/2612.28863",
+          "score": 0.475,
+          "trust_tier": "research"
+        },
+        {
+          "source_id": "huggingface_daily_papers",
+          "title": "WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents",
+          "url": "https://huggingface.co/papers/2612.30215",
+          "score": 0.468,
+          "trust_tier": "research"
+        }
+      ],
+      "tier": "free",
+      "status": "published",
+      "is_featured": true,
+      "is_new": true,
+      "version": 1,
+      "publishedAt": "2026-12-21T03:03:37+00:00",
+      "updatedAt": "2026-12-21T03:03:37+00:00",
+      "sortOrder": 0
+    },
+    {
+      "id": "text-to-image-models",
+      "title_ar": "تطوير نماذج تحويل النص إلى صورة",
+      "thesis_ar": "الطلب المتزايد على المحتوى المرئي من النصوص يعزز الحاجة إلى نماذج فعالة لتحويل النص إلى صورة. يمكن أن توفر هذه النماذج أدوات مبتكرة للمصممين والمطورين.",
+      "buyer_ar": "شركات التصميم والإعلانات",
+      "sellable_product_ar": "نموذج تحويل نص إلى صورة مخصص",
+      "first_paid_test_ar": "تقديم نموذج أولي لتحويل نص إلى صورة مع نتائج مضمونة",
+      "tools_ar": "أدوات تعلم الآلة، مكتبات معالجة الصور، بيئة تطوير",
+      "capital_ar": "متوسط",
+      "evidence_ids": [
+        "huggingface_models:T8RIN/imagetoolbox-diffusion-models",
+        "huggingface_models:Kinimoro/Klu_Len",
+        "huggingface_models:endystrike/DeepSeek-V4.1-Flash-1214-XBY-Uncensored-UD-IQ1_M-Basalt"
+      ],
+      "confidence": 0.75,
+      "source": "openai",
+      "signal_count": 3,
+      "avg_score": 0.48,
       "evidence_items": [
         {
           "source_id": "huggingface_models",
@@ -39,9 +89,9 @@
         },
         {
           "source_id": "huggingface_models",
-          "title": "marketingdelplata94/caconi-loras — text-to-image",
-          "url": "https://huggingface.co/marketingdelplata94/caconi-loras",
-          "score": 0.488,
+          "title": "endystrike/DeepSeek-V4.1-Flash-1214-XBY-Uncensored-UD-IQ1_M-Basalt — image-text-to-text",
+          "url": "https://huggingface.co/endystrike/DeepSeek-V4.1-Flash-1214-XBY-Uncensored-UD-IQ1_M-Basalt",
+          "score": 0.466,
           "trust_tier": "official"
         }
       ],
@@ -50,47 +100,47 @@
       "is_featured": true,
       "is_new": true,
       "version": 1,
-      "publishedAt": "2026-12-20T23:02:12+00:00",
-      "updatedAt": "2026-12-20T23:02:12+00:00",
-      "sortOrder": 0
+      "publishedAt": "2026-12-21T03:03:37+00:00",
+      "updatedAt": "2026-12-21T03:03:37+00:00",
+      "sortOrder": 1
     },
     {
-      "id": "arabic-text-generation",
-      "title_ar": "تطوير نماذج توليد نصوص باللغة العربية",
-      "thesis_ar": "تزايد الطلب على المحتوى العربي الرقمي يتطلب نماذج قوية لتوليد النصوص. يمكن استغلال النماذج الحالية لتقديم خدمات كتابة محتوى مخصص.",
-      "buyer_ar": "شركات الإعلام والتسويق",
-      "sellable_product_ar": "خدمات كتابة محتوى باستخدام نماذج الذكاء الاصطناعي",
-      "first_paid_test_ar": "تقديم مقال تجريبي لعميل مقابل رسوم رمزية",
-      "tools_ar": "نموذج Hugging Face، أدوات كتابة، منصة تسويق",
-      "capital_ar": "منخفض",
+      "id": "multimodal-ai-solutions",
+      "title_ar": "حلول الذكاء الاصطناعي متعددة الوسائط",
+      "thesis_ar": "تزايد استخدام البيانات متعددة الوسائط يتطلب نماذج قادرة على معالجة النصوص والصور بشكل متكامل. هذه الحلول يمكن أن تفتح آفاق جديدة في مجالات متعددة.",
+      "buyer_ar": "شركات التكنولوجيا والمحتوى الرقمي",
+      "sellable_product_ar": "نموذج ذكاء اصطناعي متعدد الوسائط",
+      "first_paid_test_ar": "تقديم نموذج تجريبي لمعالجة بيانات متعددة الوسائط",
+      "tools_ar": "أدوات تعلم الآلة، مكتبات معالجة البيانات، بيئة تطوير",
+      "capital_ar": "متوسط",
       "evidence_ids": [
-        "huggingface_models:Mng-dev-ai/Nile-Chat-4B-MLX-4bit",
-        "huggingface_models:ChrisR05/t4-semantic-clf-v4",
-        "huggingface_models:Vxtzq/Crowd-v1.6"
+        "huggingface_models:IteraCompute/Muse-Glimmer-1.5-30B-NVFP4",
+        "huggingface_models:Neurobrix/gemma-4-31B-it-nbx",
+        "huggingface_models:neronain/Nemotron-3.5-Bolt-74B-TH-Sec-NVFP4"
       ],
-      "confidence": 0.75,
+      "confidence": 0.7,
       "source": "openai",
       "signal_count": 3,
       "avg_score": 0.47,
       "evidence_items": [
         {
           "source_id": "huggingface_models",
-          "title": "Mng-dev-ai/Nile-Chat-4B-MLX-4bit — text-generation",
-          "url": "https://huggingface.co/Mng-dev-ai/Nile-Chat-4B-MLX-4bit",
+          "title": "IteraCompute/Muse-Glimmer-1.5-30B-NVFP4 — image-text-to-text",
+          "url": "https://huggingface.co/IteraCompute/Muse-Glimmer-1.5-30B-NVFP4",
           "score": 0.466,
           "trust_tier": "official"
         },
         {
           "source_id": "huggingface_models",
-          "title": "ChrisR05/t4-semantic-clf-v4 — text-generation",
-          "url": "https://huggingface.co/ChrisR05/t4-semantic-clf-v4",
+          "title": "Neurobrix/gemma-4-31B-it-nbx — image-text-to-text",
+          "url": "https://huggingface.co/Neurobrix/gemma-4-31B-it-nbx",
           "score": 0.466,
           "trust_tier": "official"
         },
         {
           "source_id": "huggingface_models",
-          "title": "Vxtzq/Crowd-v1.6 — text-generation",
-          "url": "https://huggingface.co/Vxtzq/Crowd-v1.6",
+          "title": "neronain/Nemotron-3.5-Bolt-74B-TH-Sec-NVFP4 — image-text-to-text",
+          "url": "https://huggingface.co/neronain/Nemotron-3.5-Bolt-74B-TH-Sec-NVFP4",
           "score": 0.466,
           "trust_tier": "official"
         }
@@ -100,53 +150,11 @@
       "is_featured": true,
       "is_new": true,
       "version": 1,
-      "publishedAt": "2026-12-20T23:02:12+00:00",
-      "updatedAt": "2026-12-20T23:02:12+00:00",
-      "sortOrder": 1
-    },
-    {
-      "id": "ai-in-scientific-research",
-      "title_ar": "تطبيق الذكاء الاصطناعي في البحث العلمي",
-      "thesis_ar": "تطور الذكاء الاصطناعي في دعم العلماء يتيح فرصًا جديدة لتطوير أدوات بحثية مبتكرة. يمكن استغلال هذا الاتجاه لتقديم خدمات استشارية أو أدوات مخصصة للمختبرات.",
-      "buyer_ar": "المؤسسات البحثية والجامعات",
-      "sellable_product_ar": "أدوات ذكاء اصطناعي لتحليل البيانات وتصميم التجارب",
-      "first_paid_test_ar": "تقديم استشارة مجانية لمختبر حول استخدام الذكاء الاصطناعي في أبحاثهم",
-      "tools_ar": "نموذج Hugging Face، أدوات تحليل البيانات، منصة استشارات",
-      "capital_ar": "متوسط",
-      "evidence_ids": [
-        "huggingface_daily_papers:2612.25628",
-        "huggingface_daily_papers:2612.29445"
-      ],
-      "confidence": 0.7,
-      "source": "openai",
-      "signal_count": 2,
-      "avg_score": 0.47,
-      "evidence_items": [
-        {
-          "source_id": "huggingface_daily_papers",
-          "title": "FEAL: The First Exam for Agentic Laboratories",
-          "url": "https://huggingface.co/papers/2612.25628",
-          "score": 0.48,
-          "trust_tier": "research"
-        },
-        {
-          "source_id": "huggingface_daily_papers",
-          "title": "OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation",
-          "url": "https://huggingface.co/papers/2612.29445",
-          "score": 0.47,
-          "trust_tier": "research"
-        }
-      ],
-      "tier": "free",
-      "status": "published",
-      "is_featured": true,
-      "is_new": true,
-      "version": 1,
-      "publishedAt": "2026-12-20T23:02:12+00:00",
-      "updatedAt": "2026-12-20T23:02:12+00:00",
+      "publishedAt": "2026-12-21T03:03:37+00:00",
+      "updatedAt": "2026-12-21T03:03:37+00:00",
       "sortOrder": 2
     }
   ],
-  "tiered_at": "2026-12-20T23:02:12+00:00",
+  "tiered_at": "2026-12-21T03:03:37+00:00",
   "free_preview_count": 3
 }
