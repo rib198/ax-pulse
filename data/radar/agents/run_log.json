@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-21T20:37:21+00:00",
+  "run_at": "2026-12-22T03:03:11+00:00",
   "openai_calls": 4,
   "openai_budget": 40,
   "agents": [
@@ -26,12 +26,12 @@
     {
       "agent": "source_collector",
       "ok": true,
-      "duration_s": 18.366,
+      "duration_s": 151.577,
       "written": [
         "data/radar/raw_items.json"
       ],
       "notes": [
-        "collected 322 signals from 31 source families",
+        "collected 325 signals from 31 source families",
         "6 source errors (non-fatal)"
       ],
       "error": null
@@ -49,13 +49,13 @@
     {
       "agent": "evidence_guard",
       "ok": true,
-      "duration_s": 0.002,
+      "duration_s": 0.001,
       "written": [
         "data/radar/agents/evidence_report.json"
       ],
       "notes": [
-        "tagged 816 items",
-        "by tier: press=520, official=161, research=115, community=20"
+        "tagged 819 items",
+        "by tier: press=521, official=158, research=111, community=29"
       ],
       "error": null
     },
@@ -72,24 +72,24 @@
     {
       "agent": "priority_ranker",
       "ok": true,
-      "duration_s": 0.027,
+      "duration_s": 0.025,
       "written": [
         "data/radar/signals.json"
       ],
       "notes": [
-        "ranked 816 items, top priority=0.521"
+        "ranked 819 items, top priority=0.512"
       ],
       "error": null
     },
     {
       "agent": "companies_detector",
       "ok": true,
-      "duration_s": 0.012,
+      "duration_s": 0.011,
       "written": [
         "data/radar/agents/companies.json"
       ],
       "notes": [
-        "detected 15 companies, 13 products this run",
+        "detected 15 companies, 15 products this run",
         "store size: 48"
       ],
       "error": null
@@ -97,12 +97,12 @@
     {
       "agent": "models_pulse",
       "ok": true,
-      "duration_s": 0.062,
+      "duration_s": 0.053,
       "written": [
         "data/radar/model_timeline.json"
       ],
       "notes": [
-        "+30 new model events",
+        "+31 new model events",
         "300 total"
       ],
       "error": null
@@ -110,20 +110,20 @@
     {
       "agent": "event_detector",
       "ok": true,
-      "duration_s": 0.143,
+      "duration_s": 0.119,
       "written": [
         "data/radar/agents/events.json"
       ],
       "notes": [
-        "17 events (1 new)",
-        "by type: model_release=10, pricing_change=2, acquisition=2, personnel_move=2, policy_signal=1"
+        "18 events (10 new)",
+        "by type: model_release=11, pricing_change=2, acquisition=2, personnel_move=2, policy_signal=1"
       ],
       "error": null
     },
     {
       "agent": "market_radar",
       "ok": true,
-      "duration_s": 0.016,
+      "duration_s": 0.014,
       "written": [
         "data/radar/agents/market_focus.json"
       ],
@@ -135,7 +135,7 @@
     {
       "agent": "opportunity_builder",
       "ok": true,
-      "duration_s": 14.911,
+      "duration_s": 11.75,
       "written": [
         "data/radar/opportunities.json"
       ],
@@ -147,7 +147,7 @@
     {
       "agent": "radar_editor",
       "ok": true,
-      "duration_s": 8.893,
+      "duration_s": 9.948,
       "written": [
         "data/brief.ar.json",
         "data/brief.en.json"
@@ -160,7 +160,7 @@
     {
       "agent": "access_tier",
       "ok": true,
-      "duration_s": 0.008,
+      "duration_s": 0.007,
       "written": [
         "data/radar/opportunities.json",
         "data/radar/signals.json"
@@ -188,7 +188,7 @@
     {
       "agent": "growth_social",
       "ok": true,
-      "duration_s": 7.734,
+      "duration_s": 5.472,
       "written": [
         "data/radar/agents/social_posts.json"
       ],
@@ -212,24 +212,24 @@
     {
       "agent": "performance_analytics",
       "ok": true,
-      "duration_s": 0.004,
+      "duration_s": 0.003,
       "written": [
         "data/radar/agents/performance.json"
       ],
       "notes": [
-        "items=816, opps=3, calls=3"
+        "items=819, opps=3, calls=3"
       ],
       "error": null
     },
     {
       "agent": "insight_generator",
       "ok": true,
-      "duration_s": 5.952,
+      "duration_s": 2.827,
       "written": [
         "data/radar/agents/insights.json"
       ],
       "notes": [
-        "insight via openai: شهدت الفترة الأخيرة نشاطاً ملحوظاً في إصدار النماذج، حيث تم الكشف عن ثلاثة نماذ…"
+        "insight via openai: تزايد النشاط في إصدارات النماذج خلال الأيام الأخيرة، مع تركيز ملحوظ على نماذج A…"
       ],
       "error": null
     },

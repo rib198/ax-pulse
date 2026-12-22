@@ -1,160 +1,160 @@
 {
-  "generated_at": "2026-12-21T20:37:21+00:00",
+  "generated_at": "2026-12-22T03:03:11+00:00",
   "source": "agent_pipeline_v1+openai",
   "note_ar": "فرص مبنية على إشارات حقيقية. التكرار عبر الوقت يرفع الثقة.",
-  "corpus_count": 816,
+  "corpus_count": 819,
   "opportunities": [
     {
-      "id": "text-to-image-models",
-      "title_ar": "تطوير نماذج تحويل النص إلى صورة",
-      "thesis_ar": "مع تحديثات نماذج تحويل النص إلى صورة، هناك فرصة كبيرة لتطوير تطبيقات جديدة تعتمد على هذه التقنية. يمكن استخدام هذه النماذج في مجالات مثل التسويق والإعلانات لتوليد محتوى بصري مبتكر.",
-      "buyer_ar": "شركات التسويق والإعلانات",
-      "sellable_product_ar": "تطبيقات تحويل النص إلى صورة مخصصة",
-      "first_paid_test_ar": "تقديم نموذج أولي لتوليد صور بناءً على نصوص محددة",
-      "tools_ar": "Hugging Face, أدوات تطوير التطبيقات, خوادم سحابية",
+      "id": "cross-modal-vulnerability-discovery",
+      "title_ar": "اكتشاف الثغرات عبر النماذج المتعددة الوسائط",
+      "thesis_ar": "تزايد استخدام الوكلاء الذكيين في تدقيق مستودعات البرمجيات يفتح المجال لاكتشاف الثغرات بشكل أكثر فعالية. مع وجود نقص في البيانات المتاحة، فإن تطوير أدوات جديدة يمكن أن يحسن من دقة الاكتشاف.",
+      "buyer_ar": "شركات البرمجيات والأمن السيبراني",
+      "sellable_product_ar": "أداة لاكتشاف الثغرات في مستودعات البرمجيات",
+      "first_paid_test_ar": "تقديم خدمة تدقيق مستودع برمجي واحد",
+      "tools_ar": "نموذج ذكاء اصطناعي، قاعدة بيانات للثغرات، واجهة مستخدم",
       "capital_ar": "منخفض",
       "evidence_ids": [
-        "huggingface_models:Kinimoro/Mimi_from_Isekai_Kita_no_de_Special_Skill_6",
-        "huggingface_models:Baktsu/winnielorakrea2",
-        "huggingface_models:instavm/Muse-Glimmer-1.5-30B-GGUF"
+        "huggingface_daily_papers:2612.18102",
+        "huggingface_daily_papers:2612.26994",
+        "huggingface_daily_papers:2612.19105"
       ],
-      "confidence": 0.8,
+      "confidence": 0.7,
+      "source": "openai",
+      "signal_count": 3,
+      "avg_score": 0.51,
+      "evidence_items": [
+        {
+          "source_id": "huggingface_daily_papers",
+          "title": "Mind the Gap: Unraveling Cross-Modal Interference and Evidence Attribution in Omni Models",
+          "url": "https://huggingface.co/papers/2612.19105",
+          "score": 0.512,
+          "trust_tier": "research"
+        },
+        {
+          "source_id": "huggingface_daily_papers",
+          "title": "Supercharging Visual Generation: Observations, Insights, and Recipes for Scaling Diffusion Reinforcement Learning",
+          "url": "https://huggingface.co/papers/2612.26994",
+          "score": 0.51,
+          "trust_tier": "research"
+        },
+        {
+          "source_id": "huggingface_daily_papers",
+          "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
+          "url": "https://huggingface.co/papers/2612.18102",
+          "score": 0.494,
+          "trust_tier": "research"
+        }
+      ],
+      "tier": "free",
+      "status": "published",
+      "is_featured": true,
+      "is_new": true,
+      "version": 1,
+      "publishedAt": "2026-12-22T03:03:11+00:00",
+      "updatedAt": "2026-12-22T03:03:11+00:00",
+      "sortOrder": 0
+    },
+    {
+      "id": "visual-generation-enhancement",
+      "title_ar": "تعزيز توليد الصور باستخدام التعلم المعزز",
+      "thesis_ar": "تزايد الطلب على توليد الصور عالية الجودة يتطلب تقنيات جديدة لتحسين الأداء. التعلم المعزز يمكن أن يكون الحل لرفع مستوى توليد الصور.",
+      "buyer_ar": "شركات التصميم والإعلان",
+      "sellable_product_ar": "أداة توليد صور تعتمد على التعلم المعزز",
+      "first_paid_test_ar": "تقديم نموذج أولي لتوليد صورة واحدة",
+      "tools_ar": "نموذج ذكاء اصطناعي، خوارزمية تعلم معزز، واجهة مستخدم",
+      "capital_ar": "متوسط",
+      "evidence_ids": [
+        "huggingface_daily_papers:2612.26994",
+        "huggingface_models:kpsss34/Sensenova_8B-Base_diffusers",
+        "huggingface_models:DeathsFlagShip/krea2-btg2-style-lora"
+      ],
+      "confidence": 0.65,
       "source": "openai",
       "signal_count": 3,
       "avg_score": 0.5,
       "evidence_items": [
         {
-          "source_id": "huggingface_models",
-          "title": "Kinimoro/Mimi_from_Isekai_Kita_no_de_Special_Skill_6 — text-to-image",
-          "url": "https://huggingface.co/Kinimoro/Mimi_from_Isekai_Kita_no_de_Special_Skill_6",
-          "score": 0.521,
-          "trust_tier": "official"
+          "source_id": "huggingface_daily_papers",
+          "title": "Supercharging Visual Generation: Observations, Insights, and Recipes for Scaling Diffusion Reinforcement Learning",
+          "url": "https://huggingface.co/papers/2612.26994",
+          "score": 0.51,
+          "trust_tier": "research"
         },
         {
           "source_id": "huggingface_models",
-          "title": "instavm/Muse-Glimmer-1.5-30B-GGUF — image-text-to-text",
-          "url": "https://huggingface.co/instavm/Muse-Glimmer-1.5-30B-GGUF",
+          "title": "kpsss34/Sensenova_8B-Base_diffusers — text-to-image",
+          "url": "https://huggingface.co/kpsss34/Sensenova_8B-Base_diffusers",
           "score": 0.488,
           "trust_tier": "official"
         },
         {
           "source_id": "huggingface_models",
-          "title": "Baktsu/winnielorakrea2 — text-to-image",
-          "url": "https://huggingface.co/Baktsu/winnielorakrea2",
+          "title": "DeathsFlagShip/krea2-btg2-style-lora — text-to-image",
+          "url": "https://huggingface.co/DeathsFlagShip/krea2-btg2-style-lora",
           "score": 0.488,
           "trust_tier": "official"
         }
       ],
       "tier": "free",
       "status": "published",
-      "is_featured": true,
+      "is_featured": false,
       "is_new": true,
       "version": 1,
-      "publishedAt": "2026-12-21T20:37:21+00:00",
-      "updatedAt": "2026-12-21T20:37:21+00:00",
-      "sortOrder": 0
-    },
-    {
-      "id": "image-text-conversion-tools",
-      "title_ar": "تطوير أدوات تحويل الصورة إلى نص",
-      "thesis_ar": "تزايد الحاجة إلى أدوات تحويل الصورة إلى نص في التطبيقات التعليمية والطبية. توفر النماذج الجديدة إمكانيات متقدمة لتحليل الصور وفهم المحتوى.",
-      "buyer_ar": "المؤسسات التعليمية والبحثية",
-      "sellable_product_ar": "أدوات تحويل الصورة إلى نصوص متعددة اللغات",
-      "first_paid_test_ar": "تقديم نموذج أولي لتحويل نصوص من صور في مجال معين",
-      "tools_ar": "Hugging Face, أدوات تحليل الصور, واجهات برمجة التطبيقات",
-      "capital_ar": "متوسط",
-      "evidence_ids": [
-        "huggingface_models:billingsmoore/tibetan-ocr-khyentsewangpo-karmapa8-trocr-small",
-        "huggingface_models:billingsmoore/tibetan-ocr-drutsa-betsug-trocr-small",
-        "huggingface_models:billingsmoore/tibetan-ocr-khyentsewangpo-karmapa8-trocr-base"
-      ],
-      "confidence": 0.75,
-      "source": "openai",
-      "signal_count": 3,
-      "avg_score": 0.47,
-      "evidence_items": [
-        {
-          "source_id": "huggingface_models",
-          "title": "billingsmoore/tibetan-ocr-khyentsewangpo-karmapa8-trocr-small — image-to-text",
-          "url": "https://huggingface.co/billingsmoore/tibetan-ocr-khyentsewangpo-karmapa8-trocr-small",
-          "score": 0.466,
-          "trust_tier": "official"
-        },
-        {
-          "source_id": "huggingface_models",
-          "title": "billingsmoore/tibetan-ocr-khyentsewangpo-karmapa8-trocr-base — image-to-text",
-          "url": "https://huggingface.co/billingsmoore/tibetan-ocr-khyentsewangpo-karmapa8-trocr-base",
-          "score": 0.466,
-          "trust_tier": "official"
-        },
-        {
-          "source_id": "huggingface_models",
-          "title": "billingsmoore/tibetan-ocr-drutsa-betsug-trocr-small — image-to-text",
-          "url": "https://huggingface.co/billingsmoore/tibetan-ocr-drutsa-betsug-trocr-small",
-          "score": 0.466,
-          "trust_tier": "official"
-        }
-      ],
-      "tier": "free",
-      "status": "published",
-      "is_featured": true,
-      "is_new": true,
-      "version": 1,
-      "publishedAt": "2026-12-21T20:37:21+00:00",
-      "updatedAt": "2026-12-21T20:37:21+00:00",
+      "publishedAt": "2026-12-22T03:03:11+00:00",
+      "updatedAt": "2026-12-22T03:03:11+00:00",
       "sortOrder": 1
     },
     {
-      "id": "multimodal-conversational-tools",
-      "title_ar": "تطوير أدوات محادثة متعددة الوسائط",
-      "thesis_ar": "تزايد الاهتمام بأدوات المحادثة التي تدعم التفاعل بين النص والصورة. هذه الأدوات يمكن أن تعزز تجربة المستخدم في التطبيقات الاجتماعية والتجارية.",
-      "buyer_ar": "شركات التكنولوجيا والتطبيقات الاجتماعية",
-      "sellable_product_ar": "أدوات محادثة تدعم النصوص والصور",
-      "first_paid_test_ar": "تقديم نموذج أولي لأداة محادثة متعددة الوسائط",
-      "tools_ar": "Hugging Face, واجهات برمجة التطبيقات, أدوات تطوير البرمجيات",
+      "id": "text-generation-for-legal-advisory",
+      "title_ar": "توليد نصوص استشارية قانونية",
+      "thesis_ar": "تزايد الحاجة إلى استشارات قانونية سريعة ودقيقة يعزز من فرص استخدام نماذج توليد النصوص. يمكن أن تلبي هذه النماذج احتياجات السوق القانونية بشكل فعال.",
+      "buyer_ar": "مكاتب المحاماة وشركات الاستشارات القانونية",
+      "sellable_product_ar": "نموذج توليد نصوص قانونية",
+      "first_paid_test_ar": "تقديم استشارة قانونية نصية واحدة",
+      "tools_ar": "نموذج ذكاء اصطناعي، قاعدة بيانات قانونية، واجهة مستخدم",
       "capital_ar": "منخفض",
       "evidence_ids": [
-        "huggingface_models:precisit/Muse-Glimmer-1.5-30B-MLX-Mixed-3.61bpw",
-        "huggingface_models:tweldon/DeepSeek-V4.1-Tech-128B-Healed",
-        "huggingface_models:tweldon/Mistral-5-Tech-128B-Healed"
+        "huggingface_models:cywellai/privacy-counsel-ko-8b",
+        "huggingface_models:cywellai/privacy-counsel-ko-8b-lora",
+        "huggingface_models:muhddahlan/Pesan-Qwen3.5-2B"
       ],
-      "confidence": 0.7,
+      "confidence": 0.6,
       "source": "openai",
       "signal_count": 3,
       "avg_score": 0.47,
       "evidence_items": [
         {
           "source_id": "huggingface_models",
-          "title": "precisit/Muse-Glimmer-1.5-30B-MLX-Mixed-3.61bpw — image-text-to-text",
-          "url": "https://huggingface.co/precisit/Muse-Glimmer-1.5-30B-MLX-Mixed-3.61bpw",
-          "score": 0.488,
-          "trust_tier": "official"
-        },
-        {
-          "source_id": "huggingface_models",
-          "title": "tweldon/DeepSeek-V4.1-Tech-128B-Healed — text-generation",
-          "url": "https://huggingface.co/tweldon/DeepSeek-V4.1-Tech-128B-Healed",
+          "title": "muhddahlan/Pesan-Qwen3.5-2B — text-generation",
+          "url": "https://huggingface.co/muhddahlan/Pesan-Qwen3.5-2B",
           "score": 0.466,
           "trust_tier": "official"
         },
         {
           "source_id": "huggingface_models",
-          "title": "tweldon/Mistral-5-Tech-128B-Healed — text-generation",
-          "url": "https://huggingface.co/tweldon/Mistral-5-Tech-128B-Healed",
+          "title": "cywellai/privacy-counsel-ko-8b-lora — text-generation",
+          "url": "https://huggingface.co/cywellai/privacy-counsel-ko-8b-lora",
+          "score": 0.466,
+          "trust_tier": "official"
+        },
+        {
+          "source_id": "huggingface_models",
+          "title": "cywellai/privacy-counsel-ko-8b — text-generation",
+          "url": "https://huggingface.co/cywellai/privacy-counsel-ko-8b",
           "score": 0.466,
           "trust_tier": "official"
         }
       ],
       "tier": "free",
       "status": "published",
-      "is_featured": true,
+      "is_featured": false,
       "is_new": true,
       "version": 1,
-      "publishedAt": "2026-12-21T20:37:21+00:00",
-      "updatedAt": "2026-12-21T20:37:21+00:00",
+      "publishedAt": "2026-12-22T03:03:11+00:00",
+      "updatedAt": "2026-12-22T03:03:11+00:00",
       "sortOrder": 2
     }
   ],
-  "tiered_at": "2026-12-21T20:37:21+00:00",
+  "tiered_at": "2026-12-22T03:03:11+00:00",
   "free_preview_count": 3
 }
