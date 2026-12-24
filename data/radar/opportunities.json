@@ -1,98 +1,140 @@
 {
-  "generated_at": "2026-12-24T02:10:16+00:00",
+  "generated_at": "2026-12-24T11:07:54+00:00",
   "source": "agent_pipeline_v1+openai",
   "note_ar": "فرص مبنية على إشارات حقيقية. التكرار عبر الوقت يرفع الثقة.",
-  "corpus_count": 825,
+  "corpus_count": 834,
   "opportunities": [
     {
-      "id": "text-to-image-generation",
-      "title_ar": "توليد الصور من النصوص",
-      "thesis_ar": "تزايد الطلب على محتوى مرئي مخصص يعزز من تجربة المستخدم. تقنيات توليد الصور من النصوص مثل Midjourney توفر حلولاً مبتكرة في هذا المجال.",
-      "buyer_ar": "شركات التسويق والإعلانات، مطورو الألعاب، والمبدعون.",
-      "sellable_product_ar": "خدمة توليد صور مخصصة باستخدام تقنيات الذكاء الاصطناعي.",
-      "first_paid_test_ar": "تقديم نموذج أولي لتوليد صورة بناءً على نص محدد.",
-      "tools_ar": "نموذج Midjourney، واجهة برمجة التطبيقات، منصة استضافة.",
+      "id": "intelligent-agent-tool-mapping",
+      "title_ar": "تطوير وكيل ذكي لتحديد الأدوات",
+      "thesis_ar": "تزايد الطلب على وكلاء الذكاء الاصطناعي القادرين على فهم الطلبات اليومية وتحويلها إلى إجراءات. هذا يعكس الحاجة إلى أدوات أكثر ذكاءً لتحسين تجربة المستخدم.",
+      "buyer_ar": "شركات تطوير البرمجيات، مقدمو خدمات الذكاء الاصطناعي",
+      "sellable_product_ar": "نظام وكيل ذكي لتحويل الطلبات إلى إجراءات",
+      "first_paid_test_ar": "تطوير نموذج أولي لوكيل ذكي وتحليل تفاعلات المستخدمين",
+      "tools_ar": "أدوات تطوير الذكاء الاصطناعي، واجهات برمجة التطبيقات، أدوات تحليل البيانات",
       "capital_ar": "منخفض",
       "evidence_ids": [
-        "huggingface_models:beatapi/Midjourney-API",
-        "huggingface_models:shiunko/windmere-icons-zimage-turbo-lora",
-        "huggingface_models:Archemimi/sabine"
+        "2612.39366v1",
+        "2612.39189v1",
+        "2612.39668v1"
       ],
       "confidence": 0.8,
       "source": "openai",
-      "signal_count": 3,
-      "avg_score": 0.5,
+      "signal_count": 6,
+      "avg_score": 0.51,
       "evidence_items": [
         {
-          "source_id": "huggingface_models",
-          "title": "beatapi/Midjourney-API — text-to-image",
-          "url": "https://huggingface.co/beatapi/Midjourney-API",
-          "score": 0.531,
-          "trust_tier": "official"
+          "source_id": "arxiv_papers",
+          "title": "Benchmarking Tool-Grounded Intent Classification of Multimodal Agents with Everyday Requests and Twin Tools",
+          "url": "http://arxiv.org/abs/2612.39366v1",
+          "score": 0.522,
+          "trust_tier": "research"
         },
         {
-          "source_id": "huggingface_models",
-          "title": "shiunko/windmere-icons-zimage-turbo-lora — text-to-image",
-          "url": "https://huggingface.co/shiunko/windmere-icons-zimage-turbo-lora",
-          "score": 0.488,
-          "trust_tier": "official"
+          "source_id": "huggingface_daily_papers",
+          "title": "Parallelizing Flows for One-Pass Action Generation",
+          "url": "https://huggingface.co/papers/2612.37079",
+          "score": 0.516,
+          "trust_tier": "research"
         },
         {
-          "source_id": "huggingface_models",
-          "title": "Archemimi/sabine — text-to-image",
-          "url": "https://huggingface.co/Archemimi/sabine",
-          "score": 0.488,
-          "trust_tier": "official"
-        }
-      ],
-      "tier": "free",
-      "status": "published",
-      "is_featured": true,
-      "is_new": true,
-      "version": 1,
-      "publishedAt": "2026-12-24T02:10:16+00:00",
-      "updatedAt": "2026-12-24T02:10:16+00:00",
-      "sortOrder": 0
-    },
-    {
-      "id": "multi-agent-ai-workflows",
-      "title_ar": "أنظمة الذكاء الاصطناعي متعددة الوكلاء",
-      "thesis_ar": "تزايد الحاجة إلى أنظمة آمنة وفعالة في تنفيذ مهام معقدة. توفر تقنيات عزل الوكلاء بيئة آمنة لتحسين تدفقات العمل.",
-      "buyer_ar": "شركات التقنية، المؤسسات الحكومية، والهيئات التعليمية.",
-      "sellable_product_ar": "حلول برمجية لتطوير وإدارة أنظمة الذكاء الاصطناعي متعددة الوكلاء.",
-      "first_paid_test_ar": "تقديم نموذج أولي لنظام يعمل بوكلاء معزولين.",
-      "tools_ar": "أدوات الحاويات، نماذج الذكاء الاصطناعي، واجهات برمجة التطبيقات.",
-      "capital_ar": "متوسط",
-      "evidence_ids": [
-        "arxiv_papers:2612.38059v1",
-        "arxiv_papers:2612.37199v1",
-        "huggingface_models:cklxx/DeepSeek-V4.1-Flash-TierVQ-MoE-v2-3Tier"
-      ],
-      "confidence": 0.75,
-      "source": "openai",
-      "signal_count": 3,
-      "avg_score": 0.48,
-      "evidence_items": [
+          "source_id": "arxiv_papers",
+          "title": "WSDM Cup: Writing Agents for Community Notes",
+          "url": "http://arxiv.org/abs/2612.39668v1",
+          "score": 0.515,
+          "trust_tier": "research"
+        },
+        {
+          "source_id": "arxiv_papers",
+          "title": "Beyond the Protocol: Understanding and Addressing Issues in Model Context Protocol Application Development",
+          "url": "http://arxiv.org/abs/2612.38522v1",
+          "score": 0.511,
+          "trust_tier": "research"
+        },
+        {
+          "source_id": "arxiv_papers",
+          "title": "CAMSPER: a governed agentic AI platform for data-intensive science",
+          "url": "http://arxiv.org/abs/2612.39236v1",
+          "score": 0.51,
+          "trust_tier": "research"
+        },
         {
           "source_id": "arxiv_papers",
           "title": "AgentBridged Sandbox: Multi-Agent Isolation for Secure AI Workflows",
           "url": "http://arxiv.org/abs/2612.38059v1",
           "score": 0.502,
           "trust_tier": "research"
-        },
+        }
+      ],
+      "tier": "free",
+      "status": "published",
+      "is_featured": true,
+      "is_new": true,
+      "version": 1,
+      "publishedAt": "2026-12-24T11:07:54+00:00",
+      "updatedAt": "2026-12-24T11:07:54+00:00",
+      "sortOrder": 0
+    },
+    {
+      "id": "secure-ai-workflows",
+      "title_ar": "تطوير منصة آمنة لتدفقات العمل للذكاء الاصطناعي",
+      "thesis_ar": "مع تزايد استخدام الذكاء الاصطناعي، تزداد الحاجة إلى منصات آمنة تمنع إساءة استخدام البيانات. هذا يمثل فرصة كبيرة لتقديم حلول مبتكرة.",
+      "buyer_ar": "شركات التكنولوجيا، المؤسسات الحكومية",
+      "sellable_product_ar": "منصة لتأمين تدفقات العمل للذكاء الاصطناعي",
+      "first_paid_test_ar": "تطوير نموذج أولي لمنصة آمنة واختبارها مع مستخدمين محددين",
+      "tools_ar": "أدوات الأمن السيبراني، أدوات تطوير البرمجيات، أدوات تحليل البيانات",
+      "capital_ar": "متوسط",
+      "evidence_ids": [
+        "2612.38059v1",
+        "2612.39236v1",
+        "2612.39417v1"
+      ],
+      "confidence": 0.75,
+      "source": "openai",
+      "signal_count": 6,
+      "avg_score": 0.51,
+      "evidence_items": [
         {
           "source_id": "arxiv_papers",
-          "title": "Mi:dm K 3.0 Pro: From Intelligence to Action - Efficient AI for Korean Enterprises",
-          "url": "http://arxiv.org/abs/2612.37199v1",
-          "score": 0.479,
+          "title": "Benchmarking Tool-Grounded Intent Classification of Multimodal Agents with Everyday Requests and Twin Tools",
+          "url": "http://arxiv.org/abs/2612.39366v1",
+          "score": 0.522,
           "trust_tier": "research"
         },
         {
-          "source_id": "huggingface_models",
-          "title": "cklxx/DeepSeek-V4.1-Flash-TierVQ-MoE-v2-3Tier — text-generation",
-          "url": "https://huggingface.co/cklxx/DeepSeek-V4.1-Flash-TierVQ-MoE-v2-3Tier",
-          "score": 0.466,
-          "trust_tier": "official"
+          "source_id": "huggingface_daily_papers",
+          "title": "Parallelizing Flows for One-Pass Action Generation",
+          "url": "https://huggingface.co/papers/2612.37079",
+          "score": 0.516,
+          "trust_tier": "research"
+        },
+        {
+          "source_id": "arxiv_papers",
+          "title": "WSDM Cup: Writing Agents for Community Notes",
+          "url": "http://arxiv.org/abs/2612.39668v1",
+          "score": 0.515,
+          "trust_tier": "research"
+        },
+        {
+          "source_id": "arxiv_papers",
+          "title": "Beyond the Protocol: Understanding and Addressing Issues in Model Context Protocol Application Development",
+          "url": "http://arxiv.org/abs/2612.38522v1",
+          "score": 0.511,
+          "trust_tier": "research"
+        },
+        {
+          "source_id": "arxiv_papers",
+          "title": "CAMSPER: a governed agentic AI platform for data-intensive science",
+          "url": "http://arxiv.org/abs/2612.39236v1",
+          "score": 0.51,
+          "trust_tier": "research"
+        },
+        {
+          "source_id": "arxiv_papers",
+          "title": "AgentBridged Sandbox: Multi-Agent Isolation for Secure AI Workflows",
+          "url": "http://arxiv.org/abs/2612.38059v1",
+          "score": 0.502,
+          "trust_tier": "research"
         }
       ],
       "tier": "free",
@@ -100,49 +142,70 @@
       "is_featured": true,
       "is_new": true,
       "version": 1,
-      "publishedAt": "2026-12-24T02:10:16+00:00",
-      "updatedAt": "2026-12-24T02:10:16+00:00",
+      "publishedAt": "2026-12-24T11:07:54+00:00",
+      "updatedAt": "2026-12-24T11:07:54+00:00",
       "sortOrder": 1
     },
     {
-      "id": "text-generation-tools",
-      "title_ar": "أدوات توليد النصوص المتقدمة",
-      "thesis_ar": "تزايد الاعتماد على المحتوى النصي المولد آلياً في مختلف الصناعات. توفر نماذج مثل DeepSeek وWrobel-Cwir حلولاً فعالة لتوليد نصوص.",
-      "buyer_ar": "شركات المحتوى، المدونون، والناشرون.",
-      "sellable_product_ar": "خدمة توليد نصوص مخصصة باستخدام نماذج الذكاء الاصطناعي.",
-      "first_paid_test_ar": "تقديم نص مولد بناءً على موضوع محدد.",
-      "tools_ar": "نموذج DeepSeek، واجهة برمجة التطبيقات، منصة استضافة.",
+      "id": "community-fact-checking",
+      "title_ar": "إنشاء نظام للتحقق من الحقائق المجتمعية",
+      "thesis_ar": "تزايد المعلومات المضللة على الإنترنت يخلق حاجة ملحة لنظم تحقق من الحقائق تعتمد على المجتمع. هذا يمكن أن يعزز الثقة في المعلومات المتاحة.",
+      "buyer_ar": "منصات التواصل الاجتماعي، المؤسسات الإعلامية",
+      "sellable_product_ar": "نظام للتحقق من الحقائق يعتمد على مساهمات المجتمع",
+      "first_paid_test_ar": "تطوير نموذج أولي للنظام واختبار فعاليته مع مجموعة من المستخدمين",
+      "tools_ar": "أدوات تطوير البرمجيات، واجهات برمجة التطبيقات، أدوات تحليل البيانات",
       "capital_ar": "منخفض",
       "evidence_ids": [
-        "huggingface_models:SlayerLab/Wrobel-Cwir-2.5B-v0.3",
-        "huggingface_models:cklxx/DeepSeek-V4.1-Flash-TierVQ-MoE-v2-3Tier",
-        "huggingface_models:asf0/flint-v1.1-GSQ-W4A16"
+        "2612.39668v1",
+        "2612.39176v1",
+        "2612.39754v1"
       ],
       "confidence": 0.7,
       "source": "openai",
-      "signal_count": 3,
-      "avg_score": 0.47,
+      "signal_count": 6,
+      "avg_score": 0.51,
       "evidence_items": [
         {
-          "source_id": "huggingface_models",
-          "title": "SlayerLab/Wrobel-Cwir-2.5B-v0.3 — text-generation",
-          "url": "https://huggingface.co/SlayerLab/Wrobel-Cwir-2.5B-v0.3",
-          "score": 0.488,
-          "trust_tier": "official"
+          "source_id": "arxiv_papers",
+          "title": "Benchmarking Tool-Grounded Intent Classification of Multimodal Agents with Everyday Requests and Twin Tools",
+          "url": "http://arxiv.org/abs/2612.39366v1",
+          "score": 0.522,
+          "trust_tier": "research"
         },
         {
-          "source_id": "huggingface_models",
-          "title": "cklxx/DeepSeek-V4.1-Flash-TierVQ-MoE-v2-3Tier — text-generation",
-          "url": "https://huggingface.co/cklxx/DeepSeek-V4.1-Flash-TierVQ-MoE-v2-3Tier",
-          "score": 0.466,
-          "trust_tier": "official"
+          "source_id": "huggingface_daily_papers",
+          "title": "Parallelizing Flows for One-Pass Action Generation",
+          "url": "https://huggingface.co/papers/2612.37079",
+          "score": 0.516,
+          "trust_tier": "research"
         },
         {
-          "source_id": "huggingface_models",
-          "title": "asf0/flint-v1.1-GSQ-W4A16 — text-generation",
-          "url": "https://huggingface.co/asf0/flint-v1.1-GSQ-W4A16",
-          "score": 0.466,
-          "trust_tier": "official"
+          "source_id": "arxiv_papers",
+          "title": "WSDM Cup: Writing Agents for Community Notes",
+          "url": "http://arxiv.org/abs/2612.39668v1",
+          "score": 0.515,
+          "trust_tier": "research"
+        },
+        {
+          "source_id": "arxiv_papers",
+          "title": "Beyond the Protocol: Understanding and Addressing Issues in Model Context Protocol Application Development",
+          "url": "http://arxiv.org/abs/2612.38522v1",
+          "score": 0.511,
+          "trust_tier": "research"
+        },
+        {
+          "source_id": "arxiv_papers",
+          "title": "CAMSPER: a governed agentic AI platform for data-intensive science",
+          "url": "http://arxiv.org/abs/2612.39236v1",
+          "score": 0.51,
+          "trust_tier": "research"
+        },
+        {
+          "source_id": "arxiv_papers",
+          "title": "AgentBridged Sandbox: Multi-Agent Isolation for Secure AI Workflows",
+          "url": "http://arxiv.org/abs/2612.38059v1",
+          "score": 0.502,
+          "trust_tier": "research"
         }
       ],
       "tier": "free",
@@ -150,11 +213,11 @@
       "is_featured": true,
       "is_new": true,
       "version": 1,
-      "publishedAt": "2026-12-24T02:10:16+00:00",
-      "updatedAt": "2026-12-24T02:10:16+00:00",
+      "publishedAt": "2026-12-24T11:07:54+00:00",
+      "updatedAt": "2026-12-24T11:07:54+00:00",
       "sortOrder": 2
     }
   ],
-  "tiered_at": "2026-12-24T02:10:16+00:00",
+  "tiered_at": "2026-12-24T11:07:54+00:00",
   "free_preview_count": 3
 }
