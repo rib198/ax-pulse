@@ -1,68 +1,47 @@
 {
-  "generated_at": "2026-12-27T20:19:43+00:00",
+  "generated_at": "2026-12-28T01:53:06+00:00",
   "source": "agent_pipeline_v1+openai",
   "note_ar": "فرص مبنية على إشارات حقيقية. التكرار عبر الوقت يرفع الثقة.",
   "corpus_count": 834,
   "opportunities": [
     {
-      "id": "image-text-to-text-models",
+      "id": "text-to-image-models",
       "title_ar": "تطوير نماذج تحويل النص إلى صورة",
-      "thesis_ar": "تزايد الطلب على نماذج الذكاء الاصطناعي القادرة على تحويل النصوص إلى صور، مما يفتح مجالًا واسعًا للتطبيقات الإبداعية. مع تحديثات متعددة لنماذج تحويل النص إلى صورة، يمكن تقديم حلول مبتكرة في مجالات مثل التسويق والفنون.",
-      "buyer_ar": "شركات التسويق، وكالات الإعلانات، الفنانين الرقميين",
-      "sellable_product_ar": "خدمة تطوير نماذج تحويل النص إلى صورة مخصصة",
-      "first_paid_test_ar": "تطوير نموذج بسيط لتحويل نصوص إعلانية إلى صور تجريبية",
-      "tools_ar": "Hugging Face، أدوات تطوير الذكاء الاصطناعي، بيئة تطوير Python",
+      "thesis_ar": "تزايد الطلب على محتوى مرئي مخصص يعزز من أهمية نماذج تحويل النص إلى صورة. هذه النماذج يمكن أن تلبي احتياجات الشركات في مجالات التسويق والإعلان.",
+      "buyer_ar": "شركات التسويق والإعلانات، المبدعين، والمصممين.",
+      "sellable_product_ar": "خدمة تطوير نماذج تحويل النص إلى صورة مخصصة.",
+      "first_paid_test_ar": "تقديم نموذج أولي لمشروع صغير لتحويل نصوص بسيطة إلى صور.",
+      "tools_ar": "Hugging Face، أدوات التعلم العميق، بيئة تطوير برمجيات.",
       "capital_ar": "منخفض",
       "evidence_ids": [
-        "Neurobrix/gemma-4-12B-it-nbx",
-        "Maximilian228/Geode-Ternary-Bonsai-2-2B",
-        "Maximilian228/Geode-Ternary-Bonsai-2-4B"
+        "huggingface_models:Asyioni/1",
+        "huggingface_models:TheAwakenOne/caricature-ideogram-4.6",
+        "huggingface_models:TheAwakenOne/caricature-minimax-h3-image"
       ],
       "confidence": 0.8,
       "source": "openai",
-      "signal_count": 6,
-      "avg_score": 0.48,
+      "signal_count": 3,
+      "avg_score": 0.49,
       "evidence_items": [
         {
           "source_id": "huggingface_models",
-          "title": "muni501/qwen4-blender-craft-r1-baked — text-generation",
-          "url": "https://huggingface.co/muni501/qwen4-blender-craft-r1-baked",
-          "score": 0.509,
-          "trust_tier": "official"
-        },
-        {
-          "source_id": "huggingface_daily_papers",
-          "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-          "url": "https://huggingface.co/papers/2612.41450",
-          "score": 0.501,
-          "trust_tier": "research"
-        },
-        {
-          "source_id": "huggingface_models",
-          "title": "srmortal/SilentVision-4B — text-generation",
-          "url": "https://huggingface.co/srmortal/SilentVision-4B",
-          "score": 0.466,
+          "title": "Asyioni/1 — text-to-image",
+          "url": "https://huggingface.co/Asyioni/1",
+          "score": 0.488,
           "trust_tier": "official"
         },
         {
           "source_id": "huggingface_models",
-          "title": "zcomputerwiz/dflash-Muse-Glimmer-1.5-30B-Q2_K-tuned — text-generation",
-          "url": "https://huggingface.co/zcomputerwiz/dflash-Muse-Glimmer-1.5-30B-Q2_K-tuned",
-          "score": 0.466,
+          "title": "TheAwakenOne/caricature-ideogram-4.6 — text-to-image",
+          "url": "https://huggingface.co/TheAwakenOne/caricature-ideogram-4.6",
+          "score": 0.488,
           "trust_tier": "official"
         },
         {
           "source_id": "huggingface_models",
-          "title": "sergei23090/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-IQ3_S-Russian-Fix-GGUF — text-generation",
-          "url": "https://huggingface.co/sergei23090/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-IQ3_S-Russian-Fix-GGUF",
-          "score": 0.466,
-          "trust_tier": "official"
-        },
-        {
-          "source_id": "huggingface_models",
-          "title": "ProprietaryLegal/Volta-4X-AmPLIfy-DeepSeek-V4.1-Flash-1214-NVFP4-RAM-4xV100-SXM2-TP4 — text-generation",
-          "url": "https://huggingface.co/ProprietaryLegal/Volta-4X-AmPLIfy-DeepSeek-V4.1-Flash-1214-NVFP4-RAM-4xV100-SXM2-TP4",
-          "score": 0.466,
+          "title": "TheAwakenOne/caricature-minimax-h3-image — text-to-image",
+          "url": "https://huggingface.co/TheAwakenOne/caricature-minimax-h3-image",
+          "score": 0.488,
           "trust_tier": "official"
         }
       ],
@@ -71,47 +50,47 @@
       "is_featured": true,
       "is_new": true,
       "version": 1,
-      "publishedAt": "2026-12-27T20:19:43+00:00",
-      "updatedAt": "2026-12-27T20:19:43+00:00",
+      "publishedAt": "2026-12-28T01:53:06+00:00",
+      "updatedAt": "2026-12-28T01:53:06+00:00",
       "sortOrder": 0
     },
     {
-      "id": "self-improving-ai-agents",
-      "title_ar": "تطوير وكلاء ذكاء اصطناعي ذاتية التحسين",
-      "thesis_ar": "تكنولوجيا تحسين الذات في الذكاء الاصطناعي تفتح آفاقًا جديدة لتطبيقات أكثر كفاءة. مع الأبحاث المستمرة، يمكن تقديم حلول مبتكرة لتحسين أداء الأنظمة الذكية.",
-      "buyer_ar": "شركات البرمجيات، المؤسسات البحثية، مقدمو خدمات الذكاء الاصطناعي",
-      "sellable_product_ar": "خدمة تطوير وكلاء ذكاء اصطناعي ذاتية التحسين",
-      "first_paid_test_ar": "تطوير نموذج أولي لوكيل ذكاء اصطناعي يقوم بتحسين أدائه بشكل ذاتي",
-      "tools_ar": "Hugging Face، أدوات تطوير الذكاء الاصطناعي، بيئة تطوير Python",
-      "capital_ar": "متوسط",
+      "id": "text-generation-models",
+      "title_ar": "تطوير نماذج توليد النصوص",
+      "thesis_ar": "تزايد الاعتماد على الذكاء الاصطناعي في إنشاء محتوى نصي يعكس الحاجة إلى نماذج توليد نصوص فعالة. يمكن أن تستفيد الشركات من هذه النماذج في تحسين تواصلها مع العملاء.",
+      "buyer_ar": "شركات المحتوى، المدونات، ووكالات الإعلان.",
+      "sellable_product_ar": "خدمة تطوير نماذج توليد نصوص مخصصة.",
+      "first_paid_test_ar": "تقديم نموذج نصي بسيط لإنشاء محتوى تسويقي.",
+      "tools_ar": "Hugging Face، أدوات التعلم العميق، بيئة تطوير برمجيات.",
+      "capital_ar": "منخفض",
       "evidence_ids": [
-        "huggingface_daily_papers:2612.41450",
-        "huggingface_models:sergei23090/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-IQ3_S-Russian-Fix-GGUF",
-        "huggingface_models:ProprietaryLegal/Volta-4X-AmPLIfy-DeepSeek-V4.1-Flash-1214-NVFP4-RAM-4xV100-SXM2-TP4"
+        "huggingface_models:Xylolabs/Qwen3-4B-Base-Tenstorrent-Tensix",
+        "huggingface_models:Xylolabs/Qwen3-14B-Tenstorrent-Tensix",
+        "huggingface_models:CrowdGPT/Crowd-v1.7"
       ],
       "confidence": 0.75,
       "source": "openai",
       "signal_count": 3,
-      "avg_score": 0.48,
+      "avg_score": 0.47,
       "evidence_items": [
         {
-          "source_id": "huggingface_daily_papers",
-          "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-          "url": "https://huggingface.co/papers/2612.41450",
-          "score": 0.501,
-          "trust_tier": "research"
-        },
-        {
           "source_id": "huggingface_models",
-          "title": "sergei23090/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-IQ3_S-Russian-Fix-GGUF — text-generation",
-          "url": "https://huggingface.co/sergei23090/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-IQ3_S-Russian-Fix-GGUF",
+          "title": "Xylolabs/Qwen3-4B-Base-Tenstorrent-Tensix — text-generation",
+          "url": "https://huggingface.co/Xylolabs/Qwen3-4B-Base-Tenstorrent-Tensix",
           "score": 0.466,
           "trust_tier": "official"
         },
         {
           "source_id": "huggingface_models",
-          "title": "ProprietaryLegal/Volta-4X-AmPLIfy-DeepSeek-V4.1-Flash-1214-NVFP4-RAM-4xV100-SXM2-TP4 — text-generation",
-          "url": "https://huggingface.co/ProprietaryLegal/Volta-4X-AmPLIfy-DeepSeek-V4.1-Flash-1214-NVFP4-RAM-4xV100-SXM2-TP4",
+          "title": "Xylolabs/Qwen3-14B-Tenstorrent-Tensix — text-generation",
+          "url": "https://huggingface.co/Xylolabs/Qwen3-14B-Tenstorrent-Tensix",
+          "score": 0.466,
+          "trust_tier": "official"
+        },
+        {
+          "source_id": "huggingface_models",
+          "title": "CrowdGPT/Crowd-v1.7 — text-generation",
+          "url": "https://huggingface.co/CrowdGPT/Crowd-v1.7",
           "score": 0.466,
           "trust_tier": "official"
         }
@@ -121,68 +100,47 @@
       "is_featured": true,
       "is_new": true,
       "version": 1,
-      "publishedAt": "2026-12-27T20:19:43+00:00",
-      "updatedAt": "2026-12-27T20:19:43+00:00",
+      "publishedAt": "2026-12-28T01:53:06+00:00",
+      "updatedAt": "2026-12-28T01:53:06+00:00",
       "sortOrder": 1
     },
     {
-      "id": "bilingual-chatbots",
-      "title_ar": "إنشاء دردشات ذكية ثنائية اللغة",
-      "thesis_ar": "مع تزايد استخدام الدردشة الذكية، هناك حاجة متزايدة لنماذج تدعم عدة لغات. النماذج الجديدة التي تدعم اللغتين الإنجليزية والأردية تفتح المجال لتطبيقات في الأسواق الناشئة.",
-      "buyer_ar": "شركات التقنية، المؤسسات التعليمية، مقدمو الخدمات",
-      "sellable_product_ar": "خدمة تطوير دردشات ذكية ثنائية اللغة",
-      "first_paid_test_ar": "إنشاء نموذج دردشة بسيط يدعم المحادثات باللغة الإنجليزية والأردية",
-      "tools_ar": "Hugging Face، أدوات تطوير الذكاء الاصطناعي، بيئة تطوير Python",
+      "id": "image-text-to-text-models",
+      "title_ar": "تطوير نماذج تحويل الصورة إلى نص",
+      "thesis_ar": "تزايد الحاجة لتحليل المحتوى المرئي وتحويله إلى نصوص يعكس أهمية نماذج تحويل الصورة إلى نص. يمكن أن تستفيد القطاعات الطبية والتعليمية من هذه التقنية.",
+      "buyer_ar": "المؤسسات التعليمية، المستشفيات، وشركات التحليل البياني.",
+      "sellable_product_ar": "خدمة تطوير نماذج تحويل الصورة إلى نص مخصصة.",
+      "first_paid_test_ar": "تقديم نموذج لتحويل صور معينة إلى نصوص.",
+      "tools_ar": "Hugging Face، أدوات التعلم العميق، بيئة تطوير برمجيات.",
       "capital_ar": "منخفض",
       "evidence_ids": [
-        "AhmedIbrahim491/qwen2.5-0.5b-urdu-en-chat-v2",
-        "Maximilian228/Geode-Qwen3.5-2B",
-        "Maximilian228/Geode-Qwen3.5-4B-Agentic-Coder"
+        "huggingface_models:Yuzuki-0721/dt-opd-medicine",
+        "huggingface_models:Yuzuki-0721/dt-opd",
+        "huggingface_models:Xylolabs/PaddleOCR-VL-1.8-Tenstorrent-Tensix"
       ],
       "confidence": 0.7,
       "source": "openai",
-      "signal_count": 6,
-      "avg_score": 0.48,
+      "signal_count": 3,
+      "avg_score": 0.47,
       "evidence_items": [
         {
           "source_id": "huggingface_models",
-          "title": "muni501/qwen4-blender-craft-r1-baked — text-generation",
-          "url": "https://huggingface.co/muni501/qwen4-blender-craft-r1-baked",
-          "score": 0.509,
-          "trust_tier": "official"
-        },
-        {
-          "source_id": "huggingface_daily_papers",
-          "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-          "url": "https://huggingface.co/papers/2612.41450",
-          "score": 0.501,
-          "trust_tier": "research"
-        },
-        {
-          "source_id": "huggingface_models",
-          "title": "srmortal/SilentVision-4B — text-generation",
-          "url": "https://huggingface.co/srmortal/SilentVision-4B",
+          "title": "Xylolabs/PaddleOCR-VL-1.8-Tenstorrent-Tensix — image-text-to-text",
+          "url": "https://huggingface.co/Xylolabs/PaddleOCR-VL-1.8-Tenstorrent-Tensix",
           "score": 0.466,
           "trust_tier": "official"
         },
         {
           "source_id": "huggingface_models",
-          "title": "zcomputerwiz/dflash-Muse-Glimmer-1.5-30B-Q2_K-tuned — text-generation",
-          "url": "https://huggingface.co/zcomputerwiz/dflash-Muse-Glimmer-1.5-30B-Q2_K-tuned",
+          "title": "Yuzuki-0721/dt-opd-medicine — image-text-to-text",
+          "url": "https://huggingface.co/Yuzuki-0721/dt-opd-medicine",
           "score": 0.466,
           "trust_tier": "official"
         },
         {
           "source_id": "huggingface_models",
-          "title": "sergei23090/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-IQ3_S-Russian-Fix-GGUF — text-generation",
-          "url": "https://huggingface.co/sergei23090/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-IQ3_S-Russian-Fix-GGUF",
-          "score": 0.466,
-          "trust_tier": "official"
-        },
-        {
-          "source_id": "huggingface_models",
-          "title": "ProprietaryLegal/Volta-4X-AmPLIfy-DeepSeek-V4.1-Flash-1214-NVFP4-RAM-4xV100-SXM2-TP4 — text-generation",
-          "url": "https://huggingface.co/ProprietaryLegal/Volta-4X-AmPLIfy-DeepSeek-V4.1-Flash-1214-NVFP4-RAM-4xV100-SXM2-TP4",
+          "title": "Yuzuki-0721/dt-opd — image-text-to-text",
+          "url": "https://huggingface.co/Yuzuki-0721/dt-opd",
           "score": 0.466,
           "trust_tier": "official"
         }
@@ -192,11 +150,11 @@
       "is_featured": true,
       "is_new": true,
       "version": 1,
-      "publishedAt": "2026-12-27T20:19:43+00:00",
-      "updatedAt": "2026-12-27T20:19:43+00:00",
+      "publishedAt": "2026-12-28T01:53:06+00:00",
+      "updatedAt": "2026-12-28T01:53:06+00:00",
       "sortOrder": 2
     }
   ],
-  "tiered_at": "2026-12-27T20:19:43+00:00",
+  "tiered_at": "2026-12-28T01:53:06+00:00",
   "free_preview_count": 3
 }
