@@ -1,98 +1,40 @@
 {
-  "generated_at": "2026-12-28T20:32:38+00:00",
+  "generated_at": "2026-12-29T04:09:17+00:00",
   "source": "agent_pipeline_v1+openai",
   "note_ar": "فرص مبنية على إشارات حقيقية. التكرار عبر الوقت يرفع الثقة.",
-  "corpus_count": 831,
+  "corpus_count": 833,
   "opportunities": [
     {
-      "id": "video-production-automation",
-      "title_ar": "أتمتة إنتاج الفيديو",
-      "thesis_ar": "تزايد الاعتماد على نماذج الذكاء الاصطناعي في إنتاج الفيديو يفتح مجالًا جديدًا للإبداع في الإعلانات والأفلام القصيرة. مع التحسين المستمر في جودة النماذج، يمكن تقديم خدمات إنتاج فيديو مخصصة تلبي احتياجات العملاء بشكل أفضل.",
-      "buyer_ar": "شركات الإنتاج الإعلامي والإعلانات",
-      "sellable_product_ar": "خدمة إنتاج فيديو مخصصة باستخدام الذكاء الاصطناعي",
-      "first_paid_test_ar": "إنتاج فيديو قصير تجريبي لعميل محتمل",
-      "tools_ar": "نموذج الذكاء الاصطناعي، أدوات تحرير الفيديو، منصة استضافة",
+      "id": "text-generation-services",
+      "title_ar": "خدمات توليد النصوص",
+      "thesis_ar": "تزايد الطلب على المحتوى المكتوب يعزز الحاجة إلى خدمات توليد النصوص. الإشارات تدل على نماذج متقدمة يمكنها إنتاج نصوص عالية الجودة.",
+      "buyer_ar": "المدونون، وكالات التسويق الرقمي، الشركات",
+      "sellable_product_ar": "خدمة توليد نصوص مخصصة باستخدام نماذج الذكاء الاصطناعي",
+      "first_paid_test_ar": "توليد مقال تجريبي لموقع ويب",
+      "tools_ar": "نماذج AIQResearch/titan-v2، أدوات إدارة المحتوى، واجهة برمجة التطبيقات",
       "capital_ar": "منخفض",
       "evidence_ids": [
-        "huggingface_daily_papers:2612.37753",
-        "huggingface_daily_papers:2612.40950",
-        "huggingface_daily_papers:2612.40783"
+        "huggingface_models:AIQResearch/titan-v2",
+        "huggingface_models:AIQResearch/titan-v2-GGUF"
       ],
       "confidence": 0.8,
       "source": "openai",
-      "signal_count": 3,
+      "signal_count": 2,
       "avg_score": 0.49,
       "evidence_items": [
-        {
-          "source_id": "huggingface_daily_papers",
-          "title": "UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation",
-          "url": "https://huggingface.co/papers/2612.37753",
-          "score": 0.512,
-          "trust_tier": "research"
-        },
-        {
-          "source_id": "huggingface_daily_papers",
-          "title": "SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos",
-          "url": "https://huggingface.co/papers/2612.40950",
-          "score": 0.482,
-          "trust_tier": "research"
-        },
-        {
-          "source_id": "huggingface_daily_papers",
-          "title": "Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback",
-          "url": "https://huggingface.co/papers/2612.40783",
-          "score": 0.482,
-          "trust_tier": "research"
-        }
-      ],
-      "tier": "free",
-      "status": "published",
-      "is_featured": true,
-      "is_new": true,
-      "version": 1,
-      "publishedAt": "2026-12-28T20:32:38+00:00",
-      "updatedAt": "2026-12-28T20:32:38+00:00",
-      "sortOrder": 0
-    },
-    {
-      "id": "multilingual-llm-development",
-      "title_ar": "تطوير نماذج لغوية متعددة اللغات",
-      "thesis_ar": "تزايد الطلب على نماذج لغوية تدعم عدة لغات يعكس الحاجة المتزايدة للتواصل الفعال في الأسواق المتنوعة. يمكن أن تساهم الجهود المفتوحة المصدر في تحسين الوصول إلى هذه النماذج.",
-      "buyer_ar": "شركات التكنولوجيا والمحتوى",
-      "sellable_product_ar": "نموذج لغوي مفتوح المصدر متعدد اللغات",
-      "first_paid_test_ar": "تطوير نموذج تجريبي يدعم لغتين رئيسيتين",
-      "tools_ar": "بيانات تدريب، أدوات تعلم عميق، بيئة تطوير",
-      "capital_ar": "متوسط",
-      "evidence_ids": [
-        "huggingface_daily_papers:2612.27322",
-        "huggingface_daily_papers:2612.39241",
-        "huggingface_models:1bit-MONSTER/Nemotron-Labs-Cascade-3-30B-A3B-GGUF"
-      ],
-      "confidence": 0.75,
-      "source": "openai",
-      "signal_count": 3,
-      "avg_score": 0.49,
-      "evidence_items": [
-        {
-          "source_id": "huggingface_daily_papers",
-          "title": "MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages",
-          "url": "https://huggingface.co/papers/2612.27322",
-          "score": 0.499,
-          "trust_tier": "research"
-        },
         {
           "source_id": "huggingface_models",
-          "title": "1bit-MONSTER/Nemotron-Labs-Cascade-3-30B-A3B-GGUF — text-generation",
-          "url": "https://huggingface.co/1bit-MONSTER/Nemotron-Labs-Cascade-3-30B-A3B-GGUF",
+          "title": "AIQResearch/titan-v2-GGUF — text-generation",
+          "url": "https://huggingface.co/AIQResearch/titan-v2-GGUF",
           "score": 0.488,
           "trust_tier": "official"
         },
         {
-          "source_id": "huggingface_daily_papers",
-          "title": "Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies",
-          "url": "https://huggingface.co/papers/2612.39241",
-          "score": 0.477,
-          "trust_tier": "research"
+          "source_id": "huggingface_models",
+          "title": "AIQResearch/titan-v2 — text-generation",
+          "url": "https://huggingface.co/AIQResearch/titan-v2",
+          "score": 0.488,
+          "trust_tier": "official"
         }
       ],
       "tier": "free",
@@ -100,61 +42,11 @@
       "is_featured": true,
       "is_new": true,
       "version": 1,
-      "publishedAt": "2026-12-28T20:32:38+00:00",
-      "updatedAt": "2026-12-28T20:32:38+00:00",
-      "sortOrder": 1
-    },
-    {
-      "id": "task-switching-ai-agents",
-      "title_ar": "تطوير وكلاء ذكاء اصطناعي لتبديل المهام",
-      "thesis_ar": "تزايد الحاجة إلى وكلاء ذكيين يمكنهم التكيف مع تغييرات المهام في الوقت الحقيقي يعكس الطلب على حلول ذكية في بيئات العمل الديناميكية. يمكن أن تسهم هذه التكنولوجيا في تحسين الكفاءة والإنتاجية.",
-      "buyer_ar": "شركات الخدمات اللوجستية والتكنولوجيا",
-      "sellable_product_ar": "نظام ذكاء اصطناعي لتبديل المهام في الوقت الحقيقي",
-      "first_paid_test_ar": "تطوير نموذج تجريبي لوكيل ذكي في بيئة عمل محددة",
-      "tools_ar": "نموذج ذكاء اصطناعي، منصة تطوير، بيانات تجريبية",
-      "capital_ar": "متوسط",
-      "evidence_ids": [
-        "huggingface_daily_papers:2612.37610",
-        "huggingface_daily_papers:2612.27098",
-        "huggingface_daily_papers:2612.40783"
-      ],
-      "confidence": 0.7,
-      "source": "openai",
-      "signal_count": 3,
-      "avg_score": 0.48,
-      "evidence_items": [
-        {
-          "source_id": "huggingface_daily_papers",
-          "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
-          "url": "https://huggingface.co/papers/2612.37610",
-          "score": 0.494,
-          "trust_tier": "research"
-        },
-        {
-          "source_id": "huggingface_daily_papers",
-          "title": "Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback",
-          "url": "https://huggingface.co/papers/2612.40783",
-          "score": 0.482,
-          "trust_tier": "research"
-        },
-        {
-          "source_id": "huggingface_daily_papers",
-          "title": "Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech",
-          "url": "https://huggingface.co/papers/2612.27098",
-          "score": 0.475,
-          "trust_tier": "research"
-        }
-      ],
-      "tier": "free",
-      "status": "published",
-      "is_featured": true,
-      "is_new": true,
-      "version": 1,
-      "publishedAt": "2026-12-28T20:32:38+00:00",
-      "updatedAt": "2026-12-28T20:32:38+00:00",
-      "sortOrder": 2
+      "publishedAt": "2026-12-29T04:09:17+00:00",
+      "updatedAt": "2026-12-29T04:09:17+00:00",
+      "sortOrder": 0
     }
   ],
-  "tiered_at": "2026-12-28T20:32:38+00:00",
+  "tiered_at": "2026-12-29T04:09:17+00:00",
   "free_preview_count": 3
 }
