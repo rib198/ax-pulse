@@ -1,39 +1,68 @@
 {
-  "generated_at": "2026-12-29T04:09:17+00:00",
+  "generated_at": "2026-12-29T14:13:46+00:00",
   "source": "agent_pipeline_v1+openai",
   "note_ar": "فرص مبنية على إشارات حقيقية. التكرار عبر الوقت يرفع الثقة.",
-  "corpus_count": 833,
+  "corpus_count": 839,
   "opportunities": [
     {
-      "id": "text-generation-services",
-      "title_ar": "خدمات توليد النصوص",
-      "thesis_ar": "تزايد الطلب على المحتوى المكتوب يعزز الحاجة إلى خدمات توليد النصوص. الإشارات تدل على نماذج متقدمة يمكنها إنتاج نصوص عالية الجودة.",
-      "buyer_ar": "المدونون، وكالات التسويق الرقمي، الشركات",
-      "sellable_product_ar": "خدمة توليد نصوص مخصصة باستخدام نماذج الذكاء الاصطناعي",
-      "first_paid_test_ar": "توليد مقال تجريبي لموقع ويب",
-      "tools_ar": "نماذج AIQResearch/titan-v2، أدوات إدارة المحتوى، واجهة برمجة التطبيقات",
-      "capital_ar": "منخفض",
+      "id": "security-ai-agents",
+      "title_ar": "تطوير وكلاء ذكاء اصطناعي للأمن السيبراني",
+      "thesis_ar": "تزايد التهديدات السيبرانية يتطلب حلولًا مبتكرة وفعالة. يمكن للذكاء الاصطناعي أن يساعد في تحسين استجابة الفرق الأمنية وتقليل العبء عليهم.",
+      "buyer_ar": "شركات الأمن السيبراني، المؤسسات الحكومية",
+      "sellable_product_ar": "وكلاء ذكاء اصطناعي لتحليل وتنبيه الأحداث الأمنية",
+      "first_paid_test_ar": "تطبيق نموذج أولي على بيئة أمنية محدودة لاختبار فعالية الوكلاء",
+      "tools_ar": "أدوات تحليل البيانات، نماذج ذكاء اصطناعي، أنظمة إدارة الأحداث الأمنية",
+      "capital_ar": "متوسط",
       "evidence_ids": [
-        "huggingface_models:AIQResearch/titan-v2",
-        "huggingface_models:AIQResearch/titan-v2-GGUF"
+        "2612.45199v1",
+        "2612.45306v1",
+        "2612.44375v1"
       ],
       "confidence": 0.8,
       "source": "openai",
-      "signal_count": 2,
-      "avg_score": 0.49,
+      "signal_count": 6,
+      "avg_score": 0.5,
       "evidence_items": [
         {
-          "source_id": "huggingface_models",
-          "title": "AIQResearch/titan-v2-GGUF — text-generation",
-          "url": "https://huggingface.co/AIQResearch/titan-v2-GGUF",
-          "score": 0.488,
-          "trust_tier": "official"
+          "source_id": "arxiv_papers",
+          "title": "SimProgrammer: Simulating Human Behaviors with LLM-generated Programs",
+          "url": "http://arxiv.org/abs/2612.45002v1",
+          "score": 0.549,
+          "trust_tier": "research"
+        },
+        {
+          "source_id": "arxiv_papers",
+          "title": "A Framework for Assessing Agentic Software Development Environments",
+          "url": "http://arxiv.org/abs/2612.44951v1",
+          "score": 0.52,
+          "trust_tier": "research"
+        },
+        {
+          "source_id": "huggingface_daily_papers",
+          "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+          "url": "https://huggingface.co/papers/2612.44721",
+          "score": 0.492,
+          "trust_tier": "research"
+        },
+        {
+          "source_id": "arxiv_papers",
+          "title": "Bounded AI Agents for Small Security Teams: An Open-Source Agentic SOC on a Basic SIEM",
+          "url": "http://arxiv.org/abs/2612.45199v1",
+          "score": 0.474,
+          "trust_tier": "research"
+        },
+        {
+          "source_id": "arxiv_papers",
+          "title": "Don't Let the Agent Choose the Evidence: AgentBounds for Preventing Out-of-Scope Actions",
+          "url": "http://arxiv.org/abs/2612.45306v1",
+          "score": 0.473,
+          "trust_tier": "research"
         },
         {
           "source_id": "huggingface_models",
-          "title": "AIQResearch/titan-v2 — text-generation",
-          "url": "https://huggingface.co/AIQResearch/titan-v2",
-          "score": 0.488,
+          "title": "AlperKTS/KTS-Bilge-9B-Reasoning — text-generation",
+          "url": "https://huggingface.co/AlperKTS/KTS-Bilge-9B-Reasoning",
+          "score": 0.472,
           "trust_tier": "official"
         }
       ],
@@ -42,11 +71,153 @@
       "is_featured": true,
       "is_new": true,
       "version": 1,
-      "publishedAt": "2026-12-29T04:09:17+00:00",
-      "updatedAt": "2026-12-29T04:09:17+00:00",
+      "publishedAt": "2026-12-29T14:13:46+00:00",
+      "updatedAt": "2026-12-29T14:13:46+00:00",
       "sortOrder": 0
+    },
+    {
+      "id": "ai-human-simulation",
+      "title_ar": "تطوير إطار لمحاكاة سلوكيات الإنسان باستخدام الذكاء الاصطناعي",
+      "thesis_ar": "تزايد الاعتماد على الذكاء الاصطناعي في محاكاة قرارات البشر يفتح آفاقًا جديدة في مجالات متعددة. يمكن أن تسهم هذه التقنية في تحسين نظم اتخاذ القرار في المؤسسات.",
+      "buyer_ar": "شركات التكنولوجيا، مؤسسات البحث العلمي",
+      "sellable_product_ar": "إطار عمل محاكاة سلوك الإنسان باستخدام نماذج لغوية كبيرة",
+      "first_paid_test_ar": "تطوير نموذج أولي لمحاكاة قرار بسيط في بيئة تجريبية",
+      "tools_ar": "نماذج لغوية كبيرة، بيئة تطوير برمجيات، أدوات تحليل البيانات",
+      "capital_ar": "متوسط",
+      "evidence_ids": [
+        "2612.45002v1",
+        "2612.44951v1",
+        "2612.44590v1"
+      ],
+      "confidence": 0.7,
+      "source": "openai",
+      "signal_count": 6,
+      "avg_score": 0.5,
+      "evidence_items": [
+        {
+          "source_id": "arxiv_papers",
+          "title": "SimProgrammer: Simulating Human Behaviors with LLM-generated Programs",
+          "url": "http://arxiv.org/abs/2612.45002v1",
+          "score": 0.549,
+          "trust_tier": "research"
+        },
+        {
+          "source_id": "arxiv_papers",
+          "title": "A Framework for Assessing Agentic Software Development Environments",
+          "url": "http://arxiv.org/abs/2612.44951v1",
+          "score": 0.52,
+          "trust_tier": "research"
+        },
+        {
+          "source_id": "huggingface_daily_papers",
+          "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+          "url": "https://huggingface.co/papers/2612.44721",
+          "score": 0.492,
+          "trust_tier": "research"
+        },
+        {
+          "source_id": "arxiv_papers",
+          "title": "Bounded AI Agents for Small Security Teams: An Open-Source Agentic SOC on a Basic SIEM",
+          "url": "http://arxiv.org/abs/2612.45199v1",
+          "score": 0.474,
+          "trust_tier": "research"
+        },
+        {
+          "source_id": "arxiv_papers",
+          "title": "Don't Let the Agent Choose the Evidence: AgentBounds for Preventing Out-of-Scope Actions",
+          "url": "http://arxiv.org/abs/2612.45306v1",
+          "score": 0.473,
+          "trust_tier": "research"
+        },
+        {
+          "source_id": "huggingface_models",
+          "title": "AlperKTS/KTS-Bilge-9B-Reasoning — text-generation",
+          "url": "https://huggingface.co/AlperKTS/KTS-Bilge-9B-Reasoning",
+          "score": 0.472,
+          "trust_tier": "official"
+        }
+      ],
+      "tier": "free",
+      "status": "published",
+      "is_featured": true,
+      "is_new": true,
+      "version": 1,
+      "publishedAt": "2026-12-29T14:13:46+00:00",
+      "updatedAt": "2026-12-29T14:13:46+00:00",
+      "sortOrder": 1
+    },
+    {
+      "id": "image-quality-assessment",
+      "title_ar": "تطوير حلول تقييم جودة الصور باستخدام الذكاء الاصطناعي",
+      "thesis_ar": "تزايد استخدام الصور الرقمية يتطلب أدوات فعالة لتقييم جودتها. يمكن لنماذج الذكاء الاصطناعي أن تقدم حلولًا دقيقة وسريعة.",
+      "buyer_ar": "شركات التصوير، منصات التواصل الاجتماعي",
+      "sellable_product_ar": "أداة تقييم جودة الصور تعتمد على الذكاء الاصطناعي",
+      "first_paid_test_ar": "تطوير نموذج أولي لتقييم جودة مجموعة من الصور",
+      "tools_ar": "نماذج رؤية حاسوبية، أدوات تحليل البيانات، بيئة تطوير برمجيات",
+      "capital_ar": "منخفض",
+      "evidence_ids": [
+        "2612.44806v1",
+        "2612.44333v1",
+        "2612.44844v1"
+      ],
+      "confidence": 0.6,
+      "source": "openai",
+      "signal_count": 6,
+      "avg_score": 0.5,
+      "evidence_items": [
+        {
+          "source_id": "arxiv_papers",
+          "title": "SimProgrammer: Simulating Human Behaviors with LLM-generated Programs",
+          "url": "http://arxiv.org/abs/2612.45002v1",
+          "score": 0.549,
+          "trust_tier": "research"
+        },
+        {
+          "source_id": "arxiv_papers",
+          "title": "A Framework for Assessing Agentic Software Development Environments",
+          "url": "http://arxiv.org/abs/2612.44951v1",
+          "score": 0.52,
+          "trust_tier": "research"
+        },
+        {
+          "source_id": "huggingface_daily_papers",
+          "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+          "url": "https://huggingface.co/papers/2612.44721",
+          "score": 0.492,
+          "trust_tier": "research"
+        },
+        {
+          "source_id": "arxiv_papers",
+          "title": "Bounded AI Agents for Small Security Teams: An Open-Source Agentic SOC on a Basic SIEM",
+          "url": "http://arxiv.org/abs/2612.45199v1",
+          "score": 0.474,
+          "trust_tier": "research"
+        },
+        {
+          "source_id": "arxiv_papers",
+          "title": "Don't Let the Agent Choose the Evidence: AgentBounds for Preventing Out-of-Scope Actions",
+          "url": "http://arxiv.org/abs/2612.45306v1",
+          "score": 0.473,
+          "trust_tier": "research"
+        },
+        {
+          "source_id": "huggingface_models",
+          "title": "AlperKTS/KTS-Bilge-9B-Reasoning — text-generation",
+          "url": "https://huggingface.co/AlperKTS/KTS-Bilge-9B-Reasoning",
+          "score": 0.472,
+          "trust_tier": "official"
+        }
+      ],
+      "tier": "free",
+      "status": "published",
+      "is_featured": false,
+      "is_new": true,
+      "version": 1,
+      "publishedAt": "2026-12-29T14:13:46+00:00",
+      "updatedAt": "2026-12-29T14:13:46+00:00",
+      "sortOrder": 2
     }
   ],
-  "tiered_at": "2026-12-29T04:09:17+00:00",
+  "tiered_at": "2026-12-29T14:13:46+00:00",
   "free_preview_count": 3
 }
