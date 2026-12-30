@@ -1,67 +1,46 @@
 {
-  "generated_at": "2026-12-29T22:03:19+00:00",
+  "generated_at": "2026-12-30T02:27:57+00:00",
   "source": "agent_pipeline_v1+openai",
   "note_ar": "فرص مبنية على إشارات حقيقية. التكرار عبر الوقت يرفع الثقة.",
-  "corpus_count": 835,
+  "corpus_count": 831,
   "opportunities": [
     {
-      "id": "simulated-human-behavior-framework",
-      "title_ar": "إطار عمل لمحاكاة سلوكيات البشر",
-      "thesis_ar": "تزايد الاعتماد على نماذج الذكاء الاصطناعي في محاكاة سلوكيات البشر يوفر فرصة لتطوير تطبيقات جديدة. يمكن استخدام هذا الإطار في مجالات متعددة مثل التعليم والتدريب والتسويق.",
-      "buyer_ar": "شركات التكنولوجيا، مؤسسات التعليم، وكالات التسويق",
-      "sellable_product_ar": "تطبيقات محاكاة سلوكيات البشر باستخدام الذكاء الاصطناعي",
-      "first_paid_test_ar": "تطوير نموذج أولي لمحاكاة سلوكيات محددة واختباره مع مجموعة صغيرة من المستخدمين",
-      "tools_ar": "نماذج الذكاء الاصطناعي، أدوات تحليل البيانات، منصات تطوير التطبيقات",
+      "id": "text-to-image-api",
+      "title_ar": "تطوير واجهة برمجة تطبيقات لتوليد الصور من النص",
+      "thesis_ar": "تزايد الطلب على أدوات الذكاء الاصطناعي لتوليد الصور من النصوص. مع تحديثات نماذج مثل Midjourney وNano-Banana، هناك فرصة كبيرة لتقديم خدمة مبتكرة تلبي احتياجات السوق.",
+      "buyer_ar": "شركات التسويق والإعلانات، المستقلون في التصميم",
+      "sellable_product_ar": "واجهة برمجة تطبيقات لتوليد الصور من النصوص",
+      "first_paid_test_ar": "تقديم تجربة مجانية لمدة أسبوع مع حد معين من الاستخدام",
+      "tools_ar": "Hugging Face API, أدوات تطوير الويب, خوادم سحابية",
       "capital_ar": "متوسط",
       "evidence_ids": [
-        "2612.45002v1",
-        "2612.44590v1",
-        "2612.44951v1"
+        "huggingface_models:beatapi/Midjourney-API",
+        "huggingface_models:beatapi/Nano-Banana-3-API",
+        "huggingface_models:V33rGeer/Anima-kraken-GRPO"
       ],
       "confidence": 0.8,
       "source": "openai",
-      "signal_count": 6,
-      "avg_score": 0.49,
+      "signal_count": 3,
+      "avg_score": 0.5,
       "evidence_items": [
         {
-          "source_id": "arxiv_papers",
-          "title": "SimProgrammer: Simulating Human Behaviors with LLM-generated Programs",
-          "url": "http://arxiv.org/abs/2612.45002v1",
-          "score": 0.522,
-          "trust_tier": "research"
-        },
-        {
-          "source_id": "arxiv_papers",
-          "title": "A Framework for Assessing Agentic Software Development Environments",
-          "url": "http://arxiv.org/abs/2612.44951v1",
-          "score": 0.489,
-          "trust_tier": "research"
+          "source_id": "huggingface_models",
+          "title": "beatapi/Midjourney-API — text-to-image",
+          "url": "https://huggingface.co/beatapi/Midjourney-API",
+          "score": 0.531,
+          "trust_tier": "official"
         },
         {
           "source_id": "huggingface_models",
-          "title": "liucathy24/VeriGym-Qwen3-8B-RLVR — text-generation",
-          "url": "https://huggingface.co/liucathy24/VeriGym-Qwen3-8B-RLVR",
+          "title": "V33rGeer/Anima-kraken-GRPO — text-to-image",
+          "url": "https://huggingface.co/V33rGeer/Anima-kraken-GRPO",
           "score": 0.488,
           "trust_tier": "official"
         },
         {
           "source_id": "huggingface_models",
-          "title": "localhost-pl/Bocian-35B-A3B — text-generation",
-          "url": "https://huggingface.co/localhost-pl/Bocian-35B-A3B",
-          "score": 0.488,
-          "trust_tier": "official"
-        },
-        {
-          "source_id": "huggingface_models",
-          "title": "webmp3/Sakura-MiniCPM-o-5.5-GGUF — image-text-to-text",
-          "url": "https://huggingface.co/webmp3/Sakura-MiniCPM-o-5.5-GGUF",
-          "score": 0.488,
-          "trust_tier": "official"
-        },
-        {
-          "source_id": "huggingface_models",
-          "title": "Rumiii/Muse-Glimmer-1.5-30B-Fable-Coder-GGUF — image-text-to-text",
-          "url": "https://huggingface.co/Rumiii/Muse-Glimmer-1.5-30B-Fable-Coder-GGUF",
+          "title": "beatapi/Nano-Banana-3-API — text-to-image",
+          "url": "https://huggingface.co/beatapi/Nano-Banana-3-API",
           "score": 0.488,
           "trust_tier": "official"
         }
@@ -71,28 +50,28 @@
       "is_featured": true,
       "is_new": true,
       "version": 1,
-      "publishedAt": "2026-12-29T22:03:19+00:00",
-      "updatedAt": "2026-12-29T22:03:19+00:00",
+      "publishedAt": "2026-12-30T02:27:57+00:00",
+      "updatedAt": "2026-12-30T02:27:57+00:00",
       "sortOrder": 0
     },
     {
-      "id": "agentic-software-development-assessment",
-      "title_ar": "تقييم بيئات تطوير البرمجيات باستخدام الوكلاء",
-      "thesis_ar": "تزايد استخدام الوكلاء البرمجيين يتطلب وجود إطار موحد لتقييم أدوات التطوير. هذا يوفر فرصة لتقديم خدمات استشارية أو أدوات تقييم.",
-      "buyer_ar": "شركات البرمجيات، المؤسسات التعليمية، فرق التطوير",
-      "sellable_product_ar": "أداة تقييم بيئات تطوير البرمجيات",
-      "first_paid_test_ar": "تطوير نموذج أولي للأداة واختباره مع فريق تطوير صغير",
-      "tools_ar": "أدوات تحليل البرمجيات، نماذج الذكاء الاصطناعي، منصات تطوير البرمجيات",
+      "id": "human-behavior-simulation",
+      "title_ar": "تطوير إطار عمل لمحاكاة سلوكيات البشر",
+      "thesis_ar": "تزايد استخدام نماذج اللغة الكبيرة لمحاكاة سلوكيات البشر في الأعمال. يمكن أن يوفر هذا الإطار فرصًا لتحسين اتخاذ القرارات في الشركات.",
+      "buyer_ar": "شركات الاستشارات، مراكز الأبحاث",
+      "sellable_product_ar": "إطار عمل لمحاكاة سلوكيات البشر باستخدام نماذج اللغة",
+      "first_paid_test_ar": "تقديم نموذج أولي لمحاكاة قرار بسيط في بيئة تجريبية",
+      "tools_ar": "نماذج لغة كبيرة, أدوات تحليل البيانات, بيئات تطوير البرمجيات",
       "capital_ar": "متوسط",
       "evidence_ids": [
-        "2612.44951v1",
-        "2612.44590v1",
-        "2612.44806v1"
+        "arxiv_papers:2612.45002v1",
+        "arxiv_papers:2612.44590v1",
+        "arxiv_papers:2612.45692v1"
       ],
       "confidence": 0.75,
       "source": "openai",
-      "signal_count": 6,
-      "avg_score": 0.49,
+      "signal_count": 3,
+      "avg_score": 0.5,
       "evidence_items": [
         {
           "source_id": "arxiv_papers",
@@ -103,38 +82,17 @@
         },
         {
           "source_id": "arxiv_papers",
-          "title": "A Framework for Assessing Agentic Software Development Environments",
-          "url": "http://arxiv.org/abs/2612.44951v1",
-          "score": 0.489,
+          "title": "RelShield: Maximally Permissive Shields for Tool-Using Agents over Relational Data",
+          "url": "http://arxiv.org/abs/2612.45692v1",
+          "score": 0.512,
           "trust_tier": "research"
         },
         {
-          "source_id": "huggingface_models",
-          "title": "liucathy24/VeriGym-Qwen3-8B-RLVR — text-generation",
-          "url": "https://huggingface.co/liucathy24/VeriGym-Qwen3-8B-RLVR",
-          "score": 0.488,
-          "trust_tier": "official"
-        },
-        {
-          "source_id": "huggingface_models",
-          "title": "localhost-pl/Bocian-35B-A3B — text-generation",
-          "url": "https://huggingface.co/localhost-pl/Bocian-35B-A3B",
-          "score": 0.488,
-          "trust_tier": "official"
-        },
-        {
-          "source_id": "huggingface_models",
-          "title": "webmp3/Sakura-MiniCPM-o-5.5-GGUF — image-text-to-text",
-          "url": "https://huggingface.co/webmp3/Sakura-MiniCPM-o-5.5-GGUF",
-          "score": 0.488,
-          "trust_tier": "official"
-        },
-        {
-          "source_id": "huggingface_models",
-          "title": "Rumiii/Muse-Glimmer-1.5-30B-Fable-Coder-GGUF — image-text-to-text",
-          "url": "https://huggingface.co/Rumiii/Muse-Glimmer-1.5-30B-Fable-Coder-GGUF",
-          "score": 0.488,
-          "trust_tier": "official"
+          "source_id": "arxiv_papers",
+          "title": "AFORTS: Reflective Tree Search with Pareto Guidance for Agentic Workflow Optimization",
+          "url": "http://arxiv.org/abs/2612.44590v1",
+          "score": 0.468,
+          "trust_tier": "research"
         }
       ],
       "tier": "free",
@@ -142,70 +100,49 @@
       "is_featured": true,
       "is_new": true,
       "version": 1,
-      "publishedAt": "2026-12-29T22:03:19+00:00",
-      "updatedAt": "2026-12-29T22:03:19+00:00",
+      "publishedAt": "2026-12-30T02:27:57+00:00",
+      "updatedAt": "2026-12-30T02:27:57+00:00",
       "sortOrder": 1
     },
     {
-      "id": "multimodal-llm-capabilities",
-      "title_ar": "تطوير نماذج لغوية متعددة الوسائط",
-      "thesis_ar": "تزايد الحاجة لفهم المحتوى المتعدد الوسائط يوفر فرصة لتطوير نماذج لغوية متقدمة. يمكن استخدام هذه النماذج في مجالات مثل التسويق الرقمي والتحليل الإعلامي.",
-      "buyer_ar": "شركات التسويق، وكالات الإعلام، المؤسسات التعليمية",
-      "sellable_product_ar": "نماذج لغوية متعددة الوسائط لتحليل البيانات",
-      "first_paid_test_ar": "تطوير نموذج أولي واختباره في مشروع تسويقي",
-      "tools_ar": "نماذج الذكاء الاصطناعي، أدوات تحليل البيانات، منصات تطوير التطبيقات",
-      "capital_ar": "متوسط",
+      "id": "image-quality-assessment",
+      "title_ar": "تطوير أداة لتقييم جودة الصور",
+      "thesis_ar": "مع تزايد استخدام النماذج اللغوية لفهم الصور، هناك فرصة لتقديم أداة تقييم جودة الصور تعتمد على الذكاء الاصطناعي.",
+      "buyer_ar": "شركات التصوير، منصات التواصل الاجتماعي",
+      "sellable_product_ar": "أداة تقييم جودة الصور باستخدام الذكاء الاصطناعي",
+      "first_paid_test_ar": "تقديم تقييم مجاني لعدد معين من الصور",
+      "tools_ar": "نماذج لغة بصرية, أدوات تحليل الصور, واجهات برمجة التطبيقات",
+      "capital_ar": "منخفض",
       "evidence_ids": [
-        "2612.31986",
-        "2612.45002v1",
-        "2612.44590v1"
+        "arxiv_papers:2612.44806v1",
+        "huggingface_models:VixoStudio/WinFoto-Ember-1.0",
+        "huggingface_models:HadrianLabs/DeepSeek-V4.1-Flash-1214-Aether"
       ],
       "confidence": 0.7,
       "source": "openai",
-      "signal_count": 6,
-      "avg_score": 0.49,
+      "signal_count": 3,
+      "avg_score": 0.48,
       "evidence_items": [
         {
+          "source_id": "huggingface_models",
+          "title": "HadrianLabs/DeepSeek-V4.1-Flash-1214-Aether — image-text-to-text",
+          "url": "https://huggingface.co/HadrianLabs/DeepSeek-V4.1-Flash-1214-Aether",
+          "score": 0.488,
+          "trust_tier": "official"
+        },
+        {
+          "source_id": "huggingface_models",
+          "title": "VixoStudio/WinFoto-Ember-1.0 — text-to-image",
+          "url": "https://huggingface.co/VixoStudio/WinFoto-Ember-1.0",
+          "score": 0.488,
+          "trust_tier": "official"
+        },
+        {
           "source_id": "arxiv_papers",
-          "title": "SimProgrammer: Simulating Human Behaviors with LLM-generated Programs",
-          "url": "http://arxiv.org/abs/2612.45002v1",
-          "score": 0.522,
+          "title": "Pair-IQA: Reference-based Image Quality Assessment via Guided Inspection",
+          "url": "http://arxiv.org/abs/2612.44806v1",
+          "score": 0.468,
           "trust_tier": "research"
-        },
-        {
-          "source_id": "arxiv_papers",
-          "title": "A Framework for Assessing Agentic Software Development Environments",
-          "url": "http://arxiv.org/abs/2612.44951v1",
-          "score": 0.489,
-          "trust_tier": "research"
-        },
-        {
-          "source_id": "huggingface_models",
-          "title": "liucathy24/VeriGym-Qwen3-8B-RLVR — text-generation",
-          "url": "https://huggingface.co/liucathy24/VeriGym-Qwen3-8B-RLVR",
-          "score": 0.488,
-          "trust_tier": "official"
-        },
-        {
-          "source_id": "huggingface_models",
-          "title": "localhost-pl/Bocian-35B-A3B — text-generation",
-          "url": "https://huggingface.co/localhost-pl/Bocian-35B-A3B",
-          "score": 0.488,
-          "trust_tier": "official"
-        },
-        {
-          "source_id": "huggingface_models",
-          "title": "webmp3/Sakura-MiniCPM-o-5.5-GGUF — image-text-to-text",
-          "url": "https://huggingface.co/webmp3/Sakura-MiniCPM-o-5.5-GGUF",
-          "score": 0.488,
-          "trust_tier": "official"
-        },
-        {
-          "source_id": "huggingface_models",
-          "title": "Rumiii/Muse-Glimmer-1.5-30B-Fable-Coder-GGUF — image-text-to-text",
-          "url": "https://huggingface.co/Rumiii/Muse-Glimmer-1.5-30B-Fable-Coder-GGUF",
-          "score": 0.488,
-          "trust_tier": "official"
         }
       ],
       "tier": "free",
@@ -213,11 +150,11 @@
       "is_featured": true,
       "is_new": true,
       "version": 1,
-      "publishedAt": "2026-12-29T22:03:19+00:00",
-      "updatedAt": "2026-12-29T22:03:19+00:00",
+      "publishedAt": "2026-12-30T02:27:57+00:00",
+      "updatedAt": "2026-12-30T02:27:57+00:00",
       "sortOrder": 2
     }
   ],
-  "tiered_at": "2026-12-29T22:03:19+00:00",
+  "tiered_at": "2026-12-30T02:27:57+00:00",
   "free_preview_count": 3
 }
